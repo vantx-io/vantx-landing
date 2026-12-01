@@ -10,15 +10,18 @@
     "pricing": "Pricing",
     "about": "About",
     "login": "Login",
-    "cta": "Book a Call",
+    "cta": "Book a call",
     "logo_aria": "Vantx — Home",
-    "skip_link": "Skip to content"
+    "skip_link": "Skip to content",
+    "products": "Products",
+    "solutions": "Solutions",
+    "method": "Approach"
   },
   "credibility": {
     "summary": "10+ years in performance engineering and SRE. 100% open-source stack — k6, Grafana, OpenTelemetry. Everything we build is yours."
   },
   "footer": {
-    "tagline": "Managed performance engineering, at startup speed.",
+    "tagline": "Technology efficiency and specialized engineering.",
     "services_heading": "Services",
     "observability": "Observability as a Service",
     "performance": "Performance as a Service",
@@ -26,7 +29,6 @@
     "qa": "Fractional QA Tech Lead",
     "company_heading": "Company",
     "mission": "Mission & Values",
-    "company_heading": "Company",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -64,7 +66,7 @@
   "services": {
     "heading": "What we deliver",
     "waitlist_prefix": "Also available:",
-    "see_all": "See all services \u2192",
+    "see_all": "See all services →",
     "onetime_or": "Or start with",
     "perf_checkup": {
       "name": "Performance Checkup",
@@ -302,10 +304,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "What monitoring tools do you integrate with?", "answer": "We work with the tools you already have \u2014 Datadog, Grafana, Prometheus, New Relic, CloudWatch, and others. We configure and extend your existing stack, not replace it." },
-        "1": { "question": "How do you reduce our telemetry bill?", "answer": "By auditing your metric cardinality and retention policies. Most teams are storing high-resolution data they never query. We identify and prune it \u2014 typically 30\u201350% cost reduction in the first month." },
-        "2": { "question": "Do you replace our current monitoring setup?", "answer": "No. We build on what you have, fix what\u2019s broken, and add what\u2019s missing. Our goal is a system your team owns and understands \u2014 not a dependency on us." },
-        "3": { "question": "How fast can we see results?", "answer": "Dashboard and alert fixes are visible in the first week. A full observability baseline \u2014 coverage across services, SLOs defined, noise reduced \u2014 is typically in place by end of month one." }
+        "0": {
+          "question": "What monitoring tools do you integrate with?",
+          "answer": "We work with the tools you already have — Datadog, Grafana, Prometheus, New Relic, CloudWatch, and others. We configure and extend your existing stack, not replace it."
+        },
+        "1": {
+          "question": "How do you reduce our telemetry bill?",
+          "answer": "By auditing your metric cardinality and retention policies. Most teams are storing high-resolution data they never query. We identify and prune it — typically 30–50% cost reduction in the first month."
+        },
+        "2": {
+          "question": "Do you replace our current monitoring setup?",
+          "answer": "No. We build on what you have, fix what’s broken, and add what’s missing. Our goal is a system your team owns and understands — not a dependency on us."
+        },
+        "3": {
+          "question": "How fast can we see results?",
+          "answer": "Dashboard and alert fixes are visible in the first week. A full observability baseline — coverage across services, SLOs defined, noise reduced — is typically in place by end of month one."
+        }
       }
     }
   },
@@ -404,10 +418,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "How embedded is the SRE in our team?", "answer": "As embedded as you need. We join your Slack, attend standups, and are reachable during your business hours. We\u2019re a functional team member \u2014 not a ticketing queue." },
-        "1": { "question": "What happens during a live incident?", "answer": "We join the incident bridge, help coordinate the response, and make sure the right people are in the room. Post-incident, we write the postmortem and track the follow-up items." },
-        "2": { "question": "Do you provide on-call coverage?", "answer": "On-call rotation coverage is available as an add-on. The base subscription covers business-hours availability and incident response coaching. Ask us about extended coverage during onboarding." },
-        "3": { "question": "What do you deliver in the first 30 days?", "answer": "A reliability baseline: documented runbooks for your top 5 failure modes, SLO targets for your critical services, and a prioritized backlog of reliability work. Most teams say week two already feels different." }
+        "0": {
+          "question": "How embedded is the SRE in our team?",
+          "answer": "As embedded as you need. We join your Slack, attend standups, and are reachable during your business hours. We’re a functional team member — not a ticketing queue."
+        },
+        "1": {
+          "question": "What happens during a live incident?",
+          "answer": "We join the incident bridge, help coordinate the response, and make sure the right people are in the room. Post-incident, we write the postmortem and track the follow-up items."
+        },
+        "2": {
+          "question": "Do you provide on-call coverage?",
+          "answer": "On-call rotation coverage is available as an add-on. The base subscription covers business-hours availability and incident response coaching. Ask us about extended coverage during onboarding."
+        },
+        "3": {
+          "question": "What do you deliver in the first 30 days?",
+          "answer": "A reliability baseline: documented runbooks for your top 5 failure modes, SLO targets for your critical services, and a prioritized backlog of reliability work. Most teams say week two already feels different."
+        }
       }
     }
   },
@@ -576,10 +602,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "What test frameworks do you work with?", "answer": "We\u2019re framework-agnostic: Jest, Vitest, Playwright, Cypress, Pytest, RSpec. We use whatever fits your stack. If you have nothing, we\u2019ll recommend based on your language and team size." },
-        "1": { "question": "Do you write tests or teach our team?", "answer": "Both, in phases. We write the first layer of coverage to establish patterns and velocity \u2014 then teach your engineers the same approach so they can maintain it independently." },
-        "2": { "question": "How long until our team is autonomous?", "answer": "Typically 60\u201390 days to meaningful independence. We don\u2019t optimize for dependency \u2014 a team that doesn\u2019t need us after 90 days is a success story we want to tell." },
-        "3": { "question": "What\u2019s your coverage target?", "answer": "We don\u2019t chase a coverage percentage \u2014 we chase meaningful coverage of critical paths. A 40% coverage number that covers your checkout flow is more valuable than 90% coverage of utility functions." }
+        "0": {
+          "question": "What test frameworks do you work with?",
+          "answer": "We’re framework-agnostic: Jest, Vitest, Playwright, Cypress, Pytest, RSpec. We use whatever fits your stack. If you have nothing, we’ll recommend based on your language and team size."
+        },
+        "1": {
+          "question": "Do you write tests or teach our team?",
+          "answer": "Both, in phases. We write the first layer of coverage to establish patterns and velocity — then teach your engineers the same approach so they can maintain it independently."
+        },
+        "2": {
+          "question": "How long until our team is autonomous?",
+          "answer": "Typically 60–90 days to meaningful independence. We don’t optimize for dependency — a team that doesn’t need us after 90 days is a success story we want to tell."
+        },
+        "3": {
+          "question": "What’s your coverage target?",
+          "answer": "We don’t chase a coverage percentage — we chase meaningful coverage of critical paths. A 40% coverage number that covers your checkout flow is more valuable than 90% coverage of utility functions."
+        }
       }
     }
   },
@@ -688,10 +726,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "What performance tools do you use?", "answer": "We use profiling tools native to your stack \u2014 flame graphs, APM traces, browser DevTools, load testing with k6 or Gatling. We optimize with your existing toolchain, not by adding new vendors." },
-        "1": { "question": "How do you measure impact?", "answer": "Before-and-after benchmarks on the metrics that matter: p50/p95/p99 latency, throughput, error rates, Core Web Vitals. Every optimization ships with measured proof." },
-        "2": { "question": "Will optimizations break existing functionality?", "answer": "We don\u2019t ship changes without validation. Every optimization goes through your existing CI pipeline and is tested under realistic load before production. Zero surprises." },
-        "3": { "question": "What results are realistic in the first month?", "answer": "A full performance baseline, your top 3 bottlenecks identified and fixed, and a roadmap for the next 90 days. Most teams see 30\u201360% improvement on their worst endpoints in week two." }
+        "0": {
+          "question": "What performance tools do you use?",
+          "answer": "We use profiling tools native to your stack — flame graphs, APM traces, browser DevTools, load testing with k6 or Gatling. We optimize with your existing toolchain, not by adding new vendors."
+        },
+        "1": {
+          "question": "How do you measure impact?",
+          "answer": "Before-and-after benchmarks on the metrics that matter: p50/p95/p99 latency, throughput, error rates, Core Web Vitals. Every optimization ships with measured proof."
+        },
+        "2": {
+          "question": "Will optimizations break existing functionality?",
+          "answer": "We don’t ship changes without validation. Every optimization goes through your existing CI pipeline and is tested under realistic load before production. Zero surprises."
+        },
+        "3": {
+          "question": "What results are realistic in the first month?",
+          "answer": "A full performance baseline, your top 3 bottlenecks identified and fixed, and a roadmap for the next 90 days. Most teams see 30–60% improvement on their worst endpoints in week two."
+        }
       }
     }
   },
@@ -700,5 +750,85 @@
     "heading": "What clients say",
     "placeholder_quote": "Client testimonial coming soon. Reach out to learn what early clients are experiencing.",
     "placeholder_logo": "Client logos added as engagements close."
+  },
+  "home2027": {
+    "kicker": "Technology efficiency & engineering",
+    "h1": "Reduce technology costs.",
+    "h2": "Protect performance.",
+    "lead": "We help businesses identify where infrastructure spend and engineering effort stop delivering value, decide what to change, and measure the outcome.",
+    "call": "Discuss your challenge",
+    "explore": "Explore Optimize",
+    "example": "An optimization decision",
+    "exampleNote": "Illustrative workflow",
+    "a1": "What are we paying for?",
+    "a1b": "Infrastructure cost and resource usage.",
+    "a2": "What must we protect?",
+    "a2b": "Latency, throughput and reliability objectives.",
+    "a3": "What can we change safely?",
+    "a3b": "An experiment with defined acceptance criteria.",
+    "signal": "A recommendation is not a saving until it is verified.",
+    "problem": "Start with the business problem",
+    "problemH": "Where is technology costing more than it should?",
+    "p1": "Cloud spend keeps growing",
+    "p1b": "Understand unit costs and unused capacity before cutting resources.",
+    "p2": "Demand exposes bottlenecks",
+    "p2b": "Measure critical journeys, capacity and scaling before your next peak.",
+    "p3": "Manual work slows delivery",
+    "p3b": "Identify repetitive processes where automation can deliver measurable value.",
+    "prod": "01 / Products",
+    "prodH": "VANTX Optimize",
+    "prodLine": "Cloud efficiency, validated by performance.",
+    "prodB": "We are developing a platform that connects cloud costs and workload behavior, so optimization decisions can be tested against agreed service objectives.",
+    "status": "In development · Early access enquiries",
+    "early": "Ask about early access",
+    "flow": "Proposed product workflow",
+    "w1": "Discover",
+    "w1b": "Map spend and resource usage.",
+    "w2": "Validate",
+    "w2b": "Test changes against performance thresholds.",
+    "w3": "Verify",
+    "w3b": "Compare resulting cost and performance.",
+    "future": "Telemetry and AI cost optimization are future product directions.",
+    "sol": "02 / Solutions",
+    "solH": "Engineering projects with a clear purpose.",
+    "solB": "Start with a defined scope, evidence and acceptance criteria. We propose the work that makes sense for your platform.",
+    "s1": "Technology assessment",
+    "s1b": "Architecture review, risks, capacity baseline and prioritized recommendations.",
+    "s2": "Performance & scalability",
+    "s2b": "Load and stress testing, bottleneck analysis and capacity planning.",
+    "s3": "Cloud & infrastructure optimization",
+    "s3b": "Resource sizing, autoscaling and cost analysis with performance validation.",
+    "s4": "Observability & reliability",
+    "s4b": "Instrumentation, service objectives and incident analysis.",
+    "s5": "AI & automation",
+    "s5b": "Scoped evaluation of agents, workflows and process automation.",
+    "s6": "Software engineering & integration",
+    "s6b": "Discuss API integration, modernization and development projects. Scope and availability confirmed before commitment.",
+    "s7": "Quality engineering",
+    "s7b": "Test strategy, automation and release quality gates.",
+    "detail": "Details",
+    "scope": "Discuss scope",
+    "method": "How we work",
+    "methodH": "Evidence before implementation.",
+    "m1": "Discover",
+    "m1b": "Agree on the problem, baseline and business objective.",
+    "m2": "Prioritize",
+    "m2b": "Compare expected value, risk and effort.",
+    "m3": "Execute",
+    "m3b": "Implement the agreed scope with review and validation.",
+    "m4": "Measure",
+    "m4b": "Report results, limitations and next steps.",
+    "proof": "Technical rigor. Commercial clarity.",
+    "proofB": "We work with open standards and tools such as k6, Grafana and OpenTelemetry, adapting to your existing stack. We agree on scope, access and deliverables before a project starts.",
+    "faq": "Before we start",
+    "q1": "Is Optimize available today?",
+    "q1b": "Optimize is in development. Contact us about early access. Engineering projects are evaluated separately.",
+    "q2": "Do we need to replace our tools?",
+    "q2b": "No migration is assumed. We review your existing environment and recommend changes justified by evidence.",
+    "q3": "How much will we save?",
+    "q3b": "Savings depend on the workload, billing and implementation. We agree how to estimate and validate them rather than promise a fixed percentage.",
+    "end": "Tell us what isn't working.",
+    "endB": "A short discovery call helps determine whether an assessment or a defined project is worthwhile.",
+    "mail": "Email us"
   }
 }
