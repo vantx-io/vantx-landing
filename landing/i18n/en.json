@@ -10,7 +10,7 @@
     "pricing": "Pricing",
     "about": "About us",
     "login": "Login",
-    "cta": "Book a call",
+    "cta": "Contact us",
     "logo_aria": "Vantx — Home",
     "skip_link": "Skip to content",
     "products": "Products",
@@ -42,7 +42,7 @@
     "software": "Software engineering",
     "contact_heading": "Contact",
     "approach": "Our approach",
-    "contact": "Book a discovery call",
+    "contact": "Contact us",
     "location": "Santiago, Chile · International projects",
     "navigation": "Footer navigation"
   },
@@ -51,7 +51,7 @@
     "headline": "Your systems are slow.\nYour team doesn't know why.",
     "headline_accent": "We do.",
     "subheadline": "Your external performance and SRE team. We run monitoring, load testing, and observability — so your engineers focus on shipping.",
-    "cta_primary": "Book a Call",
+    "cta_primary": "Contact us",
     "cta_secondary": "Explore Services"
   },
   "pain": {
@@ -190,15 +190,15 @@
   },
   "cta_section": {
     "heading": "Ready to stop guessing?",
-    "subheading": "Book a 15-minute call — we'll review your architecture and show you exactly where it breaks under load.",
-    "sub_performance": "Book a 15-minute call. We'll show you your system's real capacity and exactly where it breaks under load.",
-    "sub_observability": "Book a 15-minute call. We'll review your monitoring stack and show you what's missing.",
-    "sub_sre": "Book a 15-minute call. We'll map your top reliability risks and show you what to fix first.",
-    "sub_qa": "Book a 15-minute call. We'll assess your test coverage and show you the gaps that matter most.",
+    "subheading": "Email us to discuss your technology challenges.",
+    "sub_performance": "Tell us about your performance and capacity challenges.",
+    "sub_observability": "Tell us about your observability needs.",
+    "sub_sre": "Tell us about your reliability challenges.",
+    "sub_qa": "Tell us about your quality and automation needs.",
     "sub_mission": "Book a 15-minute call. We'll review your setup and show you exactly what we'd improve first.",
-    "cta_primary": "Get Started",
+    "cta_primary": "Discuss your project",
     "cta_join": "Start Today",
-    "cta_secondary": "Book a Call",
+    "cta_secondary": "Contact us",
     "latam_headline": "Company or startup in Latin America or Spain?",
     "latam_desc": "We adapt pricing to your region. Book a call and ask about your discount.",
     "latam_cta": "Ask About Your Discount"
@@ -217,8 +217,8 @@
     "step3_body": "15-minute call to review your stack, define priorities, and align on first deliverables.",
     "step4_title": "First results in 5 days",
     "step4_body": "Expect your first capacity baseline, dashboards, or audit within the first week.",
-    "cta_text": "Want to schedule the kickoff now?",
-    "cta": "Schedule Kickoff Call",
+    "cta_text": "Want to arrange the project kickoff?",
+    "cta": "Arrange kickoff by email",
     "cta_email": "Email us"
   },
   "obs_page": {
@@ -850,7 +850,7 @@
     "q3": "How much will we save?",
     "q3b": "Savings depend on the workload, billing and implementation. We agree how to estimate and validate them rather than promise a fixed percentage.",
     "end": "Tell us what isn't working.",
-    "endB": "A short discovery call helps determine whether an assessment or a defined project is worthwhile.",
+    "endB": "Tell us about the initial challenge by email so we can evaluate an assessment or a defined project.",
     "mail": "Email us"
   }
 }

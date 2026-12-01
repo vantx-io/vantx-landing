@@ -20,7 +20,6 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Preconnect to third-party origins (DNS + TCP + TLS ahead of time) -->
-  <link rel="preconnect" href="https://assets.calendly.com" crossorigin>
 
   <!-- Fonts — self-hosted, eliminates 2 cross-origin roundtrips -->
   <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
@@ -49,7 +48,6 @@
   <script>window.VANTX_BASE = '..';</script>
   <script defer src="../js/i18n.js"></script>
   <script defer src="../js/partials.js"></script>
-  <script defer src="../js/calendly.js"></script>
   <script defer src="../js/reveal.js"></script>
 
   <!-- Google Analytics 4 — deferred to reduce TBT -->
@@ -85,7 +83,7 @@
       </ul>
       <div class="nav__actions">
         <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
+        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
       </div>
       <button class="nav__mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
@@ -97,7 +95,7 @@
       <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
       <div class="nav__drawer-actions">
         <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
+        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
       </div>
     </div>
   </nav>
