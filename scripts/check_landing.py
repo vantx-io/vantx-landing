@@ -1,0 +1,44 @@
+import json, re, pathlib, unittest
+from html.parser import HTMLParser
+ROOT=pathlib.Path(__file__).resolve().parents[1]/'landing'
+class Page(HTMLParser):
+    def __init__(self,html):
+        super().__init__(); self.ids=[]; self.keys=[]; self.refs=[]; self.h1=0
+        self.feed(html)
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='h1': self.h1+=1
+        if 'id' in a: self.ids.append(a['id'])
+        for key in ['data-i18n','data-i18n-aria','data-i18n-html']:
+            if key in a: self.keys.append(a[key])
+        for key in ('href','src'):
+            if tag in ('a','link','img','script') and a.get(key): self.refs.append(a[key])
+class LandingAudit(unittest.TestCase):
+    def test_pages(self):
+        langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
+        for relative in ('index.html','about/mission.html','partials/nav.html','partials/footer.html'):
+            file=ROOT/relative
+            html=file.read_text()
+            page=Page(html)
+            if not relative.startswith('partials/'):
+                self.assertEqual(page.h1,1,relative)
+                self.assertEqual(len(page.ids),len(set(page.ids)),relative)
+                self.assertIn('main-content',page.ids)
+                self.assertNotIn('buy.stripe.com/test_',html)
+            for key in page.keys:
+                for lang in langs:
+                    obj=lang
+                    for part in key.split('.'):
+                        obj=obj[int(part)] if isinstance(obj,list) else obj[part]
+                    self.assertTrue(isinstance(obj,str) and obj.strip(),key)
+            for link in page.refs:
+                if re.match(r'^(?:[a-z]+:|//)',link) or '{{BASE}}' in link: continue
+                path,_,fragment=link.partition('#')
+                path=path.split('?')[0]
+                target=(ROOT/path.lstrip('/') if path.startswith('/') else file.parent/path) if path else file
+                if target.is_dir(): target=target/'index.html'
+                self.assertTrue(target.is_file(),link)
+                if fragment and target.suffix=='.html': self.assertIn(fragment,Page(target.read_text()).ids,link)
+            self.assertIn('vantx-logo-horizontal-white.webp',html)
+            self.assertIn('vantx-logo-horizontal-white-sm.png',html)
+if __name__=='__main__': unittest.main()

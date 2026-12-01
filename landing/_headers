@@ -1,6 +1,6 @@
 # ==========================================================================
-# Cloudflare Pages — Custom HTTP Headers
-# https://developers.cloudflare.com/pages/configuration/headers/
+# Cloudflare Workers Static Assets — Custom HTTP Headers
+# https://developers.cloudflare.com/workers/static-assets/headers/
 #
 # Cloudflare automatically applies Brotli/gzip compression for text assets
 # and HTTP/2 multiplexing — no configuration needed for those.
@@ -23,12 +23,12 @@
 
 # --- CSS: long-lived (change frequency is low, Cloudflare purges on deploy) ---
 /css/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
 
 # --- JS: long-lived ---
 /js/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
 
 # --- Images: long-lived (logos, favicons, OG image) ---
@@ -37,16 +37,17 @@
 
 # --- i18n JSON: moderate cache (changes with content updates) ---
 /i18n/*
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
 
 # --- Partials: short cache (nav/footer HTML fragments) ---
 /partials/*
-  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
 
 # --- Security headers: all pages ---
 /*
   X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()

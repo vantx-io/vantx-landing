@@ -62,3 +62,6 @@ From critique + copywriting review (2026-03-22).
 
 - [x] Update bilingual About, mission, vision, purpose and values; shared footer with products, solutions, company and contact. Static translation and logo checks passed; browser review pending.
 - [ ] Add verified official LinkedIn link and new resource links only once published.
+
+- [x] Configure noninteractive ESLint, pin Ubuntu 24.04 and Node 22, add independent static landing tests and isolate authenticated portal CI. Pending actual CI results, browser tests and approved staging credentials.
+- [x] Update mutable asset cache rules and llms.txt on branch. Verify response headers and preview before release.
