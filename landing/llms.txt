@@ -20,5 +20,3 @@ Scope, availability, price and acceptance criteria are agreed before commitment.
 ## Company
 - Mission, vision and values: https://vantx.io/about/mission.html
 - Contact: hello@vantx.io
-- Discovery: https://calendly.com/hello-vantx/15min
-- Spanish discovery: https://calendly.com/hello-vantx/15min-es

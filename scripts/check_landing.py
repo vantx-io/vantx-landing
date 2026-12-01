@@ -19,6 +19,8 @@ class LandingAudit(unittest.TestCase):
         for relative in ('index.html','about/mission.html','partials/nav.html','partials/footer.html'):
             file=ROOT/relative
             html=file.read_text()
+            self.assertNotIn('calendly.com',html.lower(),relative)
+            self.assertNotIn('js-calendly-trigger',html,relative)
             page=Page(html)
             if not relative.startswith('partials/'):
                 self.assertEqual(page.h1,1,relative)

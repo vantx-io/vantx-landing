@@ -65,3 +65,8 @@ From critique + copywriting review (2026-03-22).
 
 - [x] Configure noninteractive ESLint, pin Ubuntu 24.04 and Node 22, add independent static landing tests and isolate authenticated portal CI. Pending actual CI results, browser tests and approved staging credentials.
 - [x] Update mutable asset cache rules and llms.txt on branch. Verify response headers and preview before release.
+
+### Booking transition
+- [x] Remove Calendly links, widget and preconnect from active landing pages and current v6 catalog source. Use direct email links; count clicks as intent, not confirmed leads.
+- [ ] Verify hello@vantx.io inbound and outbound delivery; confirm public Cal.com URL and create centralized /book route only after validation.
+- [ ] Regenerate current catalogue exports; historical v5 retained unchanged.

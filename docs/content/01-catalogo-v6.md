@@ -75,7 +75,7 @@ Agree scope, dependencies, access, acceptance tests and data handling before exe
 
 ## 6. Contact
 
-https://vantx.io/ · hello@vantx.io · https://calendly.com/hello-vantx/15min
+https://vantx.io/ · hello@vantx.io
 
 ---
 
@@ -108,4 +108,4 @@ VANTX Optimize se encuentra en desarrollo. Las consultas de acceso anticipado pe
 
 Entender el problema, medir la línea base, priorizar, ejecutar el alcance acordado y verificar resultados. Aprobación previa para cambios de infraestructura y acceso mínimo necesario.
 
-Contacto: hello@vantx.io · https://vantx.io/ · https://calendly.com/hello-vantx/15min-es
+Contacto: hello@vantx.io · https://vantx.io/
