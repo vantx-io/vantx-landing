@@ -8,7 +8,8 @@ export type NotificationType =
   | "task_updated"
   | "task_created";
 
-export interface AppNotification {
+// Object type aliases satisfy the Supabase GenericTable Record constraint.
+export type AppNotification = {
   id: string;
   user_id: string;
   type: NotificationType;
@@ -17,7 +18,7 @@ export interface AppNotification {
   read: boolean;
   action_link: string | null;
   created_at: string;
-}
+};
 
 // Alias for backward compatibility — prefer AppNotification in new code
 export type Notification = AppNotification;

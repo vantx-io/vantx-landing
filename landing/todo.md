@@ -75,3 +75,8 @@ From critique + copywriting review (2026-03-22).
 - [x] Register already locked TypeScript ESLint plugin; CI results pending.
 
 - [x] Implement bilingual cloud savings and ROI calculator with explicit assumptions, local processing and unit tests. CI and visual review pending.
+
+### Deployment stabilization
+- [x] Fix Playwright baseURL placement, Supabase notification row structural type and PromiseLike error handling in Stripe webhook; verify typecheck in CI (not yet confirmed).
+- [x] Add credential-free Wrangler dry-run job, exclude internal landing notes from asset upload, deduplicate headers, and document Cloudflare build settings.
+- [ ] Inspect actual Cloudflare failure log and verify dashboard build root, command, token and preview deployment. Dry-run does not establish account-side deploy success.
