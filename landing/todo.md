@@ -73,3 +73,5 @@ From critique + copywriting review (2026-03-22).
 
 - [x] Replace subscription-first service detail pages; add assessment, cloud/FinOps, AI, software, training and Optimize product pages. Independent English/Spanish HTML, canonical and reciprocal hreflang, sitemap and discovery links. Pending browser validation and full localization of homepage/company/legal.
 - [x] Register already locked TypeScript ESLint plugin; CI results pending.
+
+- [x] Implement bilingual cloud savings and ROI calculator with explicit assumptions, local processing and unit tests. CI and visual review pending.

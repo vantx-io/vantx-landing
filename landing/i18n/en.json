@@ -45,7 +45,8 @@
     "contact": "Contact us",
     "location": "Santiago, Chile · International projects",
     "navigation": "Footer navigation",
-    "training": "Technology training"
+    "training": "Technology training",
+    "calculator": "Cloud savings calculator"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -854,6 +855,9 @@
     "endB": "Tell us about the initial challenge by email so we can evaluate an assessment or a defined project.",
     "mail": "Email us",
     "training": "Technology training",
-    "trainingB": "Practical workshops and knowledge transfer."
+    "trainingB": "Practical workshops and knowledge transfer.",
+    "resources": "Free engineering resources",
+    "resourcesBody": "Estimate a cloud efficiency scenario with explicit costs and savings assumptions.",
+    "resourcesCta": "Use the cloud savings calculator"
   }
 }

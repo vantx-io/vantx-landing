@@ -16,7 +16,10 @@ class Page(HTMLParser):
 class LandingAudit(unittest.TestCase):
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        for relative in ('index.html','about/mission.html','partials/nav.html','partials/footer.html'):
+        pages=['index.html','about/mission.html','partials/nav.html','partials/footer.html']
+        for folder in ('services','products','resources','es'):
+            pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
+        for relative in pages:
             file=ROOT/relative
             html=file.read_text()
             self.assertNotIn('calendly.com',html.lower(),relative)

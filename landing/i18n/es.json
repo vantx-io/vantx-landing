@@ -45,7 +45,8 @@
     "contact": "Contáctanos",
     "location": "Santiago, Chile · Proyectos internacionales",
     "navigation": "Navegación del pie de página",
-    "training": "Formación tecnológica"
+    "training": "Formación tecnológica",
+    "calculator": "Calculadora de ahorro cloud"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -854,6 +855,9 @@
     "endB": "Cuéntanos el desafío inicial por correo para evaluar un diagnóstico o proyecto de alcance definido.",
     "mail": "Escríbenos",
     "training": "Formación tecnológica",
-    "trainingB": "Talleres prácticos y transferencia de conocimiento."
+    "trainingB": "Talleres prácticos y transferencia de conocimiento.",
+    "resources": "Recursos gratuitos de ingeniería",
+    "resourcesBody": "Estima un escenario de eficiencia cloud con supuestos explícitos de costos y ahorro.",
+    "resourcesCta": "Usar la calculadora de ahorro cloud"
   }
 }

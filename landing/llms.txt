@@ -32,3 +32,6 @@ Scope, availability, price and acceptance criteria are agreed before commitment.
 - Quality engineering: https://vantx.io/services/qa-tech-lead · https://vantx.io/es/services/qa-tech-lead
 - Technology training: https://vantx.io/services/training · https://vantx.io/es/services/training
 - VANTX Optimize: https://vantx.io/products/optimize · https://vantx.io/es/products/optimize
+
+## Free resource
+- Cloud savings and ROI calculator (illustrative, local calculation): https://vantx.io/resources/cloud-savings-calculator · https://vantx.io/es/resources/cloud-savings-calculator
