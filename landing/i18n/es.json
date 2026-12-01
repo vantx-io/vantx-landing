@@ -8,7 +8,7 @@
     "services": "Servicios",
     "see_pricing": "Ver Precios",
     "pricing": "Precios",
-    "about": "Acerca de",
+    "about": "Quiénes somos",
     "login": "Login",
     "cta": "Agendar reunión",
     "logo_aria": "Vantx — Inicio",
@@ -21,18 +21,30 @@
     "summary": "10+ años en ingeniería de performance y SRE. Stack 100% open-source — k6, Grafana, OpenTelemetry. Todo lo que construimos es tuyo."
   },
   "footer": {
-    "tagline": "Eficiencia tecnológica e ingeniería especializada.",
-    "services_heading": "Servicios",
-    "observability": "Observabilidad como Servicio",
-    "performance": "Performance como Servicio",
-    "sre": "SRE Fraccional",
-    "qa": "QA Tech Lead Fraccional",
+    "tagline": "Eficiencia tecnológica e ingeniería especializada. Desde Chile, con vocación internacional.",
+    "services_heading": "Soluciones",
+    "observability": "Observabilidad",
+    "performance": "Rendimiento y escalabilidad",
+    "sre": "Ingeniería de confiabilidad",
+    "qa": "Ingeniería de calidad",
     "company_heading": "Empresa",
-    "mission": "Misión & Valores",
-    "about": "Nosotros",
+    "mission": "Misión, visión y valores",
+    "about": "Quiénes somos",
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio",
-    "copyright": "© 2026 Vantx Engineering"
+    "copyright": "© 2026 VANTX. Todos los derechos reservados.",
+    "products_heading": "Productos",
+    "optimize": "VANTX Optimize — en desarrollo",
+    "early": "Consultas de acceso anticipado",
+    "assessment": "Auditoría tecnológica",
+    "cloud": "Cloud y FinOps",
+    "ai": "IA y automatización",
+    "software": "Ingeniería de software",
+    "contact_heading": "Contacto",
+    "approach": "Nuestra metodología",
+    "contact": "Agendar reunión inicial",
+    "location": "Santiago, Chile · Proyectos internacionales",
+    "navigation": "Navegación del pie de página"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -438,73 +450,83 @@
     }
   },
   "mission_page": {
-    "meta_title": "Misión & Valores — Vantx",
-    "meta_description": "La misión de Vantx: que cada equipo de tecnología sepa exactamente cómo se comporta su sistema bajo carga — y tenga un plan concreto para mejorarlo.",
+    "meta_title": "Quiénes somos | Misión, visión y valores — VANTX",
+    "meta_description": "VANTX es una empresa tecnológica chilena enfocada en eficiencia, rendimiento, confiabilidad, automatización e IA responsable.",
     "header": {
-      "sub": "Performance Engineering · Observability · Fractional SRE",
-      "headline": "La confiabilidad es una práctica, no un producto."
+      "sub": "Quiénes somos",
+      "headline": "La tecnología debe generar valor, no complejidad."
     },
     "mission": {
       "label": "Misión",
-      "heading": "Que cada equipo de tecnología sepa exactamente cómo se comporta su sistema bajo carga — y tenga un plan concreto para mejorarlo.",
-      "body": "Cerramos el gap entre 'tener herramientas' y 'usarlas bien'. Hacemos que el monitoreo, el testing, y la observabilidad funcionen de forma continua y confiable — como una capacidad gestionada que mejora cada mes, no como un proyecto que se termina y se olvida."
+      "heading": "Hacer que la tecnología sea más eficiente, confiable y valiosa para las organizaciones.",
+      "body": "Combinamos ingeniería, automatización e inteligencia aplicada para resolver problemas reales, reducir costos innecesarios, fortalecer plataformas digitales y ayudar a los equipos a innovar con confianza. Medimos los resultados y compartimos el conocimiento que los hace posibles."
     },
     "vision": {
       "label": "Visión",
-      "heading": "Ser el equipo externo de Performance y SRE al que las empresas tech de Americas recurren cuando necesitan que su sistema sea confiable — sin construir un equipo interno de 10 personas para lograrlo.",
-      "body": "En 3 años, cada empresa tech en LATAM y US que necesite performance engineering, observabilidad, o prácticas SRE debería pensar en Vantx como la primera opción: más rápido que contratar, más profundo que un tool, y más confiable que hacerlo solos."
+      "heading": "Convertirnos en un referente internacional en eficiencia tecnológica e inteligencia de ingeniería.",
+      "body": "Aspiramos a construir productos y soluciones que acerquen la ingeniería avanzada a más organizaciones y conviertan la tecnología en una fuente medible de crecimiento sostenible."
     },
     "purpose": {
       "label": "Propósito",
-      "heading": "Que ningún equipo tenga que cruzar los dedos antes de un Black Friday, un lanzamiento, o una campaña de marketing. Que las decisiones de infraestructura se tomen con datos, no con esperanza."
+      "heading": "Hacer que la tecnología trabaje para las personas y las empresas, y no al revés."
     },
     "values": {
-      "section_label": "Valores",
+      "section_label": "Nuestros valores",
       "items": [
         {
           "num": "01",
-          "title": "Datos, no opiniones",
-          "body": "Cada número en cada reporte viene de tests y monitoreo real corriendo 24/7. No decimos 'yo creo que'. Decimos 'los datos muestran que'. Si no tenemos el dato, lo medimos antes de opinar."
+          "title": "Evidencia antes que opiniones",
+          "body": "Medimos antes de recomendar. Distinguimos resultados observados, estimaciones y supuestos."
         },
         {
           "num": "02",
-          "title": "Acciones, no listas",
-          "body": "No entregamos listas genéricas de best practices. Entregamos el SQL exacto, la config exacta, el cambio exacto — con la estimación de mejora esperada. 'CREATE INDEX idx_x ON table(col1, col2)' no 'considere optimizar la base de datos'."
+          "title": "Valor antes que complejidad",
+          "body": "Elegimos la solución más sencilla que cumpla el objetivo de negocio."
         },
         {
           "num": "03",
-          "title": "Async por defecto",
-          "body": "Respetamos el tiempo de nuestros clientes y el nuestro. Slack para comunicación, Loom para explicaciones, PDF para reportes. Las reuniones existen cuando realmente importan — no como ritual."
+          "title": "Excelencia en ingeniería",
+          "body": "Diseñamos para el rendimiento, la confiabilidad, la seguridad y la mantenibilidad desde el inicio."
         },
         {
           "num": "04",
-          "title": "Sin lock-in",
-          "body": "Todo lo que construimos usa herramientas open-source: k6, Grafana, OpenTelemetry, Prometheus. Si mañana decides terminar el servicio, todo es tuyo. No creamos dependencia — creamos capacidad."
+          "title": "Innovación responsable",
+          "body": "Utilizamos IA y automatización cuando aportan valor medible, con evaluación, privacidad y supervisión humana."
         },
         {
           "num": "05",
-          "title": "Transferencia de conocimiento",
-          "body": "Nuestro objetivo es que tu equipo aprenda. Workshops, pair programming, code reviews, mentoring. Un buen engagement con Vantx termina cuando tu equipo ya no nos necesita — y ese es nuestro mejor caso de éxito."
+          "title": "Transparencia y confianza",
+          "body": "Acordamos alcance, costos, accesos y limitaciones. Protegemos los datos y la propiedad intelectual."
         },
         {
           "num": "06",
-          "title": "Mejora continua, no proyectos",
-          "body": "No entregamos un reporte que se archiva. Entregamos un ciclo: medir → encontrar → priorizar → implementar → validar. Cada mes el baseline sube. Cada mes el sistema es más confiable. Eso es lo que vendemos."
+          "title": "Conocimiento compartido",
+          "body": "Documentamos decisiones, enseñamos lo aprendido y favorecemos la interoperabilidad."
         }
       ]
     },
     "manifesto": {
-      "label": "Lo que creemos",
+      "label": "Qué guía nuestras decisiones",
       "items": [
-        "La mayoría de los equipos no carecen de herramientas. Carecen de alguien que las opere correctamente.",
-        "Un load test que se corre una vez no es performance engineering. Es un checkbox.",
-        "Las alertas que se ignoran son peores que no tener alertas — crean una falsa sensación de seguridad.",
-        "El costo de un incidente siempre es mayor que el costo de prevenirlo.",
-        "Un dashboard que no responde la pregunta que tienes durante un incidente es decoración, no observabilidad.",
-        "La diferencia entre un tester y un performance engineer es la diferencia entre ejecutar un script y entender la arquitectura.",
-        "100% async no significa 0% comunicación. Significa comunicación eficiente, cuando importa, sin desperdiciar el tiempo de nadie.",
-        "El mejor entregable es el que llega sin que lo pidas, con los datos que necesitas, en el formato que puedes usar."
+        "Toda decisión tecnológica debe vincularse con un objetivo de negocio.",
+        "Una recomendación no es un ahorro hasta que se verifica su impacto.",
+        "El rendimiento, los costos y la confiabilidad deben evaluarse en conjunto.",
+        "La automatización debe eliminar trabajo repetitivo, no responsabilidades.",
+        "Un producto útil resuelve un problema recurrente, no uno de moda.",
+        "La seguridad y la privacidad son requisitos de diseño.",
+        "La documentación y la transferencia de conocimiento forman parte de la entrega.",
+        "Preferimos un resultado validado a una promesa impresionante."
       ]
+    },
+    "about": {
+      "heading": "Ingeniería con propósito de negocio.",
+      "body": "VANTX es una empresa tecnológica chilena con vocación internacional. Combinamos ingeniería especializada, desarrollo de software, automatización e inteligencia artificial aplicada para ayudar a las organizaciones a tomar mejores decisiones tecnológicas. Partimos del problema de negocio, diseñamos la solución adecuada y verificamos su impacto.",
+      "products": "Realizamos proyectos de ingeniería con alcance definido y desarrollamos productos tecnológicos propios, comenzando por VANTX Optimize. Buscamos convertir el conocimiento reutilizable en valor duradero."
+    },
+    "closing": {
+      "heading": "Comencemos por el problema.",
+      "body": "Cuéntanos qué necesitas mejorar. Evaluaremos si un diagnóstico, un proyecto definido o un futuro producto puede ayudarte.",
+      "cta": "Conversemos"
     }
   },
   "qa_page": {

@@ -59,3 +59,6 @@ From critique + copywriting review (2026-03-22).
 - [ ] Check whether official VANTX Company Page already exists; if not, create free page under authorized founder profile (no Premium/ads). Verify slug availability, truthful company size/type, official logo, website, bilingual description, specialties and contact details.
 - [ ] Add verified LinkedIn URL to footer and Organization sameAs; publish launch post, editorial calendar, case studies and technical posts. Maintain consistent branding. Review other free industry directories and GitHub organization profile.
 - [ ] Track monthly search impressions, indexed pages, clicks, AI mentions/citations, discovery calls, qualified leads and conversions. No guarantee of rankings or AI citations.
+
+- [x] Update bilingual About, mission, vision, purpose and values; shared footer with products, solutions, company and contact. Static translation and logo checks passed; browser review pending.
+- [ ] Add verified official LinkedIn link and new resource links only once published.
