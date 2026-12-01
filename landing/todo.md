@@ -30,3 +30,32 @@ From critique + copywriting review (2026-03-22).
 - [ ] **"Also available" per-row CTAs** — Three identical "Book a Call" buttons in a column reads as template, not design. Consider a single CTA at the bottom of the group instead of per-row buttons.
 - [ ] **Stripe checkout transition** — "Start Today" goes to Stripe test link. When live, the jump from warm-parchment-editorial to Stripe's default checkout is a tonal shift. Add a custom Stripe product description that matches brand voice, or add a pre-checkout confirmation step.
 - [ ] **`content-visibility: auto` layout jumps** — `contain-intrinsic-size` estimates on `.pain`, `.compare`, `.faq` are rough. If actual sizes differ, users see visible layout jumps when scrolling. Measure and calibrate.
+
+## 2027 transformation — master backlog (free-first)
+
+### P0: release quality
+- [ ] Fix CI ESLint noninteractive configuration and pin supported Ubuntu/Node; separate landing from portal tests; never update visual baselines automatically. Authenticated and destructive portal tests require isolated staging and explicit approval.
+- [ ] Browser tests EN/ES, mobile/tablet/desktop, navigation, original logo, links, accessibility, screenshots, Lighthouse and budgets; validate Cloudflare preview; no merge without approval.
+- [ ] Align individual service pages, catalogue, mission, CTAs, llms.txt, privacy and metadata; remove test checkout links from public paths, validate prices and availability. Regenerate PDF/DOCX/HTML catalogue outputs from v6 source before distribution.
+- [ ] Implement transparent local ROI calculator, customer discovery and explicitly simulated Optimize demo; no invented results.
+
+### P0/P1: SEO, GEO, AEO and worldwide discovery
+- [ ] Audit indexing, competitors, keywords, backlinks, Core Web Vitals and conversion baseline by country/language.
+- [ ] Crawlable static EN/ES URLs, reciprocal hreflang, canonicals, localized titles/descriptions, sitemap, redirects, semantic HTML, accessible content, social previews and valid Organization/Service/Article schema.
+- [ ] Google Search Console, Bing Webmaster Tools, DNS verification, sitemap submission; assess free IndexNow. Validate robots, status codes, redirects, noindex on previews and legitimate search-crawler access through Cloudflare. Separate search crawling from AI training choices.
+- [ ] Publish buyer-intent pages, technical guides, reproducible benchmarks, calculators, authorized case studies, founder expertise with attribution, sources and clear limitations. No mass AI pages, bought backlinks or invented reviews.
+- [ ] Maintain llms.txt as optional informational index, not a ranking guarantee. Measure citations and mentions across Google/Bing, ChatGPT Search, Gemini, Perplexity and Copilot on a fixed bilingual query set. Track qualified leads and referrals; establish targets after baseline.
+- [ ] Build authority through open source, talks, relevant directories, industry communities and partner links; use local listings only if eligible; avoid fake offices.
+
+### P0/P1: Cloudflare free-tier infrastructure and email
+- [ ] Inventory plan, DNS, Workers, domains, quotas, current mail provider and billing; export rollback configuration. No paid services, add-ons, purchases or quota increases without approval.
+- [ ] Verify production branch main, preview isolation/noindex, canonical host, HTTPS redirects, TLS coverage and Full (strict) where applicable; evaluate DNSSEC with registrar DS and rollback; no HSTS preload until all hosts audited.
+- [ ] Audit free WAF/DDoS protections, rate-limit availability, bot policies, access controls, 2FA and least privilege. Test legitimate crawlers; do not weaken security globally.
+- [ ] Optimize compression, HTTP/3, ETags, cache hit ratio, revalidation for mutable HTML/CSS/JS, long TTL only for immutable assets, asset exclusions and security headers. Do not cache private APIs.
+- [ ] Evaluate free Cloudflare Web Analytics, request/cache metrics and privacy consent; separate staging from production analytics. Confirm current quotas and features before enabling.
+- [ ] Audit MX/SPF/DKIM/DMARC and existing inboxes before touching DNS. Evaluate free Email Routing for hello@, sales@, support@, billing@ with verified destinations if compatible. Routing forwards inbound messages; it does not provide a hosted inbox or ordinary SMTP sending. Evaluate existing outbound provider/free limits separately. Preserve one SPF record, valid DKIM and phased DMARC; test inbound/outbound/replies. Never put secrets or personal forwarding addresses in repo.
+
+### P1: LinkedIn and commercial distribution
+- [ ] Check whether official VANTX Company Page already exists; if not, create free page under authorized founder profile (no Premium/ads). Verify slug availability, truthful company size/type, official logo, website, bilingual description, specialties and contact details.
+- [ ] Add verified LinkedIn URL to footer and Organization sameAs; publish launch post, editorial calendar, case studies and technical posts. Maintain consistent branding. Review other free industry directories and GitHub organization profile.
+- [ ] Track monthly search impressions, indexed pages, clicks, AI mentions/citations, discovery calls, qualified leads and conversions. No guarantee of rankings or AI citations.
