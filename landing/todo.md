@@ -70,3 +70,6 @@ From critique + copywriting review (2026-03-22).
 - [x] Remove Calendly links, widget and preconnect from active landing pages and current v6 catalog source. Use direct email links; count clicks as intent, not confirmed leads.
 - [ ] Verify hello@vantx.io inbound and outbound delivery; confirm public Cal.com URL and create centralized /book route only after validation.
 - [ ] Regenerate current catalogue exports; historical v5 retained unchanged.
+
+- [x] Replace subscription-first service detail pages; add assessment, cloud/FinOps, AI, software, training and Optimize product pages. Independent English/Spanish HTML, canonical and reciprocal hreflang, sitemap and discovery links. Pending browser validation and full localization of homepage/company/legal.
+- [x] Register already locked TypeScript ESLint plugin; CI results pending.

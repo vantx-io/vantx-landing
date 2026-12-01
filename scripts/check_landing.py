@@ -39,6 +39,7 @@ class LandingAudit(unittest.TestCase):
                 path=path.split('?')[0]
                 target=(ROOT/path.lstrip('/') if path.startswith('/') else file.parent/path) if path else file
                 if target.is_dir(): target=target/'index.html'
+                elif not target.is_file() and not target.suffix: target=target.with_suffix('.html')
                 self.assertTrue(target.is_file(),link)
                 if fragment and target.suffix=='.html': self.assertIn(fragment,Page(target.read_text()).ids,link)
             self.assertIn('vantx-logo-horizontal-white.webp',html)

@@ -44,7 +44,8 @@
     "approach": "Nuestra metodología",
     "contact": "Contáctanos",
     "location": "Santiago, Chile · Proyectos internacionales",
-    "navigation": "Navegación del pie de página"
+    "navigation": "Navegación del pie de página",
+    "training": "Formación tecnológica"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -851,6 +852,8 @@
     "q3b": "El ahorro depende de la carga, la facturación y la implementación. Acordamos cómo estimarlo y validarlo en lugar de prometer un porcentaje fijo.",
     "end": "Cuéntanos qué no está funcionando.",
     "endB": "Cuéntanos el desafío inicial por correo para evaluar un diagnóstico o proyecto de alcance definido.",
-    "mail": "Escríbenos"
+    "mail": "Escríbenos",
+    "training": "Formación tecnológica",
+    "trainingB": "Talleres prácticos y transferencia de conocimiento."
   }
 }

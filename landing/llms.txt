@@ -5,18 +5,30 @@
 VANTX is a Chilean technology company with an international outlook. We help organizations evaluate technology costs, improve performance and deliver scoped engineering projects.
 
 ## Products
-- VANTX Optimize — cloud cost and performance intelligence, in development. Early access enquiries: https://vantx.io/#products
+- VANTX Optimize — cloud cost and performance intelligence, in development. Early access enquiries: https://vantx.io/products/optimize
 - Telemetry and AI cost optimization are future product directions.
 
 ## Solutions
 - Technology assessment, cloud and infrastructure optimization, AI and automation, software engineering and integration: https://vantx.io/#services
-- Performance and scalability: https://vantx.io/services/performance.html
-- Observability: https://vantx.io/services/observability.html
-- Reliability: https://vantx.io/services/fractional-sre.html
-- Quality engineering: https://vantx.io/services/qa-tech-lead.html
+- Performance and scalability: https://vantx.io/services/performance
+- Observability: https://vantx.io/services/observability
+- Reliability: https://vantx.io/services/fractional-sre
+- Quality engineering: https://vantx.io/services/qa-tech-lead
 
 Scope, availability, price and acceptance criteria are agreed before commitment. No guaranteed savings or live product availability is implied.
 
 ## Company
 - Mission, vision and values: https://vantx.io/about/mission.html
 - Contact: hello@vantx.io
+
+## Detailed bilingual solution pages
+- Technology assessment: https://vantx.io/services/technology-assessment · https://vantx.io/es/services/technology-assessment
+- Performance & scalability: https://vantx.io/services/performance · https://vantx.io/es/services/performance
+- Cloud & infrastructure optimization: https://vantx.io/services/cloud-finops · https://vantx.io/es/services/cloud-finops
+- Observability: https://vantx.io/services/observability · https://vantx.io/es/services/observability
+- Reliability engineering & SRE: https://vantx.io/services/fractional-sre · https://vantx.io/es/services/fractional-sre
+- AI & automation: https://vantx.io/services/ai-automation · https://vantx.io/es/services/ai-automation
+- Software engineering & integration: https://vantx.io/services/software-engineering · https://vantx.io/es/services/software-engineering
+- Quality engineering: https://vantx.io/services/qa-tech-lead · https://vantx.io/es/services/qa-tech-lead
+- Technology training: https://vantx.io/services/training · https://vantx.io/es/services/training
+- VANTX Optimize: https://vantx.io/products/optimize · https://vantx.io/es/products/optimize
