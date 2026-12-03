@@ -1,7 +1,7 @@
 ---
 title: "VANTX | Service Catalog"
 subtitle: "Technology efficiency and specialized engineering"
-version: "6.1"
+version: "6.2"
 date: "December 2026"
 ---
 
@@ -9,9 +9,20 @@ date: "December 2026"
 
 # VANTX — Service Catalog
 
-**Reduce technology costs. Protect performance.**
+**Engineering that pays off. More value from technology, less cost, risk and uncertainty.**
 
 VANTX helps technology teams identify opportunities, deliver focused engineering projects and validate business outcomes. We work with your existing environment, with defined scope, acceptance criteria and transparent reporting.
+
+## Commercial architecture
+
+| Unit | Purpose |
+|---|---|
+| VANTX Advisory | Independent audits, technology assessment, architecture and prioritized roadmap |
+| VANTX Solutions | Specialized engineering projects with agreed scope and acceptance |
+| VANTX Continuous | Recurring QA, performance, reliability and AI-assisted operations |
+| VANTX Products | Proprietary technology; Optimize in development |
+
+Clients may engage any unit independently. Follow-on implementation is separately contracted and subject to independence requirements. Training is transversal.
 
 ## 1. Service overview
 
@@ -97,7 +108,7 @@ https://vantx.io/ · hello@vantx.io
 
 # Catálogo de servicios — Español
 
-**Reduce los costos tecnológicos. Protege el rendimiento.**
+**Engineering that pays off. Más valor de tu tecnología, menos costo, riesgo e incertidumbre.**
 
 VANTX identifica oportunidades de mejora y desarrolla proyectos de ingeniería con alcance, entregables y criterios de aceptación definidos.
 
@@ -111,6 +122,17 @@ VANTX identifica oportunidades de mejora y desarrolla proyectos de ingeniería c
 | Desarrollo e integración de software | APIs, modernización, implementación, pruebas y documentación según alcance |
 | Ingeniería de calidad | Estrategia de pruebas, automatización y controles CI/CD |
 | Formación tecnológica | Talleres prácticos y material reutilizable |
+
+### Arquitectura comercial
+
+| Unidad | Propósito |
+|---|---|
+| VANTX Advisory | Auditoría independiente, diagnóstico, arquitectura y roadmap |
+| VANTX Solutions | Proyectos de ingeniería con alcance y aceptación definidos |
+| VANTX Continuous | QA, performance, confiabilidad y operaciones asistidas por IA |
+| VANTX Products | Tecnología propia; Optimize en desarrollo |
+
+La contratación de cada unidad puede ser independiente. La implementación posterior se contrata por separado y respeta las exigencias de independencia. Formación transversal.
 
 ### Auditoría técnica independiente y robustez de software
 - Auditoría de arquitectura; deuda técnica y mantenibilidad; infraestructura, escalabilidad y costos; evaluación de rendimiento, madurez y estabilidad; pruebas de capacidad, carga, concurrencia y estrés; evaluación de procesos QA; diagnóstico consolidado con roadmap a 30/60/90 días; implementación de testing automatizado y capacitación.

@@ -777,12 +777,12 @@
     "placeholder_logo": "Logos de clientes próximamente."
   },
   "home2027": {
-    "kicker": "Eficiencia tecnológica e ingeniería",
-    "h1": "Reduce los costos tecnológicos.",
-    "h2": "Protege el rendimiento.",
-    "lead": "Ayudamos a las empresas a identificar dónde el gasto en infraestructura y el esfuerzo de ingeniería dejan de aportar valor, decidir qué cambiar y medir el resultado.",
-    "call": "Conversemos sobre tu desafío",
-    "explore": "Conoce Optimize",
+    "kicker": "Engineering that pays off",
+    "h1": "Más valor de tu tecnología.",
+    "h2": "Menos costo, riesgo e incertidumbre.",
+    "lead": "Ayudamos a las organizaciones a evaluar, optimizar y evolucionar sus plataformas digitales. Ingeniería, datos e IA aplicados a resultados de negocio medibles.",
+    "call": "Conversemos sobre tu diagnóstico",
+    "explore": "Conoce nuestras soluciones",
     "example": "Una decisión de optimización",
     "exampleNote": "Flujo ilustrativo",
     "a1": "¿Por qué estamos pagando?",
@@ -814,8 +814,8 @@
     "w3": "Verificar",
     "w3b": "Comparar el costo y rendimiento resultantes.",
     "future": "La optimización de costos de telemetría e IA forma parte del roadmap futuro.",
-    "sol": "02 / Soluciones",
-    "solH": "Proyectos de ingeniería con un propósito claro.",
+    "sol": "02 / Ingeniería especializada",
+    "solH": "Capacidades que responden a riesgos reales del negocio.",
     "solB": "Comienza con un alcance, evidencia y criterios de aceptación definidos. Proponemos el trabajo que tiene sentido para tu plataforma.",
     "s1": "Auditoría tecnológica",
     "s1b": "Auditoría independiente de arquitectura, deuda técnica, mantenibilidad y roadmap a 30/60/90 días.",
@@ -865,6 +865,17 @@
     "continuity": "Servicios de continuidad",
     "continuityH": "Mantén las mejoras después del diagnóstico.",
     "continuityB": "QA y Performance Continuo (Base / Pro), Fractional SRE asistido por IA e implementación de observabilidad. Acordamos cobertura, capacidad y límites de uso antes de contratar.",
-    "continuityCta": "Explorar servicios de continuidad"
+    "continuityCta": "Explorar servicios de continuidad",
+    "units": "Cuatro capacidades complementarias",
+    "unitsH": "Evaluar. Mejorar. Sostener. Escalar.",
+    "unitsB": "Comienza por la modalidad que necesitas. Las auditorías independientes conservan su independencia; la implementación y la continuidad son decisiones separadas.",
+    "unit1": "VANTX Advisory",
+    "unit1b": "Auditoría independiente, arquitectura, deuda técnica y roadmap priorizado.",
+    "unit2": "VANTX Solutions",
+    "unit2b": "Proyectos de ingeniería en performance, cloud, observabilidad, calidad y automatización.",
+    "unit3": "VANTX Continuous",
+    "unit3b": "QA, performance y confiabilidad asistida por IA con capacidad y cobertura acordadas.",
+    "unit4": "VANTX Products",
+    "unit4b": "Tecnología propia: VANTX Optimize está en desarrollo; consulta por acceso anticipado."
   }
 }

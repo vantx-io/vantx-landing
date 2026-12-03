@@ -87,3 +87,7 @@ From critique + copywriting review (2026-03-22).
 - [ ] Confirm generalized pricing, limits, availability, package naming and optional combinations before publishing a rate card.
 - [ ] Prepare public portfolio with authorized case studies and clearly separate founder experience, partner work and direct clients. Obtain permission before publishing client or associate names, logos, metrics or testimonials.
 - [ ] Regenerate PDF/DOCX catalogue and verify all pages visually; production release remains subject to approval.
+
+### Commercial architecture
+- [x] Organize public positioning around Advisory, Solutions, Continuous and Products; update homepage and bilingual catalog v6.2, retain independence and product development status.
+- [ ] Dedicated buyer-oriented landing pages, portfolio with publication authorization, commercial catalog exports and complete browser validation.

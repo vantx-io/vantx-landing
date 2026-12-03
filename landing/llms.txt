@@ -40,3 +40,6 @@ Scope, availability, price and acceptance criteria are agreed before commitment.
 - Independent architecture and maintainability audits, consolidated 30/60/90-day roadmap: https://vantx.io/services/technology-assessment
 - QA and performance continuity Base / Pro, AI-assisted Fractional SRE and observability implementation: https://vantx.io/services/continuous-engineering · https://vantx.io/es/services/continuous-engineering
 - Scope and coverage are agreed per engagement; optional 24/7 AI triage is read-only and not continuous human response.
+
+## Commercial architecture
+VANTX Advisory: independent technology audits and improvement roadmaps. VANTX Solutions: scoped specialist engineering projects. VANTX Continuous: recurring engineering under agreed terms. VANTX Products: proprietary technology in development. Independent auditing excludes our own implementation; follow-on work depends on client procurement and independence rules.

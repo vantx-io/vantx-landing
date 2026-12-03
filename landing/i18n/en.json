@@ -777,12 +777,12 @@
     "placeholder_logo": "Client logos added as engagements close."
   },
   "home2027": {
-    "kicker": "Technology efficiency & engineering",
-    "h1": "Reduce technology costs.",
-    "h2": "Protect performance.",
-    "lead": "We help businesses identify where infrastructure spend and engineering effort stop delivering value, decide what to change, and measure the outcome.",
-    "call": "Discuss your challenge",
-    "explore": "Explore Optimize",
+    "kicker": "Engineering that pays off",
+    "h1": "More value from your technology.",
+    "h2": "Less cost, risk and uncertainty.",
+    "lead": "We help organizations assess, optimize and evolve digital platforms. Engineering, data and AI applied to measurable business outcomes.",
+    "call": "Discuss a technology assessment",
+    "explore": "Explore our solutions",
     "example": "An optimization decision",
     "exampleNote": "Illustrative workflow",
     "a1": "What are we paying for?",
@@ -814,8 +814,8 @@
     "w3": "Verify",
     "w3b": "Compare resulting cost and performance.",
     "future": "Telemetry and AI cost optimization are future product directions.",
-    "sol": "02 / Solutions",
-    "solH": "Engineering projects with a clear purpose.",
+    "sol": "02 / Specialized engineering",
+    "solH": "Capabilities that address real business risks.",
     "solB": "Start with a defined scope, evidence and acceptance criteria. We propose the work that makes sense for your platform.",
     "s1": "Technology assessment",
     "s1b": "Independent architecture audit, technical debt, maintainability and 30/60/90-day roadmap.",
@@ -865,6 +865,17 @@
     "continuity": "Continuous engineering",
     "continuityH": "Keep the gains after the assessment.",
     "continuityB": "Continuous QA and performance (Base / Pro), AI-assisted Fractional SRE and observability implementation. Agree coverage, capacity and usage limits before contracting.",
-    "continuityCta": "Explore continuity plans"
+    "continuityCta": "Explore continuity plans",
+    "units": "Four complementary capabilities",
+    "unitsH": "Assess. Improve. Sustain. Scale.",
+    "unitsB": "Start with the engagement that fits your needs. Independent audits remain independent; implementation and continuity are separate decisions.",
+    "unit1": "VANTX Advisory",
+    "unit1b": "Independent audits, architecture, technical debt and a prioritized improvement roadmap.",
+    "unit2": "VANTX Solutions",
+    "unit2b": "Scoped engineering projects in performance, cloud, observability, quality and automation.",
+    "unit3": "VANTX Continuous",
+    "unit3b": "Recurring QA, performance and AI-assisted reliability, with agreed capacity and coverage.",
+    "unit4": "VANTX Products",
+    "unit4b": "Technology of our own: VANTX Optimize is in development; ask about early access."
   }
 }
