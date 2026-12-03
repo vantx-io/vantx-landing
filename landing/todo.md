@@ -80,3 +80,10 @@ From critique + copywriting review (2026-03-22).
 - [x] Fix Playwright baseURL placement, Supabase notification row structural type and PromiseLike error handling in Stripe webhook; verify typecheck in CI (not yet confirmed).
 - [x] Add credential-free Wrangler dry-run job, exclude internal landing notes from asset upload, deduplicate headers, and document Cloudflare build settings.
 - [ ] Inspect actual Cloudflare failure log and verify dashboard build root, command, token and preview deployment. Dry-run does not establish account-side deploy success.
+
+### Expanded public service portfolio
+- [x] Add independent technical audits, debt and maintainability, cost allocation, performance maturity, QA assessment and testing implementation; 30/60/90-day roadmap and five-step methodology. EN/ES pages and commercial catalogue v6.1 updated.
+- [x] Add continuity options (QA Base/Pro, Performance Base/Pro, AI-assisted Fractional SRE, observability implementation) with conditional scope and human approval; no client-specific rates or commitments published.
+- [ ] Confirm generalized pricing, limits, availability, package naming and optional combinations before publishing a rate card.
+- [ ] Prepare public portfolio with authorized case studies and clearly separate founder experience, partner work and direct clients. Obtain permission before publishing client or associate names, logos, metrics or testimonials.
+- [ ] Regenerate PDF/DOCX catalogue and verify all pages visually; production release remains subject to approval.

@@ -1,8 +1,8 @@
 ---
 title: "VANTX | Service Catalog"
 subtitle: "Technology efficiency and specialized engineering"
-version: "6.0"
-date: "November 2026"
+version: "6.1"
+date: "December 2026"
 ---
 
 ![](assets/logo.png){ width=30% }
@@ -51,6 +51,22 @@ Evaluate scoped backend, frontend, API, data and platform modernization projects
 ### Quality Engineering & SRE
 Design test strategy, automation and release gates; support SLO programs, incident practices, runbooks and capacity planning. Dedicated coverage, incident response SLAs and managed services are separately scoped, not implied.
 
+### Independent technical audit and software robustness
+- Architecture audit; technical debt and maintainability evaluation; infrastructure, scalability and technology cost analysis; performance maturity and stability evaluation; capacity, load, concurrency and stress testing; QA process evaluation; consolidated executive and technical diagnosis with 30/60/90-day roadmap; implementation of automated tests and practical team training.
+- Evidence and versioned deliverables, written acceptance criteria, synthetic test data, least-privilege access and written authorization for production testing. Independent audits exclude VANTX's own implementation; remediation is a separately scoped engagement. Where appropriate, a second specialist reviews architecture, infrastructure and performance findings before delivery.
+
+### Optional continuity services
+| Service | Typical scope |
+|---|---|
+| Continuous QA — Base | Critical-flow regression, functional testing, defect reporting and release-readiness review. |
+| Continuous QA — Pro | Base plus automated suites, API and exploratory tests and quality metrics; agreed release cadence. |
+| Continuous Performance — Base | Monthly load regression on agreed flows, maintained scripts, trend report and scoped support. |
+| Continuous Performance — Pro | Base plus new flows, CI performance regression gates and unit-cost dashboards when data allows. |
+| AI-assisted Fractional SRE | SLOs, alerts, error budgets, postmortems and business dashboards; agreed senior SRE hours and optional 24/7 automated triage, read-only diagnosis and human-approved actions. |
+| Observability implementation | One-time setup: agreed instrumentation with OpenTelemetry, monitoring platform, SLOs, dashboards, alerts and operational handover. |
+
+All recurring plans are quoted according to agreed coverage, hours, cadence, execution limits, tooling and availability. Automated 24/7 AI alert diagnosis is not 24/7 human coverage. No autonomous production changes.
+
 ## 3. Products
 
 **VANTX Optimize — in development.** A proposed platform to connect infrastructure costs with workload performance and validate optimization opportunities. Early access enquiries welcome. Telemetry Optimize and AI Optimize are roadmap directions, not generally available products.
@@ -69,7 +85,7 @@ Prices, taxes, infrastructure charges, deliverables, timeframes, exclusions, IP 
 
 ## 5. Delivery and acceptance
 
-Discover → Baseline → Prioritize → Implement → Validate → Report.
+Discover → Quantify → Prioritize → Execute → Validate.
 
 Agree scope, dependencies, access, acceptance tests and data handling before execution. Read-only access by default; use controlled experiments and approval for changes. Deliver evidence, limitations and next steps. Do not attribute founder or employer work to VANTX without authorization.
 
@@ -96,6 +112,22 @@ VANTX identifica oportunidades de mejora y desarrolla proyectos de ingeniería c
 | Ingeniería de calidad | Estrategia de pruebas, automatización y controles CI/CD |
 | Formación tecnológica | Talleres prácticos y material reutilizable |
 
+### Auditoría técnica independiente y robustez de software
+- Auditoría de arquitectura; deuda técnica y mantenibilidad; infraestructura, escalabilidad y costos; evaluación de rendimiento, madurez y estabilidad; pruebas de capacidad, carga, concurrencia y estrés; evaluación de procesos QA; diagnóstico consolidado con roadmap a 30/60/90 días; implementación de testing automatizado y capacitación.
+- Alcance escrito, evidencia reproducible, entregables versionados, datos sintéticos, mínimo privilegio y autorización escrita para pruebas productivas. La auditoría independiente excluye nuestro propio trabajo; la remediación se contrata por separado. Cuando corresponda, un segundo especialista revisa hallazgos de arquitectura, infraestructura y rendimiento.
+
+### Servicios opcionales de continuidad
+| Servicio | Alcance típico |
+|---|---|
+| QA Continuo — Base | Regresión de flujos críticos, pruebas funcionales, reporte de defectos y revisión de preparación de releases. |
+| QA Continuo — Pro | Base más suites automatizadas, pruebas de API y exploratorias y métricas de calidad; cadencia de releases acordada. |
+| Performance Continuo — Base | Regresión mensual de carga en flujos acordados, mantenimiento de scripts, informe de tendencias y soporte acotado. |
+| Performance Continuo — Pro | Base más nuevos flujos, gates de regresión de rendimiento en CI y dashboards de costo unitario cuando los datos lo permiten. |
+| Fractional SRE asistido por IA | SLO, alertas, error budgets, postmortems y dashboards de negocio; horas acordadas de SRE senior y guardia automatizada opcional 24/7, diagnóstico de lectura y acciones con aprobación humana. |
+| Implementación de observabilidad | Implementación por proyecto: instrumentación acordada con OpenTelemetry, plataforma de monitoreo, SLO, dashboards, alertas y traspaso operativo. |
+
+Cotización según alcance, horas, cadencia, límites de ejecución, cobertura, herramientas y disponibilidad. La guardia 24/7 con IA es automatizada, no atención humana continua. Sin cambios autónomos en producción.
+
 ### Modalidades
 
 Diagnóstico, proyecto por entregables, sprint de ingeniería, servicio gestionado mensual o formación. Cada propuesta define alcance, disponibilidad, precio, impuestos, dependencias, plazos, exclusiones y aceptación. No se garantiza un porcentaje de ahorro sin evidencia.
@@ -106,6 +138,6 @@ VANTX Optimize se encuentra en desarrollo. Las consultas de acceso anticipado pe
 
 ### Cómo trabajamos
 
-Entender el problema, medir la línea base, priorizar, ejecutar el alcance acordado y verificar resultados. Aprobación previa para cambios de infraestructura y acceso mínimo necesario.
+Descubrir → Cuantificar → Priorizar → Ejecutar → Validar. Aprobación previa para cambios de infraestructura y acceso mínimo necesario.
 
 Contacto: hello@vantx.io · https://vantx.io/
