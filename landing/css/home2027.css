@@ -38,7 +38,7 @@
 .oh-service{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(7rem,auto);align-items:center;gap:1.5rem;padding:1.45rem 0;border-bottom:1px solid var(--color-border)}
 .oh-service p{margin:0}
 .oh-service .oh-link{justify-self:end}
-.oh-method{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;padding:0;margin:2.5rem 0 0}
+.oh-method{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2rem;padding:0;margin:2.5rem 0 0}
 .oh-method .oh-step{display:block}
 .oh-method h3{margin-top:.65rem}
 .oh-faq details{padding:1.1rem 0;border-top:1px solid var(--color-border-strong)}
