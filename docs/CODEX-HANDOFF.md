@@ -189,3 +189,21 @@ Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
   boundary: Cloudflare MCP has read access, but Wrangler needs a token in a
   non-interactive shell. Do not request or commit that token; owner OAuth/API
   setup is the remaining authorization for remote Preview validation.
+
+### Delegation compatibility
+
+The runtime does not advertise the originally prescribed `gpt-6.1-luna` and
+`gpt-6.1-sol` identifiers. The owner authorized this compatibility mapping for
+this project session:
+
+| Work | Compatible model |
+| --- | --- |
+| Architecture, high-complexity implementation, independent verification | `gpt-6-astra` |
+| Exploration and bounded implementation | `gpt-5.6-luna` |
+
+This changes model selection only. The existing controls remain mandatory:
+read-only mapping before writes, exact skill-path injection, explicit edit
+surfaces, RED/GREEN evidence where applicable, risk classification, independent
+verification for named high-risk items, no production deployment, and parent
+spot-checks before delivery. If a compatible model is unavailable, stop the
+affected delegated unit and report it rather than silently bypassing delegation.
