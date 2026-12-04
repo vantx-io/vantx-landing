@@ -115,5 +115,63 @@ or updated; availability is not a security audit of every upstream skill.
   model substitution before required mapping/independent verification;
   do not silently bypass the repository's delegation rules.
 
-This documentation-only update has structural checks, not a runtime RED/GREEN
-test. Implementation of the diagnosed P0 fixes remains pending.
+The preceding environment-only update had structural checks only. The local P0
+correction below includes observed RED/GREEN evidence and the independent
+visual audit evidence follows it.
+
+## Local P0 correction — 2026-12-04
+
+Baseline for this correction: `3d851c4`. The owner approved `gpt-6-astra` as
+the available substitute for required ODD mapping and verification. The earlier
+model blocker is resolved for this work; no harness configuration was edited.
+
+- Installed the existing portal lockfile using Node 22.18.0 and
+  `npm ci --ignore-scripts --no-audit --no-fund`. No dependency versions or
+  lockfiles changed. npm warned about the existing Next.js 14.2.18 version;
+  security remediation requires a separate scoped investigation before release.
+- Restored three client FK `Relationships` tuples in `platform/src/lib/types.ts`,
+  matching committed migrations. No SQL, queries, runtime logic, credentials or
+  permissions changed. Added a compile-only `.ts` regression fixture for joins
+  and unchanged plain query results; it does not execute database requests.
+- Added empty static-only `previews`, updated CI's Wrangler pin to 4.171.0,
+  and reconciled the deployment runbook. Dashboard command remains unchanged.
+- RED observed: the new Preview test failed on missing configuration; typecheck
+  reproduced all three original TS2352 errors plus the three new join assertions.
+- GREEN observed: Python landing checks (2), calculator test file (1), all landing
+  JS syntax checks, TypeScript including the regression fixture, i18n parity
+  (313 keys), and lint (zero errors, 17 existing warnings).
+- Mocked portal suite: 109 tests in 11 files passed with an environment cleared
+  of credentials. The first sandboxed run failed 13 local HTTP tests with
+  `listen EPERM`; the authorized outside-sandbox rerun passed. No test timeout,
+  security check or assertion was weakened.
+- Wrangler 4.171.0 local dry-run passed: 93 assets read, no bindings, no upload.
+  npm metadata verified Node >=22.12.0 and MIT OR Apache-2.0 licensing before
+  fetching this exact version into temporary cache.
+- Independent verification and native review are pending for this candidate.
+  No correction commit, push, remote Preview deployment or account changes have
+  occurred yet. Remote noindex/HTTP checks, EN/ES browser smoke and Lighthouse
+  remain pending; local checks are not release approval.
+
+Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
+
+### Browser and audit evidence — 2026-12-04
+
+- Local static server was inspected through both Playwright MCP and Chrome
+  DevTools MCP at `http://127.0.0.1:4173/index.html`. Both exposed the expected
+  bilingual navigation, one H1, semantic main/footer landmarks, original logo,
+  service/product links, calculator link, legal links and keyboard skip link.
+- Chrome DevTools Lighthouse on the local landing scored Accessibility 100,
+  Best Practices 100 and SEO 100. Agentic Browsing scored 67: the only failed
+  agentic audit was the llms.txt recommendation. The accessibility audit found
+  one label-content-name mismatch on the language toggle; its localized aria
+  labels now include the visible `EN`/`ES` text. Re-run Lighthouse after this
+  correction before release. No client data or external analytics were used.
+- No remote Preview URL was returned. Wrangler CLI Preview creation was not
+  attempted with a token: Cloudflare MCP authentication is valid, but no
+  `CLOUDFLARE_API_TOKEN` is present for non-interactive Wrangler. No token was
+  requested or written. The Preview remains unverified remotely.
+- Performance, accessibility, SEO, GEO and AEO are audited here as a bounded
+  local baseline, not a field ranking or conversion claim. Lighthouse lab
+  scores do not establish Core Web Vitals p75. GEO/AEO content review confirms
+  explicit scope, availability, limitations and bilingual links; no ranking or
+  citation guarantee is made.

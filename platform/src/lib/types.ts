@@ -64,14 +64,26 @@ export type Database = {
         Insert: Partial<Omit<Subscription, "id" | "created_at">> &
           Pick<Subscription, "client_id" | "plan" | "status">;
         Update: Partial<Subscription>;
-        Relationships: [];
+        Relationships: [{
+          foreignKeyName: "subscriptions_client_id_fkey";
+          columns: ["client_id"];
+          isOneToOne: false;
+          referencedRelation: "clients";
+          referencedColumns: ["id"];
+        }];
       };
       payments: {
         Row: Payment;
         Insert: Partial<Omit<Payment, "id" | "created_at">> &
           Pick<Payment, "client_id" | "amount" | "status">;
         Update: Partial<Payment>;
-        Relationships: [];
+        Relationships: [{
+          foreignKeyName: "payments_client_id_fkey";
+          columns: ["client_id"];
+          isOneToOne: false;
+          referencedRelation: "clients";
+          referencedColumns: ["id"];
+        }];
       };
       test_results: {
         Row: TestResult;
@@ -112,7 +124,13 @@ export type Database = {
         Insert: Partial<Omit<Task, "id" | "created_at" | "updated_at">> &
           Pick<Task, "client_id" | "title" | "priority" | "status">;
         Update: Partial<Task>;
-        Relationships: [];
+        Relationships: [{
+          foreignKeyName: "tasks_client_id_fkey";
+          columns: ["client_id"];
+          isOneToOne: false;
+          referencedRelation: "clients";
+          referencedColumns: ["id"];
+        }];
       };
       task_comments: {
         Row: TaskComment;

@@ -80,6 +80,9 @@ From critique + copywriting review (2026-03-22).
 - [x] Fix Playwright baseURL placement, Supabase notification row structural type and PromiseLike error handling in Stripe webhook; verify typecheck in CI (not yet confirmed).
 - [x] Add credential-free Wrangler dry-run job, exclude internal landing notes from asset upload, deduplicate headers, and document Cloudflare build settings.
 - [ ] Inspect actual Cloudflare failure log and verify dashboard build root, command, token and preview deployment. Dry-run does not establish account-side deploy success.
+- [x] Inspect actual branch build log: root `/`, empty build command, branch-only trigger, `npx wrangler preview` failing on missing `previews`. Add isolated static Preview configuration and align CI dry-run to observed Wrangler 4.171.0; local dry-run passed. Remote Preview/noindex validation remains pending.
+- [x] Restore client foreign-key relationship metadata for payments, subscriptions and tasks from committed SQL migrations. Observe failing type regression before correction, then passing typecheck, mocked unit tests (109), lint (17 warnings) and i18n (313 keys). Live development schema comparison remains pending.
+- [ ] Review the installation warning for the existing Next.js 14.2.18 dependency separately; no dependency upgrades were included in the P0 type/configuration correction.
 
 ### Expanded public service portfolio
 - [x] Add independent technical audits, debt and maintainability, cost allocation, performance maturity, QA assessment and testing implementation; 30/60/90-day roadmap and five-step methodology. EN/ES pages and commercial catalogue v6.1 updated.

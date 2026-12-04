@@ -14,6 +14,12 @@ class Page(HTMLParser):
         for key in ('href','src'):
             if tag in ('a','link','img','script') and a.get(key): self.refs.append(a[key])
 class LandingAudit(unittest.TestCase):
+    def test_preview_configuration(self):
+        config=json.loads((ROOT.parent/'wrangler.jsonc').read_text())
+        self.assertEqual(config['name'],'vantx-landing')
+        self.assertEqual(config['assets']['directory'],'landing')
+        self.assertEqual(config.get('previews'),{})
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
         pages=['index.html','about/mission.html','partials/nav.html','partials/footer.html']

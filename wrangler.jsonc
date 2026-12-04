@@ -8,6 +8,7 @@
   "assets": {
     "directory": "landing"
   },
+  "previews": {},
   "compatibility_flags": [
     "nodejs_compat"
   ]
