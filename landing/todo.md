@@ -91,3 +91,7 @@ From critique + copywriting review (2026-03-22).
 ### Commercial architecture
 - [x] Organize public positioning around Advisory, Solutions, Continuous and Products; update homepage and bilingual catalog v6.2, retain independence and product development status.
 - [ ] Dedicated buyer-oriented landing pages, portfolio with publication authorization, commercial catalog exports and complete browser validation.
+
+### Local Codex handoff
+- [x] Commit AGENTS.md, executable bootstrap, master brief, quickstart, public-safe handoff and project-local skills. Local execution and authentication still pending.
+- [ ] Run bootstrap locally; verify MCP permissions and official skill provenance. Resume P0 in master brief and update handoff.

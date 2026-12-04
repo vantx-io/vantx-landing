@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Bootstrap syntax
+        run: bash -n scripts/bootstrap-codex.sh
       - run: python3 scripts/check_landing.py
       - name: JavaScript syntax
         run: for file in landing/js/*.js; do node --check "$file"; done
