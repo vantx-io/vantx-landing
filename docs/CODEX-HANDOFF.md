@@ -147,10 +147,13 @@ model blocker is resolved for this work; no harness configuration was edited.
 - Wrangler 4.171.0 local dry-run passed: 93 assets read, no bindings, no upload.
   npm metadata verified Node >=22.12.0 and MIT OR Apache-2.0 licensing before
   fetching this exact version into temporary cache.
-- Independent verification and native review are pending for this candidate.
-  No correction commit, push, remote Preview deployment or account changes have
-  occurred yet. Remote noindex/HTTP checks, EN/ES browser smoke and Lighthouse
-  remain pending; local checks are not release approval.
+- Independent verification reproduced the baseline TS errors and confirmed the
+  candidate typecheck; its second verifier run stopped at the runtime usage
+  limit before its optional scratch probes completed. Native review assessment
+  remains unavailable because this environment's read-only `.git` filesystem
+  cannot create the review index. Commit `2792f39` was pushed to the authorized
+  feature branch. Remote noindex/HTTP checks remain pending; local checks are
+  not release approval.
 
 Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
 
@@ -175,3 +178,14 @@ Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
   scores do not establish Core Web Vitals p75. GEO/AEO content review confirms
   explicit scope, availability, limitations and bilingual links; no ranking or
   citation guarantee is made.
+
+### Delivery status
+
+- P0 correction commit: `2792f39eed700d4b0dc003780ac915f434bbed84`.
+- Remote branch was verified at this exact SHA after push. PR #3 checks were
+  queued at the time of this handoff update; final CI conclusions must be read
+  from GitHub rather than inferred locally.
+- Cloudflare Preview creation is blocked only at the CLI authentication
+  boundary: Cloudflare MCP has read access, but Wrangler needs a token in a
+  non-interactive shell. Do not request or commit that token; owner OAuth/API
+  setup is the remaining authorization for remote Preview validation.
