@@ -90,13 +90,13 @@ export async function POST(req: Request) {
           const billingUrl = invoice.hosted_invoice_url || "";
 
           // Check preferences before sending (NOTIF-12, D-23)
-          supabase
+          void Promise.resolve(supabase
             .from("users")
             .select("id")
             .eq("client_id", sub.client_id)
             .eq("role", "client")
             .limit(1)
-            .single()
+            .single())
             .then(async ({ data: user }) => {
               if (!user) return;
 
@@ -191,13 +191,13 @@ export async function POST(req: Request) {
           const billingUrl = invoice.hosted_invoice_url || "";
 
           // Check preferences before sending (NOTIF-12, D-23)
-          supabase
+          void Promise.resolve(supabase
             .from("users")
             .select("id")
             .eq("client_id", sub.client_id)
             .eq("role", "client")
             .limit(1)
-            .single()
+            .single())
             .then(async ({ data: user }) => {
               if (!user) return;
 

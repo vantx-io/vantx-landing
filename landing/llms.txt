@@ -1,78 +1,45 @@
-# Vantx
+# VANTX
 
-> Managed performance engineering, observability, and fractional SRE at startup speed.
+> Technology efficiency and specialized engineering.
 
-Vantx is the external Performance and SRE team for scaling tech companies. We deliver monitoring, load testing, observability, and reliability practices as a managed subscription — so engineering teams focus on shipping, not firefighting.
+VANTX is a Chilean technology company with an international outlook. We help organizations evaluate technology costs, improve performance and deliver scoped engineering projects.
 
-## Services
+## Products
+- VANTX Optimize — cloud cost and performance intelligence, in development. Early access enquiries: https://vantx.io/products/optimize
+- Telemetry and AI cost optimization are future product directions.
 
-### Performance as a Service — $5,995/month
-Continuous load testing, synthetic monitoring 24/7, and monthly capacity planning. Know your limits before your users do.
-- Measured capacity baseline (Max TPS, breakpoint, p95)
-- Uptime + synthetic monitoring 24/7
-- Monthly load test + capacity planning report
-- Weekly Lighthouse CI scans (Core Web Vitals trending)
-- Real-time Grafana dashboards
-- Weekly report via Slack, monthly PDF report
-- Entry option: Performance Checkup — $2,995 one-time (5-day assessment)
+## Solutions
+- Technology assessment, cloud and infrastructure optimization, AI and automation, software engineering and integration: https://vantx.io/#services
+- Performance and scalability: https://vantx.io/services/performance
+- Observability: https://vantx.io/services/observability
+- Reliability: https://vantx.io/services/fractional-sre
+- Quality engineering: https://vantx.io/services/qa-tech-lead
 
-URL: https://vantx.io/services/performance.html
+Scope, availability, price and acceptance criteria are agreed before commitment. No guaranteed savings or live product availability is implied.
 
-### Observability as a Service
-Diagnose any incident in 30 seconds. Alerts your team trusts, dashboards that answer questions, telemetry bill reduced 30–50%.
-- OpenTelemetry instrumentation (up to 5 services)
-- Business-aligned SLOs + error budget tracking
-- 10–15 Grafana dashboards (RED + USE methodology)
-- Monthly alert review + service onboarding
-- Telemetry cost optimization (cardinality analysis, log sampling)
-- Quarterly 2h team workshop
+## Company
+- Mission, vision and values: https://vantx.io/about/mission.html
+- Contact: hello@vantx.io
 
-URL: https://vantx.io/services/observability.html
+## Detailed bilingual solution pages
+- Technology assessment: https://vantx.io/services/technology-assessment · https://vantx.io/es/services/technology-assessment
+- Performance & scalability: https://vantx.io/services/performance · https://vantx.io/es/services/performance
+- Cloud & infrastructure optimization: https://vantx.io/services/cloud-finops · https://vantx.io/es/services/cloud-finops
+- Observability: https://vantx.io/services/observability · https://vantx.io/es/services/observability
+- Reliability engineering & SRE: https://vantx.io/services/fractional-sre · https://vantx.io/es/services/fractional-sre
+- AI & automation: https://vantx.io/services/ai-automation · https://vantx.io/es/services/ai-automation
+- Software engineering & integration: https://vantx.io/services/software-engineering · https://vantx.io/es/services/software-engineering
+- Quality engineering: https://vantx.io/services/qa-tech-lead · https://vantx.io/es/services/qa-tech-lead
+- Technology training: https://vantx.io/services/training · https://vantx.io/es/services/training
+- VANTX Optimize: https://vantx.io/products/optimize · https://vantx.io/es/products/optimize
 
-### Fractional SRE
-Senior SRE embedded in your team. Incident command, post-mortems, reliability roadmap — $150K expertise at a flat monthly rate.
-- Embedded in your workflow (Slack, PR reviews, standups)
-- Architecture review + reliability roadmap (weeks 1–2)
-- Incident command + structured post-mortems
-- P1 escalation: 15 min response
-- SLO program definition + monthly reviews
+## Free resource
+- Cloud savings and ROI calculator (illustrative, local calculation): https://vantx.io/resources/cloud-savings-calculator · https://vantx.io/es/resources/cloud-savings-calculator
 
-URL: https://vantx.io/services/fractional-sre.html
+## Independent audits and continuity
+- Independent architecture and maintainability audits, consolidated 30/60/90-day roadmap: https://vantx.io/services/technology-assessment
+- QA and performance continuity Base / Pro, AI-assisted Fractional SRE and observability implementation: https://vantx.io/services/continuous-engineering · https://vantx.io/es/services/continuous-engineering
+- Scope and coverage are agreed per engagement; optional 24/7 AI triage is read-only and not continuous human response.
 
-### Fractional QA Tech Lead
-Test strategy, automation framework, CI/CD gates, and mentoring.
-- Test coverage audit + strategy document (week 1)
-- Automation framework (Playwright / Cypress / Selenium)
-- CI/CD integration with PR-level test gates
-- Contract testing (Pact) + visual regression
-- Pair programming, code reviews, workshops
-
-URL: https://vantx.io/services/qa-tech-lead.html
-
-## Model
-
-Inspired by DesignJoy: flat monthly subscription, no hourly tracking, no surprise invoices. Pause or cancel anytime. Month-to-month, no lock-in, no exit fees. 100% async by default (Slack, Loom, PDF reports). 100% open-source stack — k6, Grafana, OpenTelemetry, Prometheus, Playwright. Everything we build is yours.
-
-## Target Audience
-
-CTOs and engineering managers at scaling companies (Series A–C, 50–500 employees) who lack dedicated performance engineering, SRE, or observability talent. Primarily in Latin America, Spain, and the United States.
-
-## Tech Stack
-
-k6 (load testing), Grafana (dashboards), OpenTelemetry (instrumentation), Prometheus (metrics), Playwright (synthetic monitoring + E2E), Lighthouse CI (web performance).
-
-## Contact
-
-- Website: https://vantx.io
-- Email: hello@vantx.io
-- Book a call: https://calendly.com/hello-vantx/15min
-
-## Links
-
-- [Performance as a Service](https://vantx.io/services/performance.html)
-- [Observability as a Service](https://vantx.io/services/observability.html)
-- [Fractional SRE](https://vantx.io/services/fractional-sre.html)
-- [Fractional QA Tech Lead](https://vantx.io/services/qa-tech-lead.html)
-- [Mission & Values](https://vantx.io/about/mission.html)
-- [Privacy Policy](https://vantx.io/legal/privacy.html)
-- [Terms of Service](https://vantx.io/legal/terms.html)
+## Commercial architecture
+VANTX Advisory: independent technology audits and improvement roadmaps. VANTX Solutions: scoped specialist engineering projects. VANTX Continuous: recurring engineering under agreed terms. VANTX Products: proprietary technology in development. Independent auditing excludes our own implementation; follow-on work depends on client procurement and independence rules.

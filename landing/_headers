@@ -1,6 +1,6 @@
 # ==========================================================================
-# Cloudflare Pages — Custom HTTP Headers
-# https://developers.cloudflare.com/pages/configuration/headers/
+# Cloudflare Workers Static Assets — Custom HTTP Headers
+# https://developers.cloudflare.com/workers/static-assets/headers/
 #
 # Cloudflare automatically applies Brotli/gzip compression for text assets
 # and HTTP/2 multiplexing — no configuration needed for those.
@@ -8,13 +8,29 @@
 
 # --- HTML pages: short cache, always revalidate ---
 # Ensures content updates reach users quickly while CDN serves fresh copies
+/services/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/products/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/resources/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/es/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/about/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/legal/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
-  X-Content-Type-Options: nosniff
 
 /
   Cache-Control: public, max-age=0, must-revalidate
-  X-Content-Type-Options: nosniff
 
 # --- Fonts: immutable (woff2 files never change in place) ---
 /fonts/*
@@ -23,13 +39,11 @@
 
 # --- CSS: long-lived (change frequency is low, Cloudflare purges on deploy) ---
 /css/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
-  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=0, must-revalidate
 
 # --- JS: long-lived ---
 /js/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
-  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=0, must-revalidate
 
 # --- Images: long-lived (logos, favicons, OG image) ---
 /img/*
@@ -37,16 +51,15 @@
 
 # --- i18n JSON: moderate cache (changes with content updates) ---
 /i18n/*
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=0, must-revalidate
 
 # --- Partials: short cache (nav/footer HTML fragments) ---
 /partials/*
-  Cache-Control: public, max-age=300, stale-while-revalidate=3600
-  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=0, must-revalidate
 
 # --- Security headers: all pages ---
 /*
   X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()

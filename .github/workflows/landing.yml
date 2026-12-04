@@ -1,0 +1,34 @@
+name: Landing quality
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  landing-static:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bootstrap syntax
+        run: bash -n scripts/bootstrap-codex.sh
+      - run: python3 scripts/check_landing.py
+      - name: JavaScript syntax
+        run: for file in landing/js/*.js; do node --check "$file"; done
+      - name: Calculator unit tests
+        run: node --test scripts/cloud-roi.test.cjs
+  workers-dry-run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate Workers configuration without deploying
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: npx --yes wrangler@4.171.0 deploy --dry-run --outdir "${RUNNER_TEMP}/vantx-worker"

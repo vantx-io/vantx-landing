@@ -2,42 +2,59 @@
   "lang": {
     "code": "es",
     "toggle_label": "EN",
-    "toggle_aria": "Cambiar a Inglés"
+    "toggle_aria": "EN — Cambiar a Inglés"
   },
   "nav": {
     "services": "Servicios",
     "see_pricing": "Ver Precios",
     "pricing": "Precios",
-    "about": "Acerca de",
+    "about": "Quiénes somos",
     "login": "Login",
-    "cta": "Agendar Call",
+    "cta": "Contáctanos",
     "logo_aria": "Vantx — Inicio",
-    "skip_link": "Ir al contenido"
+    "skip_link": "Ir al contenido",
+    "products": "Productos",
+    "solutions": "Soluciones",
+    "method": "Metodología"
   },
   "credibility": {
     "summary": "10+ años en ingeniería de performance y SRE. Stack 100% open-source — k6, Grafana, OpenTelemetry. Todo lo que construimos es tuyo."
   },
   "footer": {
-    "tagline": "Ingeniería de performance gestionada, a velocidad startup.",
-    "services_heading": "Servicios",
-    "observability": "Observabilidad como Servicio",
-    "performance": "Performance como Servicio",
-    "sre": "SRE Fraccional",
-    "qa": "QA Tech Lead Fraccional",
+    "tagline": "Eficiencia tecnológica e ingeniería especializada. Desde Chile, con vocación internacional.",
+    "services_heading": "Soluciones",
+    "observability": "Observabilidad",
+    "performance": "Rendimiento y escalabilidad",
+    "sre": "Ingeniería de confiabilidad",
+    "qa": "Ingeniería de calidad",
     "company_heading": "Empresa",
-    "mission": "Misión & Valores",
-    "company_heading": "Empresa",
-    "about": "Nosotros",
+    "mission": "Misión, visión y valores",
+    "about": "Quiénes somos",
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio",
-    "copyright": "© 2026 Vantx Engineering"
+    "copyright": "© 2026 VANTX. Todos los derechos reservados.",
+    "products_heading": "Productos",
+    "optimize": "VANTX Optimize — en desarrollo",
+    "early": "Consultas de acceso anticipado",
+    "assessment": "Auditoría tecnológica",
+    "cloud": "Cloud y FinOps",
+    "ai": "IA y automatización",
+    "software": "Ingeniería de software",
+    "contact_heading": "Contacto",
+    "approach": "Nuestra metodología",
+    "contact": "Contáctanos",
+    "location": "Santiago, Chile · Proyectos internacionales",
+    "navigation": "Navegación del pie de página",
+    "training": "Formación tecnológica",
+    "calculator": "Calculadora de ahorro cloud",
+    "continuity": "Servicios de continuidad"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
     "headline": "Tus sistemas son lentos.\nTu equipo no sabe por qué.",
     "headline_accent": "Nosotros sí.",
     "subheadline": "Tu equipo externo de performance y SRE. Gestionamos monitoreo, load testing y observabilidad — para que tus ingenieros se enfoquen en entregar.",
-    "cta_primary": "Agendar Call",
+    "cta_primary": "Contáctanos",
     "cta_secondary": "Ver Servicios"
   },
   "pain": {
@@ -64,7 +81,7 @@
   "services": {
     "heading": "Qué entregamos",
     "waitlist_prefix": "También disponible:",
-    "see_all": "Ver todos los servicios \u2192",
+    "see_all": "Ver todos los servicios →",
     "onetime_or": "O empieza con",
     "perf_checkup": {
       "name": "Performance Checkup",
@@ -176,15 +193,15 @@
   },
   "cta_section": {
     "heading": "¿Listo para dejar de adivinar?",
-    "subheading": "Agenda una llamada de 15 minutos — revisamos tu arquitectura y te mostramos exactamente dónde falla bajo carga.",
-    "sub_performance": "Agenda una llamada de 15 minutos. Te mostramos la capacidad real de tu sistema y exactamente dónde falla bajo carga.",
-    "sub_observability": "Agenda una llamada de 15 minutos. Revisamos tu stack de monitoreo y te mostramos qué falta.",
-    "sub_sre": "Agenda una llamada de 15 minutos. Mapeamos tus principales riesgos de confiabilidad y te mostramos qué arreglar primero.",
-    "sub_qa": "Agenda una llamada de 15 minutos. Evaluamos tu cobertura de tests y te mostramos los gaps que más importan.",
+    "subheading": "Escríbenos para conversar sobre tus desafíos tecnológicos.",
+    "sub_performance": "Cuéntanos tus desafíos de rendimiento y capacidad.",
+    "sub_observability": "Cuéntanos tus necesidades de observabilidad.",
+    "sub_sre": "Cuéntanos tus desafíos de confiabilidad.",
+    "sub_qa": "Cuéntanos tus necesidades de calidad y automatización.",
     "sub_mission": "Agenda una llamada de 15 minutos. Revisamos tu setup y te mostramos exactamente qué mejoraríamos primero.",
-    "cta_primary": "Empezar",
+    "cta_primary": "Conversemos sobre tu proyecto",
     "cta_join": "Empezar hoy",
-    "cta_secondary": "Agendar Call",
+    "cta_secondary": "Contáctanos",
     "latam_headline": "¿Empresa o startup en Latinoamérica o España?",
     "latam_desc": "Adaptamos precios a tu región. Agenda una llamada y consulta por tu descuento.",
     "latam_cta": "Consultar Descuento"
@@ -203,8 +220,8 @@
     "step3_body": "Llamada de 15 minutos para revisar tu stack, definir prioridades y alinear los primeros entregables.",
     "step4_title": "Primeros resultados en 5 días",
     "step4_body": "Espera tu primer baseline de capacidad, dashboards o auditoría en la primera semana.",
-    "cta_text": "¿Quieres agendar el kickoff ahora?",
-    "cta": "Agendar Kickoff Call",
+    "cta_text": "¿Quieres coordinar el inicio del proyecto?",
+    "cta": "Coordinar por correo",
     "cta_email": "Escríbenos"
   },
   "obs_page": {
@@ -302,10 +319,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "\u00bfCon qu\u00e9 herramientas de monitoreo se integran?", "answer": "Trabajamos con las herramientas que ya tienes \u2014 Datadog, Grafana, Prometheus, New Relic, CloudWatch y otras. Configuramos y extendemos tu stack actual, no lo reemplazamos." },
-        "1": { "question": "\u00bfC\u00f3mo reducen nuestra factura de telemetr\u00eda?", "answer": "Auditando la cardinalidad de m\u00e9tricas y pol\u00edticas de retenci\u00f3n. La mayor\u00eda de los equipos almacenan datos de alta resoluci\u00f3n que nunca consultan. Los identificamos y depuramos \u2014 t\u00edpicamente 30\u201350% de reducci\u00f3n en el primer mes." },
-        "2": { "question": "\u00bfReemplazan nuestro monitoreo actual?", "answer": "No. Construimos sobre lo que tienes, arreglamos lo que est\u00e1 roto y agregamos lo que falta. Nuestro objetivo es un sistema que tu equipo entienda y controle \u2014 no una dependencia de nosotros." },
-        "3": { "question": "\u00bfQu\u00e9 tan r\u00e1pido vemos resultados?", "answer": "Correcciones en dashboards y alertas son visibles en la primera semana. Una l\u00ednea base completa de observabilidad \u2014 cobertura de servicios, SLOs definidos, ruido reducido \u2014 t\u00edpicamente est\u00e1 lista al final del primer mes." }
+        "0": {
+          "question": "¿Con qué herramientas de monitoreo se integran?",
+          "answer": "Trabajamos con las herramientas que ya tienes — Datadog, Grafana, Prometheus, New Relic, CloudWatch y otras. Configuramos y extendemos tu stack actual, no lo reemplazamos."
+        },
+        "1": {
+          "question": "¿Cómo reducen nuestra factura de telemetría?",
+          "answer": "Auditando la cardinalidad de métricas y políticas de retención. La mayoría de los equipos almacenan datos de alta resolución que nunca consultan. Los identificamos y depuramos — típicamente 30–50% de reducción en el primer mes."
+        },
+        "2": {
+          "question": "¿Reemplazan nuestro monitoreo actual?",
+          "answer": "No. Construimos sobre lo que tienes, arreglamos lo que está roto y agregamos lo que falta. Nuestro objetivo es un sistema que tu equipo entienda y controle — no una dependencia de nosotros."
+        },
+        "3": {
+          "question": "¿Qué tan rápido vemos resultados?",
+          "answer": "Correcciones en dashboards y alertas son visibles en la primera semana. Una línea base completa de observabilidad — cobertura de servicios, SLOs definidos, ruido reducido — típicamente está lista al final del primer mes."
+        }
       }
     }
   },
@@ -404,81 +433,103 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "\u00bfQu\u00e9 tan embebido est\u00e1 el SRE en nuestro equipo?", "answer": "Tan embebido como necesites. Nos unimos a tu Slack, asistimos a los standups y estamos disponibles durante tu horario laboral. Somos un miembro funcional del equipo \u2014 no una cola de tickets." },
-        "1": { "question": "\u00bfQu\u00e9 pasa durante un incidente activo?", "answer": "Nos unimos al bridge del incidente, ayudamos a coordinar la respuesta y nos aseguramos de que las personas correctas est\u00e9n en el lugar correcto. Despu\u00e9s del incidente, escribimos el postmortem y hacemos seguimiento de los action items." },
-        "2": { "question": "\u00bfBrindan cobertura de on-call?", "answer": "La cobertura de rotaci\u00f3n on-call est\u00e1 disponible como add-on. La suscripci\u00f3n base cubre disponibilidad en horario laboral y coaching de respuesta a incidentes. Cons\u00faltanos sobre cobertura extendida durante el onboarding." },
-        "3": { "question": "\u00bfQu\u00e9 entregan en los primeros 30 d\u00edas?", "answer": "Una l\u00ednea base de confiabilidad: runbooks documentados para tus 5 principales modos de falla, objetivos de SLO para tus servicios cr\u00edticos, y un backlog priorizado de trabajo de confiabilidad. La mayor\u00eda de los equipos dicen que la segunda semana ya se siente diferente." }
+        "0": {
+          "question": "¿Qué tan embebido está el SRE en nuestro equipo?",
+          "answer": "Tan embebido como necesites. Nos unimos a tu Slack, asistimos a los standups y estamos disponibles durante tu horario laboral. Somos un miembro funcional del equipo — no una cola de tickets."
+        },
+        "1": {
+          "question": "¿Qué pasa durante un incidente activo?",
+          "answer": "Nos unimos al bridge del incidente, ayudamos a coordinar la respuesta y nos aseguramos de que las personas correctas estén en el lugar correcto. Después del incidente, escribimos el postmortem y hacemos seguimiento de los action items."
+        },
+        "2": {
+          "question": "¿Brindan cobertura de on-call?",
+          "answer": "La cobertura de rotación on-call está disponible como add-on. La suscripción base cubre disponibilidad en horario laboral y coaching de respuesta a incidentes. Consúltanos sobre cobertura extendida durante el onboarding."
+        },
+        "3": {
+          "question": "¿Qué entregan en los primeros 30 días?",
+          "answer": "Una línea base de confiabilidad: runbooks documentados para tus 5 principales modos de falla, objetivos de SLO para tus servicios críticos, y un backlog priorizado de trabajo de confiabilidad. La mayoría de los equipos dicen que la segunda semana ya se siente diferente."
+        }
       }
     }
   },
   "mission_page": {
-    "meta_title": "Misión & Valores — Vantx",
-    "meta_description": "La misión de Vantx: que cada equipo de tecnología sepa exactamente cómo se comporta su sistema bajo carga — y tenga un plan concreto para mejorarlo.",
+    "meta_title": "Quiénes somos | Misión, visión y valores — VANTX",
+    "meta_description": "VANTX es una empresa tecnológica chilena enfocada en eficiencia, rendimiento, confiabilidad, automatización e IA responsable.",
     "header": {
-      "sub": "Performance Engineering · Observability · Fractional SRE",
-      "headline": "La confiabilidad es una práctica, no un producto."
+      "sub": "Quiénes somos",
+      "headline": "La tecnología debe generar valor, no complejidad."
     },
     "mission": {
       "label": "Misión",
-      "heading": "Que cada equipo de tecnología sepa exactamente cómo se comporta su sistema bajo carga — y tenga un plan concreto para mejorarlo.",
-      "body": "Cerramos el gap entre 'tener herramientas' y 'usarlas bien'. Hacemos que el monitoreo, el testing, y la observabilidad funcionen de forma continua y confiable — como una capacidad gestionada que mejora cada mes, no como un proyecto que se termina y se olvida."
+      "heading": "Hacer que la tecnología sea más eficiente, confiable y valiosa para las organizaciones.",
+      "body": "Combinamos ingeniería, automatización e inteligencia aplicada para resolver problemas reales, reducir costos innecesarios, fortalecer plataformas digitales y ayudar a los equipos a innovar con confianza. Medimos los resultados y compartimos el conocimiento que los hace posibles."
     },
     "vision": {
       "label": "Visión",
-      "heading": "Ser el equipo externo de Performance y SRE al que las empresas tech de Americas recurren cuando necesitan que su sistema sea confiable — sin construir un equipo interno de 10 personas para lograrlo.",
-      "body": "En 3 años, cada empresa tech en LATAM y US que necesite performance engineering, observabilidad, o prácticas SRE debería pensar en Vantx como la primera opción: más rápido que contratar, más profundo que un tool, y más confiable que hacerlo solos."
+      "heading": "Convertirnos en un referente internacional en eficiencia tecnológica e inteligencia de ingeniería.",
+      "body": "Aspiramos a construir productos y soluciones que acerquen la ingeniería avanzada a más organizaciones y conviertan la tecnología en una fuente medible de crecimiento sostenible."
     },
     "purpose": {
       "label": "Propósito",
-      "heading": "Que ningún equipo tenga que cruzar los dedos antes de un Black Friday, un lanzamiento, o una campaña de marketing. Que las decisiones de infraestructura se tomen con datos, no con esperanza."
+      "heading": "Hacer que la tecnología trabaje para las personas y las empresas, y no al revés."
     },
     "values": {
-      "section_label": "Valores",
+      "section_label": "Nuestros valores",
       "items": [
         {
           "num": "01",
-          "title": "Datos, no opiniones",
-          "body": "Cada número en cada reporte viene de tests y monitoreo real corriendo 24/7. No decimos 'yo creo que'. Decimos 'los datos muestran que'. Si no tenemos el dato, lo medimos antes de opinar."
+          "title": "Evidencia antes que opiniones",
+          "body": "Medimos antes de recomendar. Distinguimos resultados observados, estimaciones y supuestos."
         },
         {
           "num": "02",
-          "title": "Acciones, no listas",
-          "body": "No entregamos listas genéricas de best practices. Entregamos el SQL exacto, la config exacta, el cambio exacto — con la estimación de mejora esperada. 'CREATE INDEX idx_x ON table(col1, col2)' no 'considere optimizar la base de datos'."
+          "title": "Valor antes que complejidad",
+          "body": "Elegimos la solución más sencilla que cumpla el objetivo de negocio."
         },
         {
           "num": "03",
-          "title": "Async por defecto",
-          "body": "Respetamos el tiempo de nuestros clientes y el nuestro. Slack para comunicación, Loom para explicaciones, PDF para reportes. Las reuniones existen cuando realmente importan — no como ritual."
+          "title": "Excelencia en ingeniería",
+          "body": "Diseñamos para el rendimiento, la confiabilidad, la seguridad y la mantenibilidad desde el inicio."
         },
         {
           "num": "04",
-          "title": "Sin lock-in",
-          "body": "Todo lo que construimos usa herramientas open-source: k6, Grafana, OpenTelemetry, Prometheus. Si mañana decides terminar el servicio, todo es tuyo. No creamos dependencia — creamos capacidad."
+          "title": "Innovación responsable",
+          "body": "Utilizamos IA y automatización cuando aportan valor medible, con evaluación, privacidad y supervisión humana."
         },
         {
           "num": "05",
-          "title": "Transferencia de conocimiento",
-          "body": "Nuestro objetivo es que tu equipo aprenda. Workshops, pair programming, code reviews, mentoring. Un buen engagement con Vantx termina cuando tu equipo ya no nos necesita — y ese es nuestro mejor caso de éxito."
+          "title": "Transparencia y confianza",
+          "body": "Acordamos alcance, costos, accesos y limitaciones. Protegemos los datos y la propiedad intelectual."
         },
         {
           "num": "06",
-          "title": "Mejora continua, no proyectos",
-          "body": "No entregamos un reporte que se archiva. Entregamos un ciclo: medir → encontrar → priorizar → implementar → validar. Cada mes el baseline sube. Cada mes el sistema es más confiable. Eso es lo que vendemos."
+          "title": "Conocimiento compartido",
+          "body": "Documentamos decisiones, enseñamos lo aprendido y favorecemos la interoperabilidad."
         }
       ]
     },
     "manifesto": {
-      "label": "Lo que creemos",
+      "label": "Qué guía nuestras decisiones",
       "items": [
-        "La mayoría de los equipos no carecen de herramientas. Carecen de alguien que las opere correctamente.",
-        "Un load test que se corre una vez no es performance engineering. Es un checkbox.",
-        "Las alertas que se ignoran son peores que no tener alertas — crean una falsa sensación de seguridad.",
-        "El costo de un incidente siempre es mayor que el costo de prevenirlo.",
-        "Un dashboard que no responde la pregunta que tienes durante un incidente es decoración, no observabilidad.",
-        "La diferencia entre un tester y un performance engineer es la diferencia entre ejecutar un script y entender la arquitectura.",
-        "100% async no significa 0% comunicación. Significa comunicación eficiente, cuando importa, sin desperdiciar el tiempo de nadie.",
-        "El mejor entregable es el que llega sin que lo pidas, con los datos que necesitas, en el formato que puedes usar."
+        "Toda decisión tecnológica debe vincularse con un objetivo de negocio.",
+        "Una recomendación no es un ahorro hasta que se verifica su impacto.",
+        "El rendimiento, los costos y la confiabilidad deben evaluarse en conjunto.",
+        "La automatización debe eliminar trabajo repetitivo, no responsabilidades.",
+        "Un producto útil resuelve un problema recurrente, no uno de moda.",
+        "La seguridad y la privacidad son requisitos de diseño.",
+        "La documentación y la transferencia de conocimiento forman parte de la entrega.",
+        "Preferimos un resultado validado a una promesa impresionante."
       ]
+    },
+    "about": {
+      "heading": "Ingeniería con propósito de negocio.",
+      "body": "VANTX es una empresa tecnológica chilena con vocación internacional. Combinamos ingeniería especializada, desarrollo de software, automatización e inteligencia artificial aplicada para ayudar a las organizaciones a tomar mejores decisiones tecnológicas. Partimos del problema de negocio, diseñamos la solución adecuada y verificamos su impacto.",
+      "products": "Realizamos proyectos de ingeniería con alcance definido y desarrollamos productos tecnológicos propios, comenzando por VANTX Optimize. Buscamos convertir el conocimiento reutilizable en valor duradero."
+    },
+    "closing": {
+      "heading": "Comencemos por el problema.",
+      "body": "Cuéntanos qué necesitas mejorar. Evaluaremos si un diagnóstico, un proyecto definido o un futuro producto puede ayudarte.",
+      "cta": "Conversemos"
     }
   },
   "qa_page": {
@@ -576,10 +627,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "\u00bfCon qu\u00e9 frameworks de testing trabajan?", "answer": "Somos agnósticos al framework: Jest, Vitest, Playwright, Cypress, Pytest, RSpec. Usamos lo que mejor se adapte a tu stack. Si no tienes nada, recomendamos según tu lenguaje y tama\u00f1o de equipo." },
-        "1": { "question": "\u00bfEscriben los tests o ense\u00f1an a nuestro equipo?", "answer": "Ambas cosas, por fases. Escribimos la primera capa de cobertura para establecer patrones y velocidad \u2014 luego ense\u00f1amos a tus ingenieros el mismo enfoque para que puedan mantenerlo de forma independiente." },
-        "2": { "question": "\u00bfCu\u00e1nto tarda nuestro equipo en ser aut\u00f3nomo?", "answer": "T\u00edpicamente 60\u201390 d\u00edas para una independencia significativa. No optimizamos para la dependencia \u2014 un equipo que no nos necesita despu\u00e9s de 90 d\u00edas es un caso de \u00e9xito que queremos contar." },
-        "3": { "question": "\u00bfCu\u00e1l es su objetivo de cobertura?", "answer": "No perseguimos un porcentaje de cobertura \u2014 perseguimos cobertura significativa de los caminos cr\u00edticos. Un 40% de cobertura que cubra tu flujo de checkout vale m\u00e1s que un 90% de cobertura de funciones utilitarias." }
+        "0": {
+          "question": "¿Con qué frameworks de testing trabajan?",
+          "answer": "Somos agnósticos al framework: Jest, Vitest, Playwright, Cypress, Pytest, RSpec. Usamos lo que mejor se adapte a tu stack. Si no tienes nada, recomendamos según tu lenguaje y tamaño de equipo."
+        },
+        "1": {
+          "question": "¿Escriben los tests o enseñan a nuestro equipo?",
+          "answer": "Ambas cosas, por fases. Escribimos la primera capa de cobertura para establecer patrones y velocidad — luego enseñamos a tus ingenieros el mismo enfoque para que puedan mantenerlo de forma independiente."
+        },
+        "2": {
+          "question": "¿Cuánto tarda nuestro equipo en ser autónomo?",
+          "answer": "Típicamente 60–90 días para una independencia significativa. No optimizamos para la dependencia — un equipo que no nos necesita después de 90 días es un caso de éxito que queremos contar."
+        },
+        "3": {
+          "question": "¿Cuál es su objetivo de cobertura?",
+          "answer": "No perseguimos un porcentaje de cobertura — perseguimos cobertura significativa de los caminos críticos. Un 40% de cobertura que cubra tu flujo de checkout vale más que un 90% de cobertura de funciones utilitarias."
+        }
       }
     }
   },
@@ -688,10 +751,22 @@
     },
     "faq": {
       "items": {
-        "0": { "question": "\u00bfQu\u00e9 herramientas de performance usan?", "answer": "Usamos herramientas de profiling nativas de tu stack \u2014 flame graphs, APM traces, browser DevTools, load testing con k6 o Gatling. Optimizamos con tu toolchain existente, sin agregar nuevos vendors." },
-        "1": { "question": "\u00bfC\u00f3mo miden el impacto?", "answer": "Benchmarks antes y despu\u00e9s en las m\u00e9tricas que importan: latencia p50/p95/p99, throughput, error rates, Core Web Vitals. Cada optimizaci\u00f3n se entrega con evidencia medida." },
-        "2": { "question": "\u00bfLas optimizaciones romper\u00e1n funcionalidad existente?", "answer": "No hacemos cambios sin validaci\u00f3n. Cada optimizaci\u00f3n pasa por tu pipeline de CI existente y se prueba bajo carga realista antes de producci\u00f3n. Cero sorpresas." },
-        "3": { "question": "\u00bfQu\u00e9 resultados son realistas en el primer mes?", "answer": "Una l\u00ednea base completa de performance, tus 3 principales cuellos de botella identificados y corregidos, y un roadmap para los pr\u00f3ximos 90 d\u00edas. La mayor\u00eda de los equipos ven una mejora del 30\u201360% en sus endpoints m\u00e1s lentos en la segunda semana." }
+        "0": {
+          "question": "¿Qué herramientas de performance usan?",
+          "answer": "Usamos herramientas de profiling nativas de tu stack — flame graphs, APM traces, browser DevTools, load testing con k6 o Gatling. Optimizamos con tu toolchain existente, sin agregar nuevos vendors."
+        },
+        "1": {
+          "question": "¿Cómo miden el impacto?",
+          "answer": "Benchmarks antes y después en las métricas que importan: latencia p50/p95/p99, throughput, error rates, Core Web Vitals. Cada optimización se entrega con evidencia medida."
+        },
+        "2": {
+          "question": "¿Las optimizaciones romperán funcionalidad existente?",
+          "answer": "No hacemos cambios sin validación. Cada optimización pasa por tu pipeline de CI existente y se prueba bajo carga realista antes de producción. Cero sorpresas."
+        },
+        "3": {
+          "question": "¿Qué resultados son realistas en el primer mes?",
+          "answer": "Una línea base completa de performance, tus 3 principales cuellos de botella identificados y corregidos, y un roadmap para los próximos 90 días. La mayoría de los equipos ven una mejora del 30–60% en sus endpoints más lentos en la segunda semana."
+        }
       }
     }
   },
@@ -700,5 +775,107 @@
     "heading": "Lo que dicen los clientes",
     "placeholder_quote": "Testimonio de cliente próximamente. Contáctanos para conocer la experiencia de nuestros primeros clientes.",
     "placeholder_logo": "Logos de clientes próximamente."
+  },
+  "home2027": {
+    "kicker": "Engineering that pays off",
+    "h1": "Más valor de tu tecnología.",
+    "h2": "Menos costo, riesgo e incertidumbre.",
+    "lead": "Ayudamos a las organizaciones a evaluar, optimizar y evolucionar sus plataformas digitales. Ingeniería, datos e IA aplicados a resultados de negocio medibles.",
+    "call": "Conversemos sobre tu diagnóstico",
+    "explore": "Conoce nuestras soluciones",
+    "example": "Una decisión de optimización",
+    "exampleNote": "Flujo ilustrativo",
+    "a1": "¿Por qué estamos pagando?",
+    "a1b": "Costo de infraestructura y uso de recursos.",
+    "a2": "¿Qué debemos proteger?",
+    "a2b": "Latencia, throughput y objetivos de confiabilidad.",
+    "a3": "¿Qué podemos cambiar de forma segura?",
+    "a3b": "Un experimento con criterios de aceptación definidos.",
+    "signal": "Una recomendación no es un ahorro hasta que se verifica.",
+    "problem": "Comienza por el problema de negocio",
+    "problemH": "¿Dónde cuesta más de lo necesario tu tecnología?",
+    "p1": "El gasto cloud sigue creciendo",
+    "p1b": "Comprende los costos unitarios y la capacidad ociosa antes de recortar recursos.",
+    "p2": "La demanda expone cuellos de botella",
+    "p2b": "Mide los flujos críticos, la capacidad y el escalado antes del próximo pico.",
+    "p3": "El trabajo manual retrasa las entregas",
+    "p3b": "Identifica procesos repetitivos donde la automatización pueda aportar valor medible.",
+    "prod": "01 / Productos",
+    "prodH": "VANTX Optimize",
+    "prodLine": "Eficiencia cloud validada mediante rendimiento.",
+    "prodB": "Estamos desarrollando una plataforma que relaciona costos cloud y comportamiento de las aplicaciones para validar decisiones de optimización frente a objetivos de servicio acordados.",
+    "status": "En desarrollo · Consultas de acceso anticipado",
+    "early": "Consulta por acceso anticipado",
+    "flow": "Flujo previsto del producto",
+    "w1": "Identificar",
+    "w1b": "Relacionar gasto y uso de recursos.",
+    "w2": "Validar",
+    "w2b": "Probar cambios frente a umbrales de rendimiento.",
+    "w3": "Verificar",
+    "w3b": "Comparar el costo y rendimiento resultantes.",
+    "future": "La optimización de costos de telemetría e IA forma parte del roadmap futuro.",
+    "sol": "02 / Ingeniería especializada",
+    "solH": "Capacidades que responden a riesgos reales del negocio.",
+    "solB": "Comienza con un alcance, evidencia y criterios de aceptación definidos. Proponemos el trabajo que tiene sentido para tu plataforma.",
+    "s1": "Auditoría tecnológica",
+    "s1b": "Auditoría independiente de arquitectura, deuda técnica, mantenibilidad y roadmap a 30/60/90 días.",
+    "s2": "Rendimiento y escalabilidad",
+    "s2b": "Madurez de rendimiento, estabilidad, capacidad, carga, estrés, concurrencia y regresión continua.",
+    "s3": "Optimización cloud e infraestructura",
+    "s3b": "Infraestructura, dimensionamiento, escalabilidad y costo por tenant, usuario activo o transacción.",
+    "s4": "Observabilidad y confiabilidad",
+    "s4b": "Implementación de OpenTelemetry, SLO, dashboards de negocio y Fractional SRE.",
+    "s5": "IA y automatización",
+    "s5b": "Agentes de IA para diagnóstico de alertas, correlación de señales y reportes con aprobación humana.",
+    "s6": "Ingeniería de software e integración",
+    "s6b": "Evaluamos proyectos de integración de APIs, modernización y desarrollo. Confirmamos alcance y disponibilidad antes de comprometernos.",
+    "s7": "Ingeniería de calidad",
+    "s7b": "Evaluación de madurez QA, automatización funcional, API y regresión, quality gates y capacitación.",
+    "detail": "Ver detalles",
+    "scope": "Evaluar alcance",
+    "method": "Cómo trabajamos",
+    "methodH": "Evidencia antes de implementar.",
+    "m1": "Entender",
+    "m1b": "Acordamos flujos críticos, contexto, alcance y criterios de aceptación.",
+    "m2": "Cuantificar",
+    "m2b": "Medimos la línea base con evidencia reproducible.",
+    "m3": "Priorizar",
+    "m3b": "Comparamos impacto, riesgo y esfuerzo.",
+    "m4": "Ejecutar",
+    "m4b": "Entregamos artefactos versionados dentro del alcance acordado.",
+    "proof": "Rigor técnico. Claridad comercial.",
+    "proofB": "Trabajamos con estándares abiertos y herramientas como k6, Grafana y OpenTelemetry, adaptándonos a tu stack. Acordamos alcance, accesos y entregables antes de iniciar un proyecto.",
+    "faq": "Antes de comenzar",
+    "q1": "¿Optimize está disponible hoy?",
+    "q1b": "Optimize está en desarrollo. Consulta por acceso anticipado. Los proyectos de ingeniería se evalúan por separado.",
+    "q2": "¿Tenemos que reemplazar nuestras herramientas?",
+    "q2b": "No damos por hecha ninguna migración. Revisamos tu entorno y recomendamos cambios justificados por la evidencia.",
+    "q3": "¿Cuánto vamos a ahorrar?",
+    "q3b": "El ahorro depende de la carga, la facturación y la implementación. Acordamos cómo estimarlo y validarlo en lugar de prometer un porcentaje fijo.",
+    "end": "Cuéntanos qué no está funcionando.",
+    "endB": "Cuéntanos el desafío inicial por correo para evaluar un diagnóstico o proyecto de alcance definido.",
+    "mail": "Escríbenos",
+    "training": "Formación tecnológica",
+    "trainingB": "Talleres prácticos y transferencia de conocimiento.",
+    "resources": "Recursos gratuitos de ingeniería",
+    "resourcesBody": "Estima un escenario de eficiencia cloud con supuestos explícitos de costos y ahorro.",
+    "resourcesCta": "Usar la calculadora de ahorro cloud",
+    "m5": "Validar",
+    "m5b": "Verificamos evidencia con el cliente y transferimos conocimiento reproducible.",
+    "continuity": "Servicios de continuidad",
+    "continuityH": "Mantén las mejoras después del diagnóstico.",
+    "continuityB": "QA y Performance Continuo (Base / Pro), Fractional SRE asistido por IA e implementación de observabilidad. Acordamos cobertura, capacidad y límites de uso antes de contratar.",
+    "continuityCta": "Explorar servicios de continuidad",
+    "units": "Cuatro capacidades complementarias",
+    "unitsH": "Evaluar. Mejorar. Sostener. Escalar.",
+    "unitsB": "Comienza por la modalidad que necesitas. Las auditorías independientes conservan su independencia; la implementación y la continuidad son decisiones separadas.",
+    "unit1": "VANTX Advisory",
+    "unit1b": "Auditoría independiente, arquitectura, deuda técnica y roadmap priorizado.",
+    "unit2": "VANTX Solutions",
+    "unit2b": "Proyectos de ingeniería en performance, cloud, observabilidad, calidad y automatización.",
+    "unit3": "VANTX Continuous",
+    "unit3b": "QA, performance y confiabilidad asistida por IA con capacidad y cobertura acordadas.",
+    "unit4": "VANTX Products",
+    "unit4b": "Tecnología propia: VANTX Optimize está en desarrollo; consulta por acceso anticipado."
   }
 }

@@ -7,7 +7,7 @@ on:
 
 jobs:
   lint-and-typecheck:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: platform
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
           cache-dependency-path: platform/package-lock.json
       - run: npm ci
@@ -23,7 +23,7 @@ jobs:
       - run: npm run type-check
 
   unit-tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: lint-and-typecheck
     defaults:
       run:
@@ -32,14 +32,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
           cache-dependency-path: platform/package-lock.json
       - run: npm ci
       - run: npm test -- --run
 
   e2e-tests:
-    runs-on: ubuntu-latest
+    if: ${{ vars.ENABLE_ISOLATED_PORTAL_E2E == 'true' && github.event_name == 'push' }}
+    environment: portal-staging
+    runs-on: ubuntu-24.04
     needs: lint-and-typecheck
     defaults:
       run:
@@ -49,15 +51,23 @@ jobs:
       NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
       E2E_EMAIL: ${{ secrets.E2E_EMAIL }}
       E2E_PASSWORD: ${{ secrets.E2E_PASSWORD }}
+      E2E_EMAIL_B: ${{ secrets.E2E_EMAIL_B }}
+      E2E_PASSWORD_B: ${{ secrets.E2E_PASSWORD_B }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
           cache-dependency-path: platform/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      - name: Require isolated staging credentials
+        run: |
+          for key in NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_ANON_KEY E2E_EMAIL E2E_PASSWORD E2E_EMAIL_B E2E_PASSWORD_B SUPABASE_SERVICE_ROLE_KEY; do
+            test -n "${!key}" || { echo "Missing staging variable: $key"; exit 1; }
+          done
       - run: npx playwright test
       - uses: actions/upload-artifact@v4
         if: failure()
@@ -66,7 +76,7 @@ jobs:
           path: platform/playwright-report/
 
   i18n-check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: lint-and-typecheck
     defaults:
       run:
@@ -75,5 +85,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
       - run: node scripts/check-i18n.js

@@ -1,0 +1,13 @@
+/* Resource pages: no framework or external requests. */
+.roi-form{display:grid;gap:1.25rem}
+.roi-form h2{font-size:1.45rem}
+.roi-field{display:grid;gap:.4rem}
+.roi-field label{font-weight:650}
+.roi-field input{min-width:0;width:100%;min-height:44px;border:1px solid var(--color-border-strong);background:var(--color-surface);color:var(--color-text);padding:.75rem;font:inherit;border-radius:var(--radius)}
+.roi-field input:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+.roi-field small{font-size:.85rem;color:var(--color-text-muted)}
+.roi-form button{justify-self:start}
+.roi-result dl{margin:1rem 0}
+.roi-result dl div{padding:1rem 0;border-top:1px solid var(--color-border);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem}
+.roi-result dt{color:var(--color-text-muted);font-size:.92rem}
+.roi-result dd{margin:0;font-size:1.25rem;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}

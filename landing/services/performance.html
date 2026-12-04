@@ -1,487 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" data-i18n-attr="content:perf_page.meta_description" content="Managed performance engineering: continuous load testing, synthetic monitoring, web performance tracking, and capacity planning. Know your limits before your users do.">
-  <title data-i18n="perf_page.meta_title">Performance as a Service — Vantx</title>
-  <link rel="canonical" href="https://vantx.io/services/performance.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F8F7F4">
+<title>Performance &amp; scalability | VANTX</title>
+<meta name="description" content="Workload modeling, load and stress tests, capacity planning and bottleneck analysis using agreed service objectives.">
+<link rel="canonical" href="https://vantx.io/services/performance">
+<link rel="alternate" hreflang="en" href="https://vantx.io/services/performance">
+<link rel="alternate" hreflang="es" href="https://vantx.io/es/services/performance">
+<link rel="alternate" hreflang="x-default" href="https://vantx.io/services/performance">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Performance &amp; scalability | VANTX">
+<meta property="og:description" content="Workload modeling, load and stress tests, capacity planning and bottleneck analysis using agreed service objectives.">
+<meta property="og:url" content="https://vantx.io/services/performance">
+<meta property="og:image" content="https://vantx.io/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/home2027.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Performance & scalability","description":"Workload modeling, load and stress tests, capacity planning and bottleneck analysis using agreed service objectives.","url":"https://vantx.io/services/performance","provider":{"@type":"Organization","name":"VANTX","url":"https://vantx.io"}}</script>
+<script defer src="/js/static-nav.js"></script>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation partial — injected by js/partials.js into [data-partial="nav"] -->
+<nav class="nav" aria-label="Main navigation">
+  <div class="container nav__inner">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
-  <meta name="theme-color" content="#F8F7F4">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Performance as a Service — Vantx">
-  <meta property="og:description" content="Managed performance engineering: continuous load testing, synthetic monitoring, web performance tracking, and capacity planning. Know your limits before your users do.">
-  <meta property="og:url" content="https://vantx.io/services/performance.html">
-  <meta property="og:image" content="https://vantx.io/img/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
+    <!-- Logo -->
+    <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
+      <picture>
+        <source srcset="/img/vantx-logo-horizontal-white.webp" type="image/webp">
+        <img src="/img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
+             onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
+      </picture>
+    </a>
 
-  <!-- Preconnect to third-party origins (DNS + TCP + TLS ahead of time) -->
-  <link rel="preconnect" href="https://assets.calendly.com" crossorigin>
-  <link rel="preconnect" href="https://buy.stripe.com" crossorigin>
+    <!-- Desktop links -->
+    <ul class="nav__links" role="list">
+      <li><a href="/#products" class="nav__link" data-i18n="nav.products">Products</a></li>
+<li>
+        <a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
+      </li>
+      <li><a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a></li>
+<li>
+        <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
+      </li>
+    </ul>
 
-  <!-- Fonts — self-hosted, eliminates 2 cross-origin roundtrips -->
-  <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
-  <link rel="preload" href="../fonts/jb-mono-latin.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+    <!-- Desktop actions -->
+    <div class="nav__actions">
+      <a class="nav__lang" href="/es/services/performance" hreflang="es" lang="es" aria-label="Español">ES</a>
+      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
+        data-i18n="nav.cta">Contact us</a>
+    </div>
 
-  <!-- Preload i18n JSON — starts download in parallel with CSS instead of waiting for JS execution -->
-  <link rel="preload" href="../i18n/en.json" as="fetch" crossorigin>
-  <link rel="preload" href="../partials/footer.html" as="fetch" crossorigin>
+    <!-- Mobile hamburger -->
+    <button
+      class="nav__mobile-toggle"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+    >
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
 
-  <!-- @font-face inlined (was fonts.css) — eliminates 1 render-blocking request -->
-  <style>
-    @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/dm-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-    @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/dm-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-    @font-face{font-family:'DM Sans';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/dm-sans-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-    @font-face{font-family:'DM Sans';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/dm-sans-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/jb-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/jb-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-  </style>
+  </div><!-- /.nav__inner -->
 
-  <!-- Critical CSS inlined — zero render-blocking requests -->
-  <style>@keyframes hero-enter{0%{opacity:0;transform:translateY(28px)}}@keyframes accent-draw{to{transform:scaleX(1)}}@keyframes accent-glow{0%{box-shadow:0 0 0 transparent}50%{box-shadow:var(--shadow-glow)}to{box-shadow:none}}:root{--color-bg:#F8F7F4;--color-surface:#FDFCFA;--color-surface-elevated:#F0EFE9;--color-surface-overlay:rgba(248,247,244,0.85);--color-border:rgba(0,0,0,0.08);--color-border-strong:rgba(0,0,0,0.15);--color-border-focus:rgba(27,107,74,0.5);--color-text:#1A1A17;--color-text-muted:#5C5C56;--color-text-subtle:#6B6B64;--color-text-on-accent:#FFF;--color-accent:#1B6B4A;--color-accent-hover:#155A3E;--color-accent-active:#0F4A32;--color-accent-subtle:rgba(27,107,74,0.06);--color-accent-border:rgba(27,107,74,0.20);--color-accent-glow:rgba(27,107,74,0.08);--font-sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-mono:'JetBrains Mono','Fira Code','Cascadia Code',monospace;--text-xs:.75rem;--text-sm:.875rem;--text-base:1rem;--text-lg:1.125rem;--text-xl:1.25rem;--text-2xl:1.5rem;--text-3xl:1.875rem;--text-5xl:3rem;--font-normal:400;--font-medium:500;--font-semibold:600;--font-bold:700;--leading-display:1.05;--leading-tight:1.15;--leading-snug:1.375;--leading-normal:1.6;--leading-relaxed:1.75;--tracking-tighter:-.04em;--tracking-tight:-.03em;--tracking-snug:-.02em;--tracking-normal:0;--tracking-wide:.05em;--tracking-wider:.08em;--space-1:.25rem;--space-1-5:.375rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.25rem;--space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;--space-12:3rem;--space-16:4rem;--space-24:6rem;--radius:6px;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--radius-full:9999px;--shadow-glow:0 4px 12px rgba(27,107,74,0.12);--ease-out:cubic-bezier(0,0,0.2,1);--ease-in-out:cubic-bezier(0.4,0,0.2,1);--duration-fast:100ms;--duration:200ms;--duration-slow:300ms;--transition-fast:var(--duration-fast) var(--ease-in-out);--transition:var(--duration) var(--ease-in-out);--container-max:1100px;--container-padding:1.5rem;--nav-height:64px;--section-padding-y:6rem}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scrollbar-gutter:stable;scroll-padding-top:calc(var(--nav-height) + var(--space-4))}body,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}body{font-family:var(--font-sans);font-size:var(--text-base);font-weight:var(--font-normal);line-height:var(--leading-normal);color:var(--color-text);background-color:var(--color-bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;padding-top:var(--nav-height)}body.nav-open{overflow:hidden}h1,h2,h3,h4,h5,h6{text-wrap:balance}[id]{scroll-margin-top:calc(var(--nav-height) + var(--space-4))}p{text-wrap:pretty}img,video{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}ol,ul{list-style:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip-link,a{text-decoration:none}.skip-link{position:absolute;top:-100%;left:var(--space-4);z-index:200;padding:var(--space-2) var(--space-4);background:var(--color-accent);color:var(--color-text-on-accent);font-size:var(--text-sm);font-weight:var(--font-semibold);border-radius:var(--radius-md)}.skip-link:focus{top:var(--space-2)}.container{max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding)}.section{padding:var(--section-padding-y)0}.nav{position:fixed;top:0;left:0;right:0;height:var(--nav-height);z-index:100;background:var(--color-surface-overlay);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border);will-change:transform;contain:layout style}.nav__inner{height:100%;display:flex;align-items:center;gap:var(--space-6);min-width:0}.nav__logo{display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--text-lg);font-weight:var(--font-bold);letter-spacing:var(--tracking-snug);flex-shrink:0}.nav__logo-img{display:block;height:var(--space-8);width:auto;filter:brightness(0)}.nav__links{display:flex;align-items:center;gap:var(--space-6);margin-left:auto;min-width:0}.nav__link{font-size:var(--text-sm);font-weight:var(--font-medium);color:var(--color-text-muted);transition:color var(--transition-fast);position:relative;white-space:nowrap}.nav__actions{display:flex;align-items:center;gap:var(--space-3);margin-left:var(--space-4);flex-shrink:0}.nav__lang,.nav__mobile-toggle{justify-content:center;background:0 0;cursor:pointer}.nav__lang{display:inline-flex;align-items:center;min-width:44px;min-height:44px;font-family:var(--font-mono);font-size:var(--text-xs);font-weight:var(--font-bold);letter-spacing:var(--tracking-wide);color:var(--color-text-muted);border:1px solid var(--color-border-strong);border-radius:var(--radius)}.nav__mobile-toggle{display:none;flex-direction:column;gap:var(--space-1);width:44px;height:44px;border:0;padding:var(--space-2);margin-left:auto}.nav__mobile-toggle span{display:block;width:18px;height:1.5px;background:var(--color-text-muted);border-radius:2px}.btn,.pill{display:inline-flex;align-items:center;font-weight:var(--font-semibold)}.pill{gap:var(--space-1-5);padding:var(--space-1) var(--space-3);border-radius:var(--radius-full);font-size:var(--text-xs);background:var(--color-accent-subtle);color:var(--color-accent);border:1px solid var(--color-accent-border)}.btn{justify-content:center;gap:var(--space-2);min-height:44px;padding:var(--space-3) var(--space-6);border-radius:var(--radius-md);font-family:var(--font-sans);font-size:var(--text-sm);line-height:1;text-decoration:none;cursor:pointer;border:1px solid transparent;white-space:nowrap;-webkit-user-select:none;user-select:none}.btn--primary{background:var(--color-accent);color:var(--color-text-on-accent);border-color:var(--color-accent)}.btn--outline{background:0 0;color:var(--color-text);border-color:var(--color-border-strong)}.btn--sm{padding:var(--space-2) var(--space-4);font-size:var(--text-xs);border-radius:var(--radius)}.btn--lg{padding:var(--space-4) var(--space-8);font-size:var(--text-base);border-radius:var(--radius-lg)}.hero{position:relative;min-height:calc(100vh - var(--nav-height));min-height:calc(100dvh - var(--nav-height));display:flex;align-items:center;overflow:hidden;background:var(--color-surface)}.hero::before,.hero__headline-accent::after{content:"";position:absolute;bottom:0;left:0;right:0}.hero::before{height:120px;background:linear-gradient(180deg,transparent,var(--color-bg));pointer-events:none}.hero__inner{position:relative;z-index:1;max-width:820px}.hero__headline,.hero__pill{contain:layout style;margin-bottom:var(--space-8)}.hero__pill{animation:hero-enter 600ms var(--ease-out) 100ms both;font-size:var(--text-xs);letter-spacing:var(--tracking-wider);text-transform:uppercase}.hero__headline{animation:hero-enter 600ms var(--ease-out) 250ms both;font-size:clamp(2.75rem,6.5vw,5.25rem);font-weight:var(--font-bold);letter-spacing:var(--tracking-tighter);line-height:var(--leading-display);color:var(--color-text)}.hero__headline-main{display:block;white-space:pre-line;overflow-wrap:break-word;word-break:break-word;max-width:100%}.hero__headline-accent{display:inline-block;color:var(--color-accent);font-size:1.25em;letter-spacing:-.05em;margin-top:var(--space-2);padding-bottom:var(--space-1);position:relative}.hero__headline-accent::after{height:4px;background:var(--color-accent);transform:scaleX(0);transform-origin:left;animation:accent-draw 500ms var(--ease-out) 800ms both,accent-glow 800ms var(--ease-out) 1300ms both}.hero__sub{animation:hero-enter 600ms var(--ease-out) 400ms both;contain:layout style;font-size:var(--text-lg);color:var(--color-text-muted);line-height:var(--leading-relaxed);max-width:540px;margin-bottom:var(--space-12)}.hero__actions{animation:hero-enter 600ms var(--ease-out) 550ms both;contain:layout style;display:flex;align-items:center;gap:var(--space-4);flex-wrap:wrap}.page-hero{position:relative;overflow:hidden;padding:var(--space-24)0 var(--space-12)}.page-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,var(--color-bg) 100%);pointer-events:none}.page-hero__inner{position:relative;z-index:1;max-width:780px}.page-hero__headline{font-size:clamp(2.25rem,4.5vw,3.25rem);font-weight:var(--font-bold);letter-spacing:var(--tracking-tighter);line-height:var(--leading-tight);color:var(--color-text);margin-bottom:var(--space-6);overflow-wrap:break-word}@media (max-width:768px){.nav__actions,.nav__links{display:none}.nav__mobile-toggle{display:flex}.hero__headline{font-size:clamp(2.25rem,5.5vw,3.5rem)}.hero__sub{font-size:var(--text-base)}.page-hero{padding:var(--space-12)0 var(--space-10)}.page-hero__headline{font-size:var(--text-3xl)}}@media (max-width:480px){:root{--container-padding:1rem;--section-padding-y:3.5rem}.hero__headline{font-size:clamp(1.75rem,8vw,2.5rem)}.hero__actions{flex-direction:column;align-items:flex-start}.hero__actions .btn{width:100%;justify-content:center}.page-hero__headline{font-size:var(--text-2xl)}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,::after,::before{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}</style>
-  <link rel="stylesheet" href="../css/styles.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="../css/styles.css"></noscript>
+  <!-- Mobile drawer -->
+  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <a href="/#products" class="nav__link" data-i18n="nav.products">Products</a>
+<a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
+    <a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a>
+<a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
 
-  <!-- App scripts — defer: download now, execute after DOM parse -->
-  <script>window.VANTX_BASE = '..';</script>
-  <script defer src="../js/i18n.js"></script>
-  <script defer src="../js/partials.js"></script>
-  <script defer src="../js/calendly.js"></script>
-  <script defer src="../js/reveal.js"></script>
+    <div class="nav__drawer-actions">
+      <a class="nav__lang" href="/es/services/performance" hreflang="es" lang="es" aria-label="Español">ES</a>
+      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
+        data-i18n="nav.cta">Contact us</a>
+    </div>
+  </div><!-- /#nav-drawer -->
 
-  <!-- Google Analytics 4 — deferred to reduce TBT -->
-  <script>
-    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-    gtag('js',new Date());gtag('config','G-VMTZXQG4HX');
-    requestIdleCallback?requestIdleCallback(function(){var s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-VMTZXQG4HX';document.head.appendChild(s)}):window.addEventListener('load',function(){var s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-VMTZXQG4HX';document.head.appendChild(s)});
-  </script>
-  <script defer src="../js/analytics.js"></script>
+</nav>
 
-  <!-- Structured Data — Service + FAQ (SEO + AEO) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Performance as a Service",
-    "provider": { "@type": "Organization", "name": "Vantx", "url": "https://vantx.io" },
-    "description": "Continuous load testing, synthetic monitoring 24/7, monthly capacity planning, web performance tracking, and real-time Grafana dashboards. Know your limits before your users do.",
-    "url": "https://vantx.io/services/performance.html",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Performance as a Service — Monthly",
-        "price": "5995",
-        "priceCurrency": "USD",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "5995", "priceCurrency": "USD", "unitText": "month" }
-      },
-      {
-        "@type": "Offer",
-        "name": "Performance Checkup — One-time",
-        "price": "2995",
-        "priceCurrency": "USD",
-        "description": "5-day assessment: capacity baseline, load test, performance audit, and a prioritized action plan."
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do you need access to our production environment?",
-        "acceptedAnswer": { "@type": "Answer", "text": "For load testing, we only need a target URL and agreed-upon test parameters. For synthetic monitoring, we hit your public endpoints externally. No production access, no SSH keys, no credentials." }
-      },
-      {
-        "@type": "Question",
-        "name": "Will load tests affect our production traffic?",
-        "acceptedAnswer": { "@type": "Answer", "text": "We always test against staging or a dedicated environment first. For production load tests, we coordinate timing with your team and ramp traffic gradually. You approve every test before it runs." }
-      },
-      {
-        "@type": "Question",
-        "name": "What tools do you use?",
-        "acceptedAnswer": { "@type": "Answer", "text": "k6 for load testing, Grafana for dashboards, Playwright for synthetic monitoring, Lighthouse CI for web performance. All open-source. If you cancel, every script, dashboard, and config stays with you." }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I start with the one-time Performance Checkup instead?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Checkup is a standalone 5-day engagement: capacity baseline, load test, performance audit, and an action plan. Many clients start here and upgrade to the subscription after seeing the first report." }
-      }
-    ]
-  }
-  </script>
-</head>
-
-<body>
-
-  <a href="#main-content" class="skip-link" data-i18n="nav.skip_link">Skip to content</a>
-
-  <!-- Nav partial injected here -->
-  <!-- Nav inlined for instant FCP — partials.js skips fetch when content exists -->
-  <div data-partial="nav">
-  <nav class="nav" aria-label="Main navigation">
-    <div class="container nav__inner">
+<main id="main-content" class="outcome-home" tabindex="-1">
+<section class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker">Solutions / Performance &amp; scalability</p><h1 class="oh-about-headline">Understand your capacity before demand tests it.</h1><p class="oh-lead">Workload modeling, load and stress tests, capacity planning and bottleneck analysis using agreed service objectives.</p><div class="oh-actions"><a class="btn btn--primary" href="mailto:hello@vantx.io?subject=VANTX%20%E2%80%94%20Performance%20%26%20scalability">Discuss your project</a></div></div><aside class="oh-artifact"><h2>Performance &amp; scalability</h2><p class="oh-note">Scoped engineering projects</p><p>Scope, availability, price and acceptance criteria are agreed before work begins.</p></aside></div></section>
+<section class="oh-section"><div class="container oh-grid"><h2 class="oh-heading">Typical deliverables</h2><div class="oh-rows"><article><p class="oh-num">01</p><h3>Workload model and test scripts</h3></article><article><p class="oh-num">02</p><h3>Latency, throughput and error baseline</h3></article><article><p class="oh-num">03</p><h3>Bottleneck findings and validation plan</h3></article></div></div></section>
+<section id="service-catalog" class="oh-section oh-surface"><div class="container oh-grid"><div><p class="oh-kicker">Specialized services</p><h2 class="oh-heading">Scope and deliverables</h2><p class="oh-body">Engagement by deliverable or agreed scope.</p></div><div class="oh-rows"><article><h3>Performance, maturity and stability assessment</h3><p>Measure critical journeys with p95 latency, throughput and error rate; evaluate bottlenecks and runtime alternatives in a controlled environment.</p></article><article><h3>Capacity, load, concurrency and stress testing</h3><p>Define load, spike, stress and endurance scenarios, capacity limits and observed breakpoints. Deliver versioned reusable k6 scripts and reproducible results.</p></article><article><h3>Continuous Performance — Base / Pro</h3><p>Optional recurring load regression, trend reporting, maintenance of scripts and support; Pro can include new flows, CI performance gates and unit cost dashboards.</p></article></div></div></section>
+<section class="oh-section oh-tint"><div class="container oh-grid"><h2 class="oh-heading">Before we start</h2><div class="oh-faq"><details open><summary>Do you test production?</summary><p>Only with explicit authorization, an agreed traffic envelope, monitoring and abort criteria.</p></details><details><summary>How do you manage test risk?</summary><p>Use synthetic data and approved environments, traffic limits, monitoring and abort criteria. Production testing requires written authorization.</p></details><p class="oh-body">Scope, availability, price and acceptance criteria are agreed before work begins.</p><a class="oh-link" href="mailto:hello@vantx.io?subject=VANTX%20%E2%80%94%20Performance%20%26%20scalability">Discuss your project</a></div></div></section>
+<section class="oh-section"><div class="container"><a class="oh-link" href="/services/continuous-engineering">Explore continuous engineering services</a></div></section>
+</main>
+<!-- Shared footer partial -->
+<footer class="footer footer--expanded"><div class="container footer__inner">
+<div class="footer__brand">
       <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
         <picture>
-          <source srcset="../img/vantx-logo-horizontal-white.webp" type="image/webp">
-          <img src="../img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
-               onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
+          <source srcset="/img/vantx-logo-horizontal-white.webp" type="image/webp">
+          <img src="/img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
         </picture>
       </a>
-      <ul class="nav__links" role="list">
-        <li><a href="/#services" class="nav__link" data-i18n="nav.services">Services</a></li>
-        <li><a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About</a></li>
-      </ul>
-      <div class="nav__actions">
-        <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
-      </div>
-      <button class="nav__mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
-        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-      </button>
+      <p class="footer__tagline" data-i18n="footer.tagline">Technology efficiency and specialized engineering. From Chile, with an international outlook.</p>
+      <a href="/about/mission.html" class="footer__brand-link" data-i18n="footer.mission">Mission, vision &amp; values</a>
     </div>
-    <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-      <a href="/#services" class="nav__link" data-i18n="nav.services">Services</a>
-      <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About</a>
-      <div class="nav__drawer-actions">
-        <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
+
+    
+<nav class="footer__nav" aria-label="Footer navigation" data-i18n-aria="footer.navigation">
+<div class="footer__col"><h2 class="footer__col-title" data-i18n="footer.products_heading">Products</h2><ul role="list"><li><a href="/products/optimize" data-i18n="footer.optimize">VANTX Optimize — in development</a></li>
+<li><a href="mailto:hello@vantx.io?subject=VANTX%20Optimize%20early%20access" data-i18n="footer.early">Early access enquiries</a></li></ul></div>
+<div class="footer__col"><h2 class="footer__col-title" data-i18n="footer.services_heading">Solutions</h2><ul role="list"><li><a href="/services/technology-assessment" data-i18n="footer.assessment">Technology assessment</a></li>
+<li><a href="/services/performance" data-i18n="footer.performance">Performance &amp; scalability</a></li>
+<li><a href="/services/cloud-finops" data-i18n="footer.cloud">Cloud &amp; FinOps</a></li>
+<li><a href="/services/observability" data-i18n="footer.observability">Observability</a></li>
+<li><a href="/services/fractional-sre" data-i18n="footer.sre">Reliability engineering</a></li>
+<li><a href="/services/qa-tech-lead" data-i18n="footer.qa">Quality engineering</a></li>
+<li><a href="/services/ai-automation" data-i18n="footer.ai">AI &amp; automation</a></li>
+<li><a href="/services/software-engineering" data-i18n="footer.software">Software engineering</a></li></ul></div>
+<div class="footer__col"><h2 class="footer__col-title" data-i18n="footer.company_heading">Company</h2><ul role="list"><li><a href="/about/mission.html" data-i18n="footer.about">About us</a></li>
+<li><a href="/about/mission.html#mission" data-i18n="footer.mission">Mission, vision &amp; values</a></li>
+<li><a href="/#method" data-i18n="footer.approach">Our approach</a></li></ul></div>
+<div class="footer__col"><h2 class="footer__col-title" data-i18n="footer.contact_heading">Contact</h2><ul role="list"><li><a href="mailto:hello@vantx.io">hello@vantx.io</a></li></ul><p class="footer__tagline" data-i18n="footer.location">Santiago, Chile · International projects</p></div>
+</nav></div>
+<div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p class="footer__copyright" data-i18n="footer.copyright">© 2026 VANTX. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="/legal/privacy.html" class="footer__legal-link" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="/legal/terms.html" class="footer__legal-link" data-i18n="footer.terms">Terms of Service</a>
       </div>
     </div>
-  </nav>
   </div>
 
-  <main id="main-content" tabindex="-1">
+</footer>
 
-    <!-- ================================================================
-         Page Hero
-         ================================================================ -->
-    <section class="page-hero page-hero--performance section" aria-label="Hero">
-      <div class="container">
-        <div class="page-hero__inner">
-
-          <!-- Pill badge — blue accent via .page-hero--performance .pill -->
-          <div class="pill" data-i18n="perf_page.hero.pill">Performance as a Service</div>
-
-          <!-- Price display -->
-          <div class="page-hero__price">
-            <span class="page-hero__price-amount" data-i18n="services.performance.price">$5,995</span>
-            <span class="page-hero__price-period" data-i18n="services.performance.price_period">/month</span>
-          </div>
-
-          <!-- Main headline -->
-          <h1 class="page-hero__headline">
-            <span data-i18n="perf_page.hero.headline">Your next Black Friday is not a gamble.</span>
-            <span class="page-hero__headline-accent" data-i18n="perf_page.hero.headline_accent"> It's a number.</span>
-          </h1>
-
-          <!-- Subheadline -->
-          <p class="page-hero__sub" data-i18n="perf_page.hero.subheadline">
-            We know exactly how much traffic your system handles. What its breaking point is. How it behaves under real load. And we alert you if anything changes — before your users notice.
-          </p>
-
-          <!-- Hero CTAs -->
-          <div class="page-hero__actions">
-
-            <a href="https://buy.stripe.com/test_00wfZi8Pu4th2AFcqpgEg00" class="btn btn--primary btn--lg" data-i18n="cta_section.cta_join">Start Today</a>
-            <button
-              class="btn btn--outline btn--lg js-calendly-trigger"
-              type="button"
-              data-i18n="cta_section.cta_secondary"
-            >Book a Call</button>
-          </div>
-
-        </div><!-- /.page-hero__inner -->
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         Problem
-         ================================================================ -->
-    <section class="section section--surface" id="problem">
-      <div class="container">
-        <p class="deliverables__intro" data-i18n="perf_page.problem.body">
-          Your '99.9% uptime' is an estimate. You haven't measured it. You don't know how much traffic your system handles before it degrades, or whether the last deploy made things worse. Your team can run a load test — but no one has time to do it continuously. And a one-off test before a release doesn't count.
-        </p>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         Deliverables
-         ================================================================ -->
-    <section class="section" id="deliverables" aria-labelledby="deliverables-heading">
-      <div class="container">
-
-        <div class="section-header">
-          <h2 id="deliverables-heading" class="section-title" data-i18n="perf_page.deliverables.heading">What our clients receive</h2>
-        </div>
-
-        <p class="deliverables__intro" data-i18n="perf_page.deliverables.intro">
-          Six concrete deliverables. One outcome: you always know exactly how your system is performing — and what to do about it.
-        </p>
-
-        <div class="deliverables__grid">
-
-        <!-- Deliverable 1 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">1</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.0.title">You know exactly how much your system handles — measured, not estimated</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.0.body">
-              We establish a measured baseline: real capacity (Max TPS), breaking point, reference latency (p50/p95/p99), reference error rate, and real uptime measured every minute. This baseline is your starting point. Everything we do after is measured against it.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.0.badges.0">Load test (baseline + stress + spike)</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.0.badges.1">Synthetic monitoring</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.0.badges.2">Uptime checks every 1 min</span>
-              <span class="deliverable__badge deliverable__badge--freq-blue" data-i18n="perf_page.deliverables.items.0.freq">Week 1 — then monthly</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Deliverable 2 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">2</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.1.title">Your team finds out before your users — 24/7, every minute</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.1.body">
-              From day 1, your system is monitored every minute. Health checks verify it's alive. Every 5 minutes, a synthetic test runs your critical flow (e.g., login → search → pay) and measures real latency and errors. If something degrades, we know before your users — and alert you via Slack.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.1.badges.0">Uptime check every 1 min</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.1.badges.1">Synthetic flow every 5 min</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.1.badges.2">Alerts → Slack</span>
-              <span class="deliverable__badge deliverable__badge--freq-blue" data-i18n="perf_page.deliverables.items.1.freq">Real-time</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Deliverable 3 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">3</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.2.title">If a deploy made performance worse, we know that week — not 3 months later</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.2.body">
-              Every week we run Lighthouse against your critical pages. We track LCP, FID, CLS, TTI, bundle size, and Lighthouse score. If a deploy degraded your web performance, we detect it on the next scan — not 3 months later when SEO complains.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.2.badges.0">Lighthouse CI headless</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.2.badges.1">Core Web Vitals trending</span>
-              <span class="deliverable__badge deliverable__badge--freq-blue" data-i18n="perf_page.deliverables.items.2.freq">Weekly</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Deliverable 4 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">4</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.3.title">Every month you know if you can handle 2x, 5x, 10x your traffic — with numbers</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.3.body">
-              Each month we run a complete evaluation: load test (baseline + stress + spike), update the breaking point, compare against the previous month, and assess whether your system supports projected growth. If you implemented our recommended fixes, we measure the real impact.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.3.badges.0">Full load test</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.3.badges.1">Capacity planning extrapolation</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.3.badges.2">Before/after delta analysis</span>
-              <span class="deliverable__badge deliverable__badge--freq-blue" data-i18n="perf_page.deliverables.items.3.freq">Monthly</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Deliverable 5 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">5</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.4.title">Not generic recommendations — the exact fix, with estimated impact</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.4.body">
-              Every finding comes with severity (P0–P3), affected component, data-backed evidence, quantified impact, and a concrete remediation action — including the SQL, the config, or the exact change. We don't say 'consider optimizing the database.' We say 'CREATE INDEX idx_x ON settlements(merchant_id, status, created_at DESC)' — with the expected improvement.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.4.badges.0">FANG-grade analysis</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.4.badges.1">USE / RED / Four Golden Signals</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.4.badges.2">ROI-prioritized roadmap</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Deliverable 6 -->
-        <div class="deliverable">
-          <div class="deliverable__num deliverable__num--blue">6</div>
-          <div>
-            <h3 class="deliverable__title" data-i18n="perf_page.deliverables.items.5.title">Real-time dashboards + reports that arrive without you asking</h3>
-            <p class="deliverable__body" data-i18n="perf_page.deliverables.items.5.body">
-              Your team has access to Grafana dashboards — uptime, latency, error rate, and web performance updated in real time. Every Monday you get a weekly report via Slack. Every month you get a full report (PDF) with trending, findings, and recommendations. Everything async — it arrives without you asking.
-            </p>
-            <div class="deliverable__badges">
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.5.badges.0">Grafana dashboards</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.5.badges.1">Weekly report → Slack every Monday</span>
-              <span class="deliverable__badge" data-i18n="perf_page.deliverables.items.5.badges.2">Monthly report → PDF</span>
-              <span class="deliverable__badge deliverable__badge--freq-blue" data-i18n="perf_page.deliverables.items.5.freq">Ongoing</span>
-            </div>
-          </div>
-        </div>
-
-        </div><!-- /.deliverables__grid -->
-
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         How It Works
-         ================================================================ -->
-    <section class="section timeline-section" id="how-it-works" aria-labelledby="how-heading">
-      <div class="container">
-
-        <div class="section-header">
-          <h2 id="how-heading" class="section-title" data-i18n="perf_page.how.heading">How it works</h2>
-        </div>
-
-        <div class="timeline">
-
-          <!-- Step 1 -->
-          <div class="timeline__step">
-            <h4 class="timeline__step-title">
-              <span data-i18n="perf_page.how.steps.0.title">Kick-off</span>
-              <span class="timeline__badge" data-i18n="perf_page.how.steps.0.badge">15 min video call</span>
-            </h4>
-            <p class="timeline__step-body" data-i18n="perf_page.how.steps.0.body">
-              We align on priorities, understand your stack, define the endpoints and critical flows to monitor. Prefer async? Send a doc and we start.
-            </p>
-          </div>
-
-          <!-- Step 2 -->
-          <div class="timeline__step">
-            <h4 class="timeline__step-title">
-              <span data-i18n="perf_page.how.steps.1.title">Week 1: Baseline + monitoring activation</span>
-            </h4>
-            <p class="timeline__step-body" data-i18n="perf_page.how.steps.1.body">
-              We run the first complete load test and activate uptime + synthetic monitoring 24/7. From this point, you have real data every minute.
-            </p>
-          </div>
-
-          <!-- Step 3 -->
-          <div class="timeline__step">
-            <h4 class="timeline__step-title">
-              <span data-i18n="perf_page.how.steps.2.title">Every Monday: Weekly report → Slack</span>
-            </h4>
-            <p class="timeline__step-body" data-i18n="perf_page.how.steps.2.body">
-              Uptime, latency, errors, anomalies of the week, optimizations performed. Short format, actionable.
-            </p>
-          </div>
-
-          <!-- Step 4 -->
-          <div class="timeline__step">
-            <h4 class="timeline__step-title">
-              <span data-i18n="perf_page.how.steps.3.title">Every month: Full evaluation + report</span>
-            </h4>
-            <p class="timeline__step-body" data-i18n="perf_page.how.steps.3.body">
-              Monthly load test + Lighthouse + capacity planning. Detailed PDF report with trending, findings, and roadmap.
-            </p>
-          </div>
-
-          <!-- Step 5 -->
-          <div class="timeline__step">
-            <h4 class="timeline__step-title">
-              <span data-i18n="perf_page.how.steps.4.title">Incidents: alert + call if needed</span>
-              <span class="timeline__badge" data-i18n="perf_page.how.steps.4.badge">same-day response</span>
-            </h4>
-            <p class="timeline__step-body" data-i18n="perf_page.how.steps.4.body">
-              If monitoring detects degradation, we alert you via Slack with the data. If you need to talk, we schedule a 15-min call.
-            </p>
-          </div>
-
-        </div><!-- /.timeline -->
-
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         FAQ
-         ================================================================ -->
-    <section class="faq section" id="faq" aria-labelledby="faq-heading">
-      <div class="container">
-
-        <div class="section-header">
-          <h2 id="faq-heading" class="section-title" data-i18n="perf_faq.heading">Performance Questions</h2>
-        </div>
-
-        <div class="faq__list">
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_page.faq.items.0.question">What performance tools do you use?</summary>
-            <p class="faq__answer" data-i18n="perf_page.faq.items.0.answer">We use profiling tools native to your stack — flame graphs, APM traces, browser DevTools, load testing with k6 or Gatling. We optimize with your existing toolchain, not by adding new vendors.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_page.faq.items.1.question">How do you measure impact?</summary>
-            <p class="faq__answer" data-i18n="perf_page.faq.items.1.answer">Before-and-after benchmarks on the metrics that matter: p50/p95/p99 latency, throughput, error rates, Core Web Vitals. Every optimization ships with measured proof.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_page.faq.items.2.question">Will optimizations break existing functionality?</summary>
-            <p class="faq__answer" data-i18n="perf_page.faq.items.2.answer">We don't ship changes without validation. Every optimization goes through your existing CI pipeline and is tested under realistic load before production. Zero surprises.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_page.faq.items.3.question">What results are realistic in the first month?</summary>
-            <p class="faq__answer" data-i18n="perf_page.faq.items.3.answer">A full performance baseline, your top 3 bottlenecks identified and fixed, and a roadmap for the next 90 days. Most teams see 30–60% improvement on their worst endpoints in week two.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_faq.items.0.q">Do you need access to our production environment?</summary>
-            <p class="faq__answer" data-i18n="perf_faq.items.0.a">For load testing, we only need a target URL and agreed-upon test parameters. For synthetic monitoring, we hit your public endpoints externally. No production access, no SSH keys, no credentials.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_faq.items.1.q">Will load tests affect our production traffic?</summary>
-            <p class="faq__answer" data-i18n="perf_faq.items.1.a">We always test against staging or a dedicated environment first. For production load tests, we coordinate timing with your team and ramp traffic gradually. You approve every test before it runs.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_faq.items.2.q">What tools do you use?</summary>
-            <p class="faq__answer" data-i18n="perf_faq.items.2.a">k6 for load testing, Grafana for dashboards, Playwright for synthetic monitoring, Lighthouse CI for web performance. All open-source. If you cancel, every script, dashboard, and config stays with you.</p>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__question" data-i18n="perf_faq.items.3.q">Can I start with the one-time Performance Checkup instead?</summary>
-            <p class="faq__answer" data-i18n="perf_faq.items.3.a">Yes. The Checkup is a standalone 5-day engagement: capacity baseline, load test, performance audit, and an action plan. Many clients start here and upgrade to the subscription after seeing the first report.</p>
-          </details>
-
-        </div><!-- /.faq__list -->
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         CTA section — closing push
-         ================================================================ -->
-    <section class="cta-section section" aria-labelledby="page-cta-heading">
-      <div class="container">
-        <div class="cta-section__inner">
-          <h2 id="page-cta-heading" class="cta-section__heading" data-i18n="cta_section.heading">Ready to stop guessing?</h2>
-          <p class="cta-section__sub" data-i18n="cta_section.sub_performance">
-            Book a 15-minute call. We'll show you your system's real capacity and exactly where it breaks under load.
-          </p>
-          <div class="cta-section__actions">
-
-            <a href="https://buy.stripe.com/test_00wfZi8Pu4th2AFcqpgEg00" class="btn btn--primary btn--lg" data-i18n="cta_section.cta_join">Start Today</a>
-            <button class="btn btn--outline btn--lg js-calendly-trigger" type="button" data-i18n="cta_section.cta_secondary">Book a Call</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer partial injected here -->
-  <div data-partial="footer"></div>
-
-
-</body>
-</html>
+</body></html>

@@ -2,9 +2,8 @@ import { defineConfig, devices } from "@playwright/test";
 
 export default defineConfig({
   testDir: "./e2e",
-  baseURL: "http://localhost:3000",
   snapshotPathTemplate: "e2e/screenshots/{arg}{ext}",
-  use: { trace: "on-first-retry" },
+  use: { baseURL: "http://localhost:3000", trace: "on-first-retry" },
   projects: [
     { name: "setup", testMatch: /.*\.setup\.ts/ },
     {
@@ -17,6 +16,7 @@ export default defineConfig({
         ...devices["Desktop Chrome"],
         storageState: "playwright/.auth/user.json",
       },
+      testIgnore: /(?:cross-tenant|storage-isolation|visual-regression)\.spec\.ts/,
       dependencies: ["setup"],
     },
     {

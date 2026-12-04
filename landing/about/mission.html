@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" data-i18n-attr="content:mission_page.meta_description" content="Vantx mission, vision, and values — data-driven performance engineering with async-first communication and no vendor lock-in.">
-  <title data-i18n="mission_page.meta_title">Mission &amp; Values — Vantx</title>
+  <meta name="description" data-i18n-attr="content:mission_page.meta_description" content="VANTX is a Chilean technology company focused on efficiency, performance, reliability, automation and responsible AI.">
+  <title data-i18n="mission_page.meta_title">About VANTX | Mission, Vision &amp; Values</title>
   <link rel="canonical" href="https://vantx.io/about/mission.html">
 
   <!-- Favicon -->
@@ -13,14 +13,13 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
   <meta name="theme-color" content="#F8F7F4">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mission &amp; Values — Vantx">
-  <meta property="og:description" content="Vantx mission, vision, and values — data-driven performance engineering with async-first communication and no vendor lock-in.">
+  <meta property="og:title" content="About VANTX | Mission, Vision &amp; Values">
+  <meta property="og:description" content="VANTX is a Chilean technology company focused on efficiency, performance, reliability, automation and responsible AI.">
   <meta property="og:url" content="https://vantx.io/about/mission.html">
   <meta property="og:image" content="https://vantx.io/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Preconnect to third-party origins (DNS + TCP + TLS ahead of time) -->
-  <link rel="preconnect" href="https://assets.calendly.com" crossorigin>
 
   <!-- Fonts — self-hosted, eliminates 2 cross-origin roundtrips -->
   <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
@@ -49,7 +48,6 @@
   <script>window.VANTX_BASE = '..';</script>
   <script defer src="../js/i18n.js"></script>
   <script defer src="../js/partials.js"></script>
-  <script defer src="../js/calendly.js"></script>
   <script defer src="../js/reveal.js"></script>
 
   <!-- Google Analytics 4 — deferred to reduce TBT -->
@@ -59,6 +57,7 @@
     requestIdleCallback?requestIdleCallback(function(){var s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-VMTZXQG4HX';document.head.appendChild(s)}):window.addEventListener('load',function(){var s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-VMTZXQG4HX';document.head.appendChild(s)});
   </script>
   <script defer src="../js/analytics.js"></script>
+  <link rel="stylesheet" href="../css/home2027.css">
 </head>
 
 <body>
@@ -78,217 +77,50 @@
         </picture>
       </a>
       <ul class="nav__links" role="list">
-        <li><a href="/#services" class="nav__link" data-i18n="nav.services">Services</a></li>
-        <li><a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About</a></li>
+        <li><a href="/#products" class="nav__link" data-i18n="nav.products">Products</a></li>
+        <li><a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a></li>
+        <li><a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a></li>
       </ul>
       <div class="nav__actions">
         <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
+        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
       </div>
       <button class="nav__mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
     </div>
     <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-      <a href="/#services" class="nav__link" data-i18n="nav.services">Services</a>
-      <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About</a>
+      <a href="/#products" class="nav__link" data-i18n="nav.products">Products</a>
+      <a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
+      <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
       <div class="nav__drawer-actions">
         <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <button type="button" class="btn btn--primary btn--sm js-calendly-trigger" data-i18n="nav.cta">Book a Call</button>
+        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
       </div>
     </div>
   </nav>
   </div>
 
-  <main id="main-content" tabindex="-1">
-
-    <!-- ================================================================
-         Page Hero
-         Centered, pill badge only — no CTA in hero per UI-SPEC
-         ================================================================ -->
-    <section class="page-hero page-hero--mission section" id="hero" aria-label="Mission page header">
-      <div class="container">
-        <div class="page-hero__inner">
-
-          <!-- Pill badge -->
-          <div class="pill" data-i18n="mission_page.header.sub">Performance Engineering · Observability · Fractional SRE</div>
-
-          <!-- Page headline — uses mission heading as h1 for SEO -->
-          <h1 class="page-hero__headline" data-i18n="mission_page.header.headline">
-            Reliability is a practice, not a product.
-          </h1>
-
-        </div><!-- /.page-hero__inner -->
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         Mission / Vision / Purpose blocks
-         Three distinct styled blocks — no hero CTA on mission page
-         ================================================================ -->
-    <section class="section" id="mission" aria-labelledby="mission-heading">
-      <div class="container">
-
-        <!-- Mission block — dark filled card -->
-        <div class="mission-block">
-          <div class="mission-block__label" data-i18n="mission_page.mission.label">Mission</div>
-          <h2 id="mission-heading" class="mission-block__heading" data-i18n="mission_page.mission.heading">
-            That every technology team knows exactly how their system behaves under load — and has a concrete plan to improve it.
-          </h2>
-          <p class="mission-block__body" data-i18n="mission_page.mission.body">
-            We close the gap between 'having tools' and 'using them well'. We make monitoring, testing, and observability work continuously and reliably — as a managed capability that improves every month, not as a project that ends and gets forgotten.
-          </p>
-        </div>
-
-        <!-- Vision block — outlined card -->
-        <div class="vision-block">
-          <div class="vision-block__label" data-i18n="mission_page.vision.label">Vision</div>
-          <h2 class="vision-block__heading" data-i18n="mission_page.vision.heading">
-            To be the external Performance and SRE team that tech companies across the Americas turn to when they need their system to be reliable — without building an internal team of 10 people to achieve it.
-          </h2>
-          <p class="vision-block__body" data-i18n="mission_page.vision.body">
-            In 3 years, every tech company in LATAM and the US that needs performance engineering, observability, or SRE practices should think of Vantx as the first option: faster than hiring, deeper than a tool, and more reliable than doing it alone.
-          </p>
-        </div>
-
-        <!-- Purpose block — subtle filled, centered -->
-        <div class="purpose-block">
-          <div class="purpose-block__label" data-i18n="mission_page.purpose.label">Purpose</div>
-          <h2 class="purpose-block__heading" data-i18n="mission_page.purpose.heading">
-            That no team has to cross their fingers before a Black Friday, a launch, or a marketing campaign. That infrastructure decisions are made with data, not hope.
-          </h2>
-        </div>
-
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         Values Grid
-         6 value cards in a 2-column grid
-         ================================================================ -->
-    <section class="section" id="values" aria-labelledby="values-heading">
-      <div class="container">
-
-        <h2 class="label values-heading" id="values-heading" data-i18n="mission_page.values.section_label">Values</h2>
-
-        <div class="values-grid">
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.0.num">01</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.0.title">Data, not opinions</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.0.body">
-              Every number in every report comes from real tests and monitoring running 24/7. We don't say 'I think'. We say 'the data shows'. If we don't have the data, we measure before we opine.
-            </p>
-          </div>
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.1.num">02</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.1.title">Actions, not lists</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.1.body">
-              We don't deliver generic best-practice lists. We deliver the exact SQL, the exact config, the exact change — with the expected improvement estimate. 'CREATE INDEX idx_x ON table(col1, col2)' not 'consider optimizing the database'.
-            </p>
-          </div>
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.2.num">03</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.2.title">Async by default</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.2.body">
-              We respect our clients' time and our own. Slack for communication, Loom for explanations, PDF for reports. Meetings exist when they truly matter — not as ritual.
-            </p>
-          </div>
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.3.num">04</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.3.title">No lock-in</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.3.body">
-              Everything we build uses open-source tools: k6, Grafana, OpenTelemetry, Prometheus. If you decide to end the service tomorrow, everything is yours. We don't create dependency — we create capability.
-            </p>
-          </div>
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.4.num">05</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.4.title">Knowledge transfer</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.4.body">
-              Our goal is for your team to learn. Workshops, pair programming, code reviews, mentoring. A successful Vantx engagement ends when your team no longer needs us — and that is our best success story.
-            </p>
-          </div>
-
-          <div class="value-card">
-            <div class="value-card__num" data-i18n="mission_page.values.items.5.num">06</div>
-            <h3 class="value-card__title" data-i18n="mission_page.values.items.5.title">Continuous improvement, not projects</h3>
-            <p class="value-card__body" data-i18n="mission_page.values.items.5.body">
-              We don't deliver a report that gets filed away. We deliver a cycle: measure → find → prioritize → implement → validate. Every month the baseline rises. Every month the system is more reliable. That's what we sell.
-            </p>
-          </div>
-
-        </div><!-- /.values-grid -->
-
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         Manifesto
-         8 belief statements with dash markers
-         ================================================================ -->
-    <section class="section" id="manifesto" aria-labelledby="manifesto-heading">
-      <div class="container">
-
-        <div class="manifesto">
-          <h2 class="manifesto__label" id="manifesto-heading" data-i18n="mission_page.manifesto.label">What we believe</h2>
-          <ul class="manifesto__list">
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.0">
-              Most teams don't lack tools. They lack someone who operates them correctly.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.1">
-              A load test run once is not performance engineering. It's a checkbox.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.2">
-              Alerts that get ignored are worse than no alerts — they create a false sense of security.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.3">
-              The cost of an incident is always greater than the cost of preventing it.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.4">
-              A dashboard that doesn't answer the question you have during an incident is decoration, not observability.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.5">
-              The difference between a tester and a performance engineer is the difference between running a script and understanding the architecture.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.6">
-              100% async doesn't mean 0% communication. It means efficient communication, when it matters, without wasting anyone's time.
-            </li>
-            <li class="manifesto__item" data-i18n="mission_page.manifesto.items.7">
-              The best deliverable is the one that arrives without you asking for it, with the data you need, in the format you can use.
-            </li>
-          </ul>
-        </div>
-
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ================================================================
-         CTA section — closing push
-         1 CTA only on mission page (no hero CTA per UI-SPEC)
-         ================================================================ -->
-    <section class="cta-section section" aria-labelledby="page-cta-heading">
-      <div class="container">
-        <div class="cta-section__inner">
-          <h2 id="page-cta-heading" class="cta-section__heading" data-i18n="cta_section.heading">Ready to stop guessing?</h2>
-          <p class="cta-section__sub" data-i18n="cta_section.sub_mission">
-            Book a 15-minute call. We'll review your setup and show you exactly what we'd improve first.
-          </p>
-          <div class="cta-section__actions">
-            <button class="btn btn--primary btn--lg js-calendly-trigger" type="button" data-i18n="cta_section.cta_primary">Get Started</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer partial injected here -->
-  <div data-partial="footer"></div>
-
-
-</body>
-</html>
+  <main id="main-content" class="outcome-home" tabindex="-1">
+<section id="hero" class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker" data-i18n="mission_page.header.sub">About VANTX</p><h1 class="oh-about-headline" data-i18n="mission_page.header.headline">Technology should create value, not complexity.</h1></div><div><h2 class="oh-about-intro" data-i18n="mission_page.about.heading">Engineering with a business purpose.</h2><p class="oh-body" data-i18n="mission_page.about.body">VANTX is a Chilean technology company with an international outlook. We combine specialized engineering, software development, automation and applied AI to help organizations make better technology decisions. We start with the business problem, design the appropriate solution and verify its impact.</p><p class="oh-body" data-i18n="mission_page.about.products">We deliver scoped engineering projects and are developing our own technology products, starting with VANTX Optimize. We aim to turn reusable knowledge into lasting value.</p></div></div></section>
+<section id="mission" class="oh-section "><div class="container oh-grid"><div><p class="oh-kicker" data-i18n="mission_page.mission.label">Mission</p><h2 class="oh-heading" data-i18n="mission_page.mission.heading">Make technology more efficient, reliable and valuable for organizations.</h2></div><p class="oh-body" data-i18n="mission_page.mission.body">We combine engineering, automation and applied intelligence to solve real problems, reduce unnecessary costs, strengthen digital platforms and help teams innovate with confidence. We measure results and share the knowledge behind them.</p></div></section>
+<section id="vision" class="oh-section oh-tint"><div class="container oh-grid"><div><p class="oh-kicker" data-i18n="mission_page.vision.label">Vision</p><h2 class="oh-heading" data-i18n="mission_page.vision.heading">Become an international reference in technology efficiency and engineering intelligence.</h2></div><p class="oh-body" data-i18n="mission_page.vision.body">We aspire to build products and solutions that make advanced engineering accessible to more organizations, making technology a measurable source of sustainable growth.</p></div></section>
+<section id="purpose" class="oh-section oh-surface"><div class="container"><p class="oh-kicker" data-i18n="mission_page.purpose.label">Purpose</p><h2 class="oh-heading oh-purpose-heading" data-i18n="mission_page.purpose.heading">Make technology work for people and businesses, not the other way around.</h2></div></section>
+<section id="values" class="oh-section"><div class="container"><h2 class="oh-heading" data-i18n="mission_page.values.section_label">Our values</h2><div class="oh-service-list"><article class="oh-value"><span class="oh-num" aria-hidden="true">01</span><h3 data-i18n="mission_page.values.items.0.title">Evidence before opinion</h3><p data-i18n="mission_page.values.items.0.body">Measure before recommending. Distinguish observations, estimates and assumptions.</p></article>
+<article class="oh-value"><span class="oh-num" aria-hidden="true">02</span><h3 data-i18n="mission_page.values.items.1.title">Value before complexity</h3><p data-i18n="mission_page.values.items.1.body">Choose the simplest solution that meets the business objective.</p></article>
+<article class="oh-value"><span class="oh-num" aria-hidden="true">03</span><h3 data-i18n="mission_page.values.items.2.title">Engineering excellence</h3><p data-i18n="mission_page.values.items.2.body">Design for performance, reliability, security and maintainability from the beginning.</p></article>
+<article class="oh-value"><span class="oh-num" aria-hidden="true">04</span><h3 data-i18n="mission_page.values.items.3.title">Responsible innovation</h3><p data-i18n="mission_page.values.items.3.body">Use AI and automation where they add measurable value, with evaluation, privacy and human oversight.</p></article>
+<article class="oh-value"><span class="oh-num" aria-hidden="true">05</span><h3 data-i18n="mission_page.values.items.4.title">Transparency and trust</h3><p data-i18n="mission_page.values.items.4.body">Agree scope, costs, access and limitations. Protect customer data and intellectual property.</p></article>
+<article class="oh-value"><span class="oh-num" aria-hidden="true">06</span><h3 data-i18n="mission_page.values.items.5.title">Shared knowledge</h3><p data-i18n="mission_page.values.items.5.body">Document decisions, teach what we learn and favor interoperability.</p></article></div></div></section>
+<section id="manifesto" class="oh-section oh-tint"><div class="container oh-grid"><h2 class="oh-heading" data-i18n="mission_page.manifesto.label">What guides our decisions</h2><ol class="oh-beliefs"><li data-i18n="mission_page.manifesto.items.0">A technology decision should be linked to a business objective.</li>
+<li data-i18n="mission_page.manifesto.items.1">A recommendation is not a saving until its impact is verified.</li>
+<li data-i18n="mission_page.manifesto.items.2">Performance, cost and reliability must be evaluated together.</li>
+<li data-i18n="mission_page.manifesto.items.3">Automation should remove repetitive work, not accountability.</li>
+<li data-i18n="mission_page.manifesto.items.4">A useful product solves a recurring problem, not a fashionable one.</li>
+<li data-i18n="mission_page.manifesto.items.5">Security and privacy are design requirements.</li>
+<li data-i18n="mission_page.manifesto.items.6">Documentation and knowledge transfer are part of delivery.</li>
+<li data-i18n="mission_page.manifesto.items.7">We prefer a validated result to an impressive promise.</li></ol></div></section>
+<section class="oh-section"><div class="container"><h2 class="oh-heading" data-i18n="mission_page.closing.heading">Start with the problem.</h2><p class="oh-intro" data-i18n="mission_page.closing.body">Tell us what you need to improve. We will explore whether an assessment, a defined project or a future product can help.</p><a href="mailto:hello@vantx.io" class="btn btn--primary" data-i18n="mission_page.closing.cta">Let's talk</a></div></section>
+</main><div data-partial="footer"></div>
+<noscript><p class="container"><a href="/legal/privacy.html">Privacy Policy</a> · <a href="/legal/terms.html">Terms of Service</a> · <a href="mailto:hello@vantx.io">hello@vantx.io</a></p></noscript>
+</body></html>
