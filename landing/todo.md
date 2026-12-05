@@ -117,3 +117,10 @@ From critique + copywriting review (2026-03-22).
 - [x] Describe illustrative scenarios and deliverables only; no actual case metrics, client names or logos without permission.
 - [ ] Review public pages in desktop/mobile, locale navigation, mailto, print and actual preview. Reconcile dependency PR #8 and obtain release approval.
 - [ ] Obtain documented authorization for real case evidence; follow docs/CASE-STUDY-PUBLICATION.md. Keep private evidence outside public repository.
+
+### Commercial intake
+- [x] Correct executive hub directory routing in PR #9; re-run full route checks.
+- [x] Local EN/ES assessment request builder with explicit choices, safe route suggestions, editable brief, copy and user-controlled email draft. No automatic submissions, tracking, CRM persistence or quotes.
+- [x] Add discoverability from navigation, homepage, tools, executive pages and partner page; preserve allowlisted source labels.
+- [ ] Verify mail delivery, browser behavior, privacy and production/preview HTTP. Do not claim lead capture until received and registered.
+- [ ] Implement authorized server-side CRM intake in separate development environment after portal dependency/security review, consent, retention, rate limits, anti-abuse, opportunity attribution and approval workflow. See docs/COMMERCIAL-INTAKE.md.

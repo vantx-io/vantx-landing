@@ -85,6 +85,13 @@ class LandingAudit(unittest.TestCase):
         self.assertIn('not attributed client success stories',(ROOT/'portfolio.html').read_text())
         self.assertIn('no casos de éxito atribuidos',(ROOT/'es/portfolio.html').read_text())
 
+    def test_intake_discovery(self):
+        for path in ('index.html','partials/nav.html','partials/footer.html'):
+            self.assertIn('data-localized-route="/contact"',(ROOT/path).read_text(),path)
+        for prefix in ('','es/'):
+            for route,source in (('labs','labs'),('resources/business-impact-calculator','impact'),('resources/cloud-savings-calculator','cloud'),('resources/technology-assessment','assessment'),('partners','partner'),('portfolio','portfolio'),('executives/ceo','ceo'),('executives/cfo','cfo'),('executives/cto','cto'),('products/optimize','optimize')):
+                self.assertIn(f'href="/{prefix}contact?source={source}"',(ROOT/(prefix+route+'.html')).read_text(),route)
+
     def test_commercial_intake(self):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for prefix in ('','es/'):
