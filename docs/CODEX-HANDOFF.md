@@ -181,6 +181,11 @@ Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
 
 ### Delivery status
 
+- Parallel Vitest execution intermittently timed out the first digest auth test
+  when all CPU workers were used. The isolated test and two-worker run passed;
+  `platform/vitest.config.mts` now caps Vitest at two workers to keep the
+  existing 109-test suite deterministic. Node 22 verification passed 11 files
+  and 109 tests after the change. Commit: `bfbc35c`.
 - P0 correction commit: `2792f39eed700d4b0dc003780ac915f434bbed84`.
 - Remote branch was verified at this exact SHA after push. PR #3 checks were
   queued at the time of this handoff update; final CI conclusions must be read
