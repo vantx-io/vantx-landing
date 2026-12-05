@@ -42,9 +42,22 @@ class LandingAudit(unittest.TestCase):
             self.assertEqual(html.count('<fieldset>'),6)
             self.assertNotIn('action=',html)
 
+    def test_labs_pages(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for route in ('labs','resources/business-impact-calculator'):
+            for prefix in ('','es/'):
+                html=(ROOT/(prefix+route+'.html')).read_text()
+                self.assertIn(f'rel="canonical" href="https://vantx.io/{prefix}{route}"',html)
+                self.assertIn(f'hreflang="en" href="https://vantx.io/{route}"',html)
+                self.assertIn(f'hreflang="es" href="https://vantx.io/es/{route}"',html)
+                self.assertIn(f'<loc>https://vantx.io/{prefix}{route}</loc>',sitemap)
+                if route.startswith('resources/'):
+                    self.assertEqual(html.count('data-impact-field='),9)
+                    self.assertNotIn('<form',html)
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        pages=['index.html','partners.html','about/mission.html','partials/nav.html','partials/footer.html']
+        pages=['index.html','partners.html','labs.html','about/mission.html','partials/nav.html','partials/footer.html']
         for folder in ('services','products','resources','es'):
             pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
         for relative in pages:

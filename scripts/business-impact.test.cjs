@@ -1,0 +1,8 @@
+const test=require("node:test");const assert=require("node:assert/strict");const {calculate,sensitivity}=require("../landing/js/business-impact.js");
+const sample={sessions:1000000,conversion:2.5,ticket:70,uplift:5,contribution:30,savings:5000,recurring:1000,investment:20000,delay:1};const approx=(a,b)=>assert.ok(Math.abs(a-b)<1e-7, a+" != "+b);
+test("revenue contribution rollout costs and ROI reconcile",()=>{const r=calculate(sample);approx(r.baseline,1750000);approx(r.extraRevenue,87500);approx(r.extraContribution,26250);approx(r.netMonthly,30250);approx(r.yearNet,311750);approx(r.roi,311750/32000*100);approx(r.payback,1+21000/30250);});
+test("conversion capped at 100 percent",()=>{approx(calculate({...sample,conversion:90,uplift:100}).extraRevenue,7000000);assert.equal(calculate({...sample,conversion:100}).extraRevenue,0);});
+test("no positive benefit or investment base",()=>{const r=calculate({...sample,sessions:0,savings:0,recurring:1,investment:0});assert.equal(r.payback,null);assert.equal(r.yearNet,-12);assert.equal(calculate({...sample,investment:0,recurring:0}).roi,null);});
+test("twelve months of delay produces no year-one benefits",()=>{assert.equal(calculate({...sample,delay:12}).yearNet,-32000);});
+test("sensitivity preserves base and orders the assumed uplift",()=>{const r=sensitivity(sample);approx(r[1],calculate(sample).yearNet);assert.ok(r[0]<r[1]&&r[1]<r[2]);});
+test("rejects missing nonnumeric negative fractional or out-of-range assumptions",()=>{for(const x of [{sessions:-1},{sessions:1.2},{delay:1.5},{conversion:101},{uplift:NaN},{ticket:"70"}])assert.throws(()=>calculate({...sample,...x}));});
