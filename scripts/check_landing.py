@@ -77,7 +77,7 @@ class LandingAudit(unittest.TestCase):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for route in ('executives/','executives/ceo','executives/cfo','executives/cto','portfolio'):
             for prefix in ('','es/'):
-                html=(ROOT/(prefix+route+'.html')).read_text()
+                html=(ROOT/(prefix+route+('index.html' if route.endswith('/') else '.html'))).read_text()
                 self.assertIn(f'rel="canonical" href="https://vantx.io/{prefix}{route}"',html)
                 self.assertIn(f'hreflang="en" href="https://vantx.io/{route}"',html)
                 self.assertIn(f'hreflang="es" href="https://vantx.io/es/{route}"',html)
