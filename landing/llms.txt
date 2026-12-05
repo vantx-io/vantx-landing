@@ -46,3 +46,6 @@ VANTX Advisory: independent technology audits and improvement roadmaps. VANTX So
 
 ## Partner Network
 - [Partner Network](https://vantx.io/partners): resale, co-selling, white label and referral; terms agreed per opportunity. [Español](https://vantx.io/es/partners).
+
+## Initial assessment
+- [Technology self-assessment](https://vantx.io/resources/technology-assessment): six dimensions, local processing, no registration, indicative only. [Español](https://vantx.io/es/resources/technology-assessment).

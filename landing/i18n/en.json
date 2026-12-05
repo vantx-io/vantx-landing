@@ -49,7 +49,8 @@
     "training": "Technology training",
     "calculator": "Cloud savings calculator",
     "continuity": "Continuous engineering",
-    "partners": "Partner Network"
+    "partners": "Partner Network",
+    "diagnosis": "Technology self-assessment"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -882,6 +883,8 @@
     "partnerK": "Partner Network",
     "partnerH": "Extend your capabilities, not your overhead.",
     "partnerB": "For consultancies, integrators and technology providers: combine your customer relationships with specialist engineering under an agreed commercial and delivery model.",
-    "partnerC": "Explore the partner program"
+    "partnerC": "Explore the partner program",
+    "diagnosisC": "Start the technology self-assessment",
+    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission."
   }
 }

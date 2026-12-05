@@ -30,6 +30,18 @@ class LandingAudit(unittest.TestCase):
             self.assertIn('hreflang="es" href="https://vantx.io/es/partners"',html)
             self.assertIn(f'<loc>{url}</loc>',sitemap)
 
+    def test_assessment_pages(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'resources/technology-assessment.html')).read_text()
+            url='https://vantx.io/'+prefix+'resources/technology-assessment'
+            self.assertIn(f'rel="canonical" href="{url}"',html)
+            self.assertIn(f'<loc>{url}</loc>',sitemap)
+            self.assertIn('hreflang="es" href="https://vantx.io/es/resources/technology-assessment"',html)
+            self.assertIn('hreflang="en" href="https://vantx.io/resources/technology-assessment"',html)
+            self.assertEqual(html.count('<fieldset>'),6)
+            self.assertNotIn('action=',html)
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
         pages=['index.html','partners.html','about/mission.html','partials/nav.html','partials/footer.html']

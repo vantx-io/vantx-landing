@@ -98,3 +98,9 @@ From critique + copywriting review (2026-03-22).
 ### Local Codex handoff
 - [x] Commit AGENTS.md, executable bootstrap, master brief, quickstart, public-safe handoff and project-local skills. Local execution and authentication still pending.
 - [ ] Run bootstrap locally; verify MCP permissions and official skill provenance. Resume P0 in master brief and update handoff.
+
+### Partner and acquisition workstream
+- [x] Bilingual Partner Network with four collaboration models, contact CTA, scope and confidentiality; no private rates, names or tender data.
+- [x] Bilingual six-dimension self-assessment with local processing, explicit unknowns, service links and tests. CI and browser review pending.
+- [ ] Verify production HTTP, remote preview, email and Cal.com. Address legacy GitHub Pages root build separately; do not publish internal docs. Review Next.js security separately.
+- [ ] Authorized portfolio evidence and private partner portal: deal registration, tenant isolation, RBAC, approval workflow, confidential rate cards. No account writes or production changes until approval.

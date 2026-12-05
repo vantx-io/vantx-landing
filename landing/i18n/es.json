@@ -49,7 +49,8 @@
     "training": "Formación tecnológica",
     "calculator": "Calculadora de ahorro cloud",
     "continuity": "Servicios de continuidad",
-    "partners": "Programa de partners"
+    "partners": "Programa de partners",
+    "diagnosis": "Autodiagnóstico tecnológico"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -882,6 +883,8 @@
     "partnerK": "Partner Network",
     "partnerH": "Amplía tus capacidades, no tus costos fijos.",
     "partnerB": "Para consultoras, integradores y proveedores tecnológicos: combina tus relaciones comerciales con ingeniería especializada, bajo un modelo comercial y de ejecución acordado.",
-    "partnerC": "Conoce el programa de partners"
+    "partnerC": "Conoce el programa de partners",
+    "diagnosisC": "Realizar autodiagnóstico tecnológico",
+    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas."
   }
 }

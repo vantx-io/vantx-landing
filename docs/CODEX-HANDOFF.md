@@ -219,3 +219,7 @@ surfaces, RED/GREEN evidence where applicable, risk classification, independent
 verification for named high-risk items, no production deployment, and parent
 spot-checks before delivery. If a compatible model is unavailable, stop the
 affected delegated unit and report it rather than silently bypassing delegation.
+
+## Partner growth workstream — 2026-12-05
+
+Separate branch `feat/partner-network-growth` from main f5e1c4d. Public EN/ES Partner Network and local self-assessment implemented with discovery links and tests. No confidential commercial terms or production changes. CI and browser verification pending. Public crawl available to ChatGPT was stale. Private partner portal and authorized case studies remain pending; coordinate with local Codex on this branch and avoid concurrent edits.
