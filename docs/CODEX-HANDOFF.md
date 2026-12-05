@@ -186,6 +186,13 @@ Risk: item 3 (shared Database inference) and item 5 (CI/Preview configuration).
   `platform/vitest.config.mts` now caps Vitest at two workers to keep the
   existing 109-test suite deterministic. Node 22 verification passed 11 files
   and 109 tests after the change. Commit: `bfbc35c`.
+- Follow-up PR #4 merged into `main` at merge commit `bf2f369` after all
+  required CI checks passed: lint/typecheck, landing-static, integration,
+  unit-tests, workers-dry-run, i18n-check and Workers Builds. Visual regression
+  and E2E remained skipped by the repository workflow.
+- Cloudflare MCP readback after the merge shows Worker version 44 with
+  `has_preview: true`; no preview URL or HTTP header response was returned, so
+  remote browser/noindex validation remains explicitly pending.
 - P0 correction commit: `2792f39eed700d4b0dc003780ac915f434bbed84`.
 - Remote branch was verified at this exact SHA after push. PR #3 checks were
   queued at the time of this handoff update; final CI conclusions must be read
