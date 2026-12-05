@@ -1,7 +1,7 @@
 ---
 title: "VANTX | Service Catalog"
 subtitle: "Technology efficiency and specialized engineering"
-version: "6.2"
+version: "6.3"
 date: "December 2026"
 ---
 
@@ -100,7 +100,11 @@ Discover → Quantify → Prioritize → Execute → Validate.
 
 Agree scope, dependencies, access, acceptance tests and data handling before execution. Read-only access by default; use controlled experiments and approval for changes. Deliver evidence, limitations and next steps. Do not attribute founder or employer work to VANTX without authorization.
 
-## 6. Contact
+## 6. Partner Network
+
+Consultancies, integrators and technology providers can explore resale, co-selling, white label and referrals. Terms, opportunity attribution, responsibilities and confidentiality are agreed in writing. https://vantx.io/partners
+
+## 7. Contact
 
 https://vantx.io/ · hello@vantx.io
 
@@ -161,5 +165,9 @@ VANTX Optimize se encuentra en desarrollo. Las consultas de acceso anticipado pe
 ### Cómo trabajamos
 
 Descubrir → Cuantificar → Priorizar → Ejecutar → Validar. Aprobación previa para cambios de infraestructura y acceso mínimo necesario.
+
+### Partner Network
+
+Consultoras, integradores y proveedores tecnológicos pueden explorar reventa, venta conjunta, marca blanca y referidos. Condiciones, atribución, responsabilidades y confidencialidad se acuerdan por escrito. https://vantx.io/es/partners
 
 Contacto: hello@vantx.io · https://vantx.io/

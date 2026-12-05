@@ -20,9 +20,19 @@ class LandingAudit(unittest.TestCase):
         self.assertEqual(config['assets']['directory'],'landing')
         self.assertEqual(config.get('previews'),{})
 
+    def test_partner_pages(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'partners.html')).read_text()
+            url='https://vantx.io/'+prefix+'partners'
+            self.assertIn(f'rel="canonical" href="{url}"',html)
+            self.assertIn('hreflang="en" href="https://vantx.io/partners"',html)
+            self.assertIn('hreflang="es" href="https://vantx.io/es/partners"',html)
+            self.assertIn(f'<loc>{url}</loc>',sitemap)
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        pages=['index.html','about/mission.html','partials/nav.html','partials/footer.html']
+        pages=['index.html','partners.html','about/mission.html','partials/nav.html','partials/footer.html']
         for folder in ('services','products','resources','es'):
             pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
         for relative in pages:
