@@ -233,3 +233,10 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - Cloudflare API readback shows Worker `vantx-landing` version 48 with `has_preview: true`; the API did not expose a stable preview URL in the returned metadata. No deployment or account setting was changed by this session.
 - `npm audit --omit=dev --package-lock-only` under Node 22 completed against the npm advisory service: 12 production vulnerabilities were reported (1 critical, 5 high, 5 moderate, 1 low). The direct critical finding is the locked Next.js 14.2.18 line; remediation is available but requires a separately tested dependency upgrade and was not applied automatically.
 - Next: obtain an isolated Preview URL and run Lighthouse; then plan a scoped dependency upgrade with Node 22, regression tests and CI review. Do not use `npm audit fix --force` blindly.
+
+## Pipeline and Preview verification — 2026-12-05
+
+- GitHub Actions runs for `feat/vantx-product-transformation` at `9da905d` were successful across `CI`, `Landing quality` and `Test`. The latest handoff-only commit does not alter source or workflow behavior, so no new pipeline run was required.
+- The three workflows are intentionally separated: `CI` covers portal lint/typecheck, unit tests and i18n; `Test` covers integration and opt-in isolated E2E/visual jobs; `Landing quality` covers static landing checks and Wrangler dry-run. E2E/visual jobs require the protected `ENABLE_ISOLATED_PORTAL_E2E` variable and staging secrets and therefore remain skipped unless explicitly enabled.
+- Cloudflare version URL verified with Playwright: `https://dd5b286a-vantx-landing.jwcastillo.workers.dev/` returned HTTP 200 and `X-Robots-Tag: noindex`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, and restrictive referrer/permissions policies. This is a version URL using production resources, not an isolated branch Preview; no production deployment was initiated here.
+- Chrome DevTools Lighthouse remains pending because its managed profile is locked by another session. The pipeline itself is green on the latest source-bearing commit inspected.
