@@ -1,7 +1,7 @@
 ---
 title: "VANTX | Service Catalog"
 subtitle: "Technology efficiency and specialized engineering"
-version: "6.3"
+version: "6.5"
 date: "December 2026"
 ---
 
@@ -166,8 +166,26 @@ VANTX Optimize se encuentra en desarrollo. Las consultas de acceso anticipado pe
 
 Descubrir → Cuantificar → Priorizar → Ejecutar → Validar. Aprobación previa para cambios de infraestructura y acceso mínimo necesario.
 
+### VANTX Labs
+
+Herramientas públicas sin registro: calculadora de ahorro cloud, autodiagnóstico tecnológico y calculadora de impacto económico del rendimiento. Los benchmarks, Web Vitals, Soft Navigations y el índice LATAM forman parte del roadmap, no de una oferta disponible. VANTX Optimize permanece en desarrollo. https://vantx.io/es/labs
+
 ### Partner Network
 
 Consultoras, integradores y proveedores tecnológicos pueden explorar reventa, venta conjunta, marca blanca y referidos. Condiciones, atribución, responsabilidades y confidencialidad se acuerdan por escrito. https://vantx.io/es/partners
 
 Contacto: hello@vantx.io · https://vantx.io/
+
+## VANTX Labs (EN)
+
+Public registration-free tools: cloud savings, technology self-assessment and performance business impact. Web Vitals, Soft Navigation, benchmarking and LATAM research are roadmap items. Optimize remains in development. https://vantx.io/labs
+
+## Executive perspectives / Perspectivas ejecutivas
+
+CEO: growth, resilience and funding priorities / crecimiento, resiliencia y prioridades de inversión. CFO: unit economics and verified savings / economía unitaria y ahorro verificado. CTO: architecture, capacity, reliability and quality / arquitectura, capacidad, confiabilidad y calidad.
+
+EN: https://vantx.io/executives/ · ES: https://vantx.io/es/executives/
+
+The capability portfolio describes illustrative scenarios and reference deliverables, not actual client outcomes. / El portafolio de capacidades describe escenarios ilustrativos y entregables de referencia, no resultados reales de clientes.
+
+EN: https://vantx.io/portfolio · ES: https://vantx.io/es/portfolio

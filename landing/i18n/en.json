@@ -16,7 +16,12 @@
     "products": "Products",
     "solutions": "Solutions",
     "method": "Approach",
-    "partners": "Partners"
+    "partners": "Partners",
+    "labs": "Labs",
+    "main_aria": "Main navigation",
+    "mobile_aria": "Mobile navigation",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
   },
   "credibility": {
     "summary": "10+ years in performance engineering and SRE. 100% open-source stack — k6, Grafana, OpenTelemetry. Everything we build is yours."
@@ -50,7 +55,12 @@
     "calculator": "Cloud savings calculator",
     "continuity": "Continuous engineering",
     "partners": "Partner Network",
-    "diagnosis": "Technology self-assessment"
+    "diagnosis": "Technology self-assessment",
+    "labs": "VANTX Labs",
+    "business_impact": "Business impact calculator",
+    "executives": "Executive perspectives",
+    "portfolio": "Capability portfolio",
+    "request": "Prepare an assessment request"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -856,7 +866,7 @@
     "q3": "How much will we save?",
     "q3b": "Savings depend on the workload, billing and implementation. We agree how to estimate and validate them rather than promise a fixed percentage.",
     "end": "Tell us what isn't working.",
-    "endB": "Tell us about the initial challenge by email so we can evaluate an assessment or a defined project.",
+    "endB": "Describe your initial challenge and prepare a structured request for an assessment or a defined project.",
     "mail": "Email us",
     "training": "Technology training",
     "trainingB": "Practical workshops and knowledge transfer.",
@@ -885,6 +895,18 @@
     "partnerB": "For consultancies, integrators and technology providers: combine your customer relationships with specialist engineering under an agreed commercial and delivery model.",
     "partnerC": "Explore the partner program",
     "diagnosisC": "Start the technology self-assessment",
-    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission."
+    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission.",
+    "labs": "VANTX Labs",
+    "labsIntro": "Public engineering tools and evidence-led research. Begin with your own scenario, then validate it with measurements.",
+    "labsCta": "Explore VANTX Labs",
+    "impactCta": "Calculate business impact",
+    "executiveK": "For business and technology leaders",
+    "executiveH": "Align technology with the decisions that matter.",
+    "executiveB": "Three perspectives, one evidence-led approach: growth, cost and engineering risk.",
+    "ceoB": "Growth, operational resilience and investment priorities.",
+    "cfoB": "Unit costs, return on investment and verified savings.",
+    "ctoB": "Architecture, capacity, reliability and release quality.",
+    "executiveCta": "Explore executive perspectives",
+    "portfolioCta": "Explore capabilities and deliverables"
   }
 }

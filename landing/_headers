@@ -20,6 +20,21 @@
 /es/*
   Cache-Control: public, max-age=0, must-revalidate
 
+/executives/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/executives/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/portfolio
+  Cache-Control: public, max-age=0, must-revalidate
+
+/contact
+  Cache-Control: public, max-age=0, must-revalidate
+
+/labs
+  Cache-Control: public, max-age=0, must-revalidate
+
 /partners
   Cache-Control: public, max-age=0, must-revalidate
 

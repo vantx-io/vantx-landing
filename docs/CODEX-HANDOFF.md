@@ -246,3 +246,15 @@ Separate branch `feat/partner-network-growth` from main f5e1c4d. Public EN/ES Pa
   loader across all 33 public EN/ES pages, including legal, About, Partners and
   the home/welcome pages. Static checks and Playwright confirmed the same five
   links and localized routes in desktop and mobile navigation.
+
+## Labs and economic intelligence — 2026-12-05
+
+Workstream `feat/vantx-labs-intelligence` is stacked on PR #7 baseline `0b14dc7`. Public EN/ES Labs hub and business impact calculator implemented; nav, footer, static locale routing, Optimize roadmap and catalogue source updated. No API keys, external accounts, paid resources, private partner terms or production deployments. Tests added; independently verify current CI, mobile/desktop, print and remote HTTP before release. Do not merge out of order. Claude Code should use docs/LABS-INTEGRATION.md for shared routes, statuses and data contracts; coordinate branches to avoid overlapping files.
+
+## Executive acquisition and capability portfolio — 2026-12-05
+
+PR #7 was observed merged; PR #8 baseline `191139d8` remained draft with seven executed CI checks passing and browser/E2E skipped. Workstream `feat/vantx-executive-portfolio` depends on that Labs baseline. Added public EN/ES executive hub, CEO/CFO/CTO pages and capability portfolio of explicitly illustrative scenarios, plus home/footer discovery and SEO/tests. No real customer evidence, private commercial terms or production changes. CI and actual browser/remote HTTP verification pending for the new commit. See docs/CASE-STUDY-PUBLICATION.md before adding case studies. Integrate after PR #8, reconcile upstream, and require owner approval.
+
+## Commercial intake — 2026-12-05
+
+Observed PR #9 landing-static failed on /executives directory collision. Corrected hub to directory index pages at /executives/ and /es/executives/ in PR #9 commit `00b3627`; recheck current CI. New `feat/vantx-commercial-intake` workstream stacked on that correction. Implements local bilingual request builder and discoverability from public tools, with no personal contact fields, no automatic submission/storage and fixed-recipient user-initiated email draft. CRM backend, delivery, anti-abuse and quote approvals remain planned; no external account or database changes. Review docs/COMMERCIAL-INTAKE.md. CI, browser/remote HTTP and owner release approval required. Integrate PR #8, then #9, then this workstream after reconciliation.

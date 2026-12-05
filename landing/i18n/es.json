@@ -16,7 +16,12 @@
     "products": "Productos",
     "solutions": "Soluciones",
     "method": "Metodología",
-    "partners": "Partners"
+    "partners": "Partners",
+    "labs": "Labs",
+    "main_aria": "Navegación principal",
+    "mobile_aria": "Navegación móvil",
+    "open_menu": "Abrir menú",
+    "close_menu": "Cerrar menú"
   },
   "credibility": {
     "summary": "10+ años en ingeniería de performance y SRE. Stack 100% open-source — k6, Grafana, OpenTelemetry. Todo lo que construimos es tuyo."
@@ -50,7 +55,12 @@
     "calculator": "Calculadora de ahorro cloud",
     "continuity": "Servicios de continuidad",
     "partners": "Programa de partners",
-    "diagnosis": "Autodiagnóstico tecnológico"
+    "diagnosis": "Autodiagnóstico tecnológico",
+    "labs": "VANTX Labs",
+    "business_impact": "Calculadora de impacto económico",
+    "executives": "Perspectivas ejecutivas",
+    "portfolio": "Portafolio de capacidades",
+    "request": "Preparar solicitud de diagnóstico"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -856,7 +866,7 @@
     "q3": "¿Cuánto vamos a ahorrar?",
     "q3b": "El ahorro depende de la carga, la facturación y la implementación. Acordamos cómo estimarlo y validarlo en lugar de prometer un porcentaje fijo.",
     "end": "Cuéntanos qué no está funcionando.",
-    "endB": "Cuéntanos el desafío inicial por correo para evaluar un diagnóstico o proyecto de alcance definido.",
+    "endB": "Describe tu desafío inicial y prepara una solicitud estructurada de diagnóstico o proyecto definido.",
     "mail": "Escríbenos",
     "training": "Formación tecnológica",
     "trainingB": "Talleres prácticos y transferencia de conocimiento.",
@@ -885,6 +895,18 @@
     "partnerB": "Para consultoras, integradores y proveedores tecnológicos: combina tus relaciones comerciales con ingeniería especializada, bajo un modelo comercial y de ejecución acordado.",
     "partnerC": "Conoce el programa de partners",
     "diagnosisC": "Realizar autodiagnóstico tecnológico",
-    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas."
+    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas.",
+    "labs": "VANTX Labs",
+    "labsIntro": "Herramientas públicas de ingeniería e investigación basada en evidencia. Comienza con tu escenario y valídalo con mediciones.",
+    "labsCta": "Explorar VANTX Labs",
+    "impactCta": "Calcular impacto económico",
+    "executiveK": "Para líderes de negocio y tecnología",
+    "executiveH": "Alinea la tecnología con las decisiones que importan.",
+    "executiveB": "Tres perspectivas, un enfoque basado en evidencia: crecimiento, costo y riesgo de ingeniería.",
+    "ceoB": "Crecimiento, resiliencia operacional y prioridades de inversión.",
+    "cfoB": "Costos unitarios, retorno de inversión y ahorro verificado.",
+    "ctoB": "Arquitectura, capacidad, confiabilidad y calidad de entregas.",
+    "executiveCta": "Explorar perspectivas ejecutivas",
+    "portfolioCta": "Explorar capacidades y entregables"
   }
 }

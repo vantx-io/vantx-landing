@@ -104,3 +104,23 @@ From critique + copywriting review (2026-03-22).
 - [x] Bilingual six-dimension self-assessment with local processing, explicit unknowns, service links and tests. CI and browser review pending.
 - [ ] Verify production HTTP, remote preview, email and Cal.com. Address legacy GitHub Pages root build separately; do not publish internal docs. Review Next.js security separately.
 - [ ] Authorized portfolio evidence and private partner portal: deal registration, tenant isolation, RBAC, approval workflow, confidential rate cards. No account writes or production changes until approval.
+
+### VANTX Labs workstream
+- [x] Bilingual Labs hub, linked to three public tools. Explicit roadmap statuses for research and enterprise modules.
+- [x] Local business impact calculator with revenue/contribution separation, rollout timing, recurring costs, currency labels, ROI/payback, sensitivity and browser print. Automated math and page tests added; CI/browser checks pending.
+- [x] Shared Labs nav/footer discovery, static bilingual navigation via hreflang, Optimize roadmap and catalogue v6.4 source.
+- [ ] Validate PR #7 first; review stacked Labs PR, mobile layouts, language routing, print output and no input transmission. Do not publish or merge without approval.
+- [ ] Product Factory: implement Web Vitals/History and Soft Navigation data adapters with official-source coverage, quotas, provenance and fail-closed budget controls; no fake live data. Follow docs/LABS-INTEGRATION.md.
+
+### Executive acquisition and portfolio
+- [x] Five bilingual routes (executive hub, CEO, CFO, CTO, capability portfolio) with home/footer discovery, canonical/hreflang, sitemap and static tests.
+- [x] Describe illustrative scenarios and deliverables only; no actual case metrics, client names or logos without permission.
+- [ ] Review public pages in desktop/mobile, locale navigation, mailto, print and actual preview. Reconcile dependency PR #8 and obtain release approval.
+- [ ] Obtain documented authorization for real case evidence; follow docs/CASE-STUDY-PUBLICATION.md. Keep private evidence outside public repository.
+
+### Commercial intake
+- [x] Correct executive hub directory routing in PR #9; re-run full route checks.
+- [x] Local EN/ES assessment request builder with explicit choices, safe route suggestions, editable brief, copy and user-controlled email draft. No automatic submissions, tracking, CRM persistence or quotes.
+- [x] Add discoverability from navigation, homepage, tools, executive pages and partner page; preserve allowlisted source labels.
+- [ ] Verify mail delivery, browser behavior, privacy and production/preview HTTP. Do not claim lead capture until received and registered.
+- [ ] Implement authorized server-side CRM intake in separate development environment after portal dependency/security review, consent, retention, rate limits, anti-abuse, opportunity attribution and approval workflow. See docs/COMMERCIAL-INTAKE.md.

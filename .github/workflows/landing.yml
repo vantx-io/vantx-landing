@@ -20,7 +20,7 @@ jobs:
       - name: JavaScript syntax
         run: for file in landing/js/*.js; do node --check "$file"; done
       - name: Calculator unit tests
-        run: node --test scripts/cloud-roi.test.cjs scripts/technology-assessment.test.cjs
+        run: node --test scripts/cloud-roi.test.cjs scripts/technology-assessment.test.cjs scripts/business-impact.test.cjs scripts/commercial-intake.test.cjs
   workers-dry-run:
     runs-on: ubuntu-24.04
     steps:
