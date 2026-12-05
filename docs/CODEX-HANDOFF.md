@@ -223,3 +223,22 @@ affected delegated unit and report it rather than silently bypassing delegation.
 ## Partner growth workstream — 2026-12-05
 
 Separate branch `feat/partner-network-growth` from main f5e1c4d. Public EN/ES Partner Network and local self-assessment implemented with discovery links and tests. No confidential commercial terms or production changes. CI and browser verification pending. Public crawl available to ChatGPT was stale. Private partner portal and authorized case studies remain pending; coordinate with local Codex on this branch and avoid concurrent edits.
+
+### PR #7 completion evidence — 2026-12-05
+
+- Playwright validated EN/ES Partner Network and technology assessment pages in
+  desktop and 390px mobile layouts. Navigation, language switching, contact
+  mailto links, footer localization and assessment result focus worked.
+- Assessment answers remain client-only. The guidance report is generated from
+  the in-memory result with a Blob download; no fetch, localStorage,
+  sessionStorage or answer payload is used.
+- Chrome DevTools Lighthouse mobile for Partner Network: Accessibility 100,
+  Best Practices 100, SEO 100 and Agentic Browsing 100, with zero failed
+  audits. Node assessment tests and `check_landing.py` passed.
+- CI required checks and Cloudflare Workers Build passed. Visual regression and
+  E2E jobs remain skipped. No remote Preview URL was exposed for independent
+  HTTP validation.
+- Added `docs/PARTNER-PORTAL-ARCHITECTURE.md` as a public-safe baseline. It
+  defines tenant-scoped RLS, least-privilege roles, opportunity and quote
+  workflows, private catalog isolation and cross-tenant tests. No private rates
+  or partner data are included.
