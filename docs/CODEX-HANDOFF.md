@@ -256,3 +256,11 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - Node 22 verification: type-check passed; lint passed with 0 errors and 17 existing warnings; i18n parity passed (313 keys); Vitest passed 109/109.
 - `npm audit --omit=dev`: **0 critical**, 6 high, 6 moderate, 1 low remaining in transitive/direct packages. No forced audit fix was used.
 - No production deployment. Lighthouse remains pending while the managed Chrome DevTools profile is locked.
+
+## Lighthouse audit — 2026-12-05
+
+- Executed Lighthouse CLI 12.8.2 against `https://vantx.io/` with headless Chrome (the Chrome DevTools MCP profile remains locked, so this is an independent CLI run).
+- Scores: Performance **89**, Accessibility **100**, Best Practices **79**, SEO **100**.
+- Core metrics: FCP 1.7 s, LCP 2.1 s, CLS 0, TBT 380 ms, Speed Index 2.4 s.
+- Best-practices failures were limited to browser console errors and deprecations reported by Lighthouse; no production changes were made from this audit.
+- Reports captured outside the repository: `/tmp/lh.json` and `/tmp/lh-performance.json`.
