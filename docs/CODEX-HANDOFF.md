@@ -219,3 +219,11 @@ surfaces, RED/GREEN evidence where applicable, risk classification, independent
 verification for named high-risk items, no production deployment, and parent
 spot-checks before delivery. If a compatible model is unavailable, stop the
 affected delegated unit and report it rather than silently bypassing delegation.
+## Post-merge browser verification — 2026-12-05
+
+- PR #8 (Labs Intelligence) merged to `main` as `9a3b6522caea1e870618d4680915609c8fee10c2`; PR #9 (Executive Portfolio) merged as `d6ad78b1aa77d997ce9e4c8585157ca2459d19b9`. Both had all required CI checks passing before merge. `visual-regression` and `e2e-tests` remained skipped.
+- Playwright verified the public executive routes on `https://vantx.io/`: `/executives/` loaded in English and `/es/executives/ceo` loaded in Spanish at a 390x844 mobile viewport. Both exposed the skip link, localized navigation, one H1, main/footer landmarks, original logo and localized legal links.
+- The previously shared workers.dev URL `47c76956-vantx-landing.jwcastillo.workers.dev` serves the older Partner Network preview content; it is not evidence for the merged executive pages.
+- Browser console reported connection-refused requests only for external analytics/beacon hosts; no page JavaScript exception was observed. No user data was entered or transmitted.
+- Chrome DevTools Lighthouse was not collected because its managed browser profile was already locked by another session. Performance, accessibility and SEO scores therefore remain pending independent Lighthouse capture.
+- Next: create or identify an isolated Preview for the merged commit, rerun Lighthouse in Chrome DevTools, and append the resulting scores and headers. No production deployment or account configuration change was made by this verification.
