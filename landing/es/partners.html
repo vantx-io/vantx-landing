@@ -24,70 +24,7 @@
 <script defer src="/js/partials.js"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Ir al contenido</a>
-<!-- Shared navigation partial — injected by js/partials.js into [data-partial="nav"] -->
-<nav class="nav" aria-label="Main navigation">
-  <div class="container nav__inner">
-
-    <!-- Logo -->
-    <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
-      <picture>
-        <source srcset="/img/vantx-logo-horizontal-white.webp" type="image/webp">
-        <img src="/img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
-             onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
-      </picture>
-    </a>
-
-    <!-- Desktop links -->
-    <ul class="nav__links" role="list">
-      <li><a href="/#products" class="nav__link" data-i18n="nav.products">Productos</a></li>
-<li>
-        <a href="/#services" class="nav__link" data-i18n="nav.solutions">Soluciones</a>
-      </li>
-      <li><a href="/#method" class="nav__link" data-i18n="nav.method">Metodología</a></li>
-<li><a href="/es/partners" data-localized-route="/partners" class="nav__link" data-i18n="nav.partners">Partners</a></li>
-<li>
-        <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">Quiénes somos</a>
-      </li>
-    </ul>
-
-    <!-- Desktop actions -->
-    <div class="nav__actions">
-      <a class="nav__lang" href="/partners" hreflang="en" lang="en" aria-label="English">EN</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contáctanos</a>
-    </div>
-
-    <!-- Mobile hamburger -->
-    <button
-      class="nav__mobile-toggle"
-      type="button"
-      aria-label="Open menu"
-      aria-expanded="false"
-      aria-controls="nav-drawer"
-    >
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
-
-  </div><!-- /.nav__inner -->
-
-  <!-- Mobile drawer -->
-  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-    <a href="/#products" class="nav__link" data-i18n="nav.products">Productos</a>
-<a href="/#services" class="nav__link" data-i18n="nav.solutions">Soluciones</a>
-    <a href="/#method" class="nav__link" data-i18n="nav.method">Metodología</a>
-<a href="/es/partners" data-localized-route="/partners" class="nav__link" data-i18n="nav.partners">Partners</a>
-<a href="/about/mission.html" class="nav__link" data-i18n="nav.about">Quiénes somos</a>
-
-    <div class="nav__drawer-actions">
-      <a class="nav__lang" href="/partners" hreflang="en" lang="en" aria-label="English">EN</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contáctanos</a>
-    </div>
-  </div><!-- /#nav-drawer -->
-
-</nav>
+<div data-partial="nav"></div>
 
 <main id="main-content" class="outcome-home" tabindex="-1"><section class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker">VANTX Partner Network</p><h1 class="oh-about-headline">Amplía tus capacidades. Conserva la relación con tus clientes.</h1><p class="oh-lead">Amplía tu oferta con ingeniería especializada, venta conjunta, reventa y marca blanca.</p><div class="oh-actions"><a class="btn btn--primary" href="mailto:hello@vantx.io?subject=VANTX%20Partner%20Network%20%E2%80%94%20Nueva%20alianza&amp;body=Empresa%3A%0ASitio%20web%3A%0APa%C3%ADs%2Fmercado%3A%0AModalidad%20de%20inter%C3%A9s%3A%0AServicios%20de%20inter%C3%A9s%3A%0A">Conversemos sobre una alianza</a><a class="oh-link" href="#models">Ver modalidades</a></div></div><aside class="oh-artifact"><h2>Especialización que complementa tu negocio</h2><p class="oh-body">Para consultoras, integradores y empresas de tecnología que quieren ampliar su oferta sin construir cada especialidad desde cero.</p><p class="oh-signal">La modalidad y el alcance se acuerdan por oportunidad.</p></aside></div></section>
 <section class="oh-section" id="models"><div class="container oh-grid"><h2 class="oh-heading">Cuatro formas de colaborar</h2><div class="oh-rows"><article><h3>Reventa</h3><p>Amplía tu portafolio. El partner mantiene la relación comercial y acuerda con VANTX el alcance y la tarifa de canal.</p></article><article><h3>Venta conjunta</h3><p>Combina capacidades complementarias y acuerda liderazgo comercial, contratación y responsabilidades antes de presentar una oferta.</p></article><article><h3>Marca blanca</h3><p>Ejecuta ingeniería bajo la marca del partner, sujeto a confidencialidad y estándares de calidad.</p></article><article><h3>Referidos</h3><p>Presenta una oportunidad calificada. Acordamos elegibilidad, atribución y cualquier comisión por anticipado.</p></article></div></div></section>

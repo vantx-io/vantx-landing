@@ -66,40 +66,7 @@
 
   <!-- Nav partial injected here -->
   <!-- Nav inlined for instant FCP — partials.js skips fetch when content exists -->
-  <div data-partial="nav">
-  <nav class="nav" aria-label="Main navigation">
-    <div class="container nav__inner">
-      <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
-        <picture>
-          <source srcset="../img/vantx-logo-horizontal-white.webp" type="image/webp">
-          <img src="../img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
-               onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
-        </picture>
-      </a>
-      <ul class="nav__links" role="list">
-        <li><a href="/#products" class="nav__link" data-i18n="nav.products">Products</a></li>
-        <li><a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a></li>
-        <li><a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a></li>
-      </ul>
-      <div class="nav__actions">
-        <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
-      </div>
-      <button class="nav__mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
-        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-      </button>
-    </div>
-    <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-      <a href="/#products" class="nav__link" data-i18n="nav.products">Products</a>
-      <a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
-      <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
-      <div class="nav__drawer-actions">
-        <button class="nav__lang" data-lang-toggle type="button" aria-label="Switch language">ES</button>
-        <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm" data-i18n="nav.cta">Contact us</a>
-      </div>
-    </div>
-  </nav>
-  </div>
+  <div data-partial="nav"></div>
 
   <main id="main-content" class="outcome-home" tabindex="-1">
 <section id="hero" class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker" data-i18n="mission_page.header.sub">About VANTX</p><h1 class="oh-about-headline" data-i18n="mission_page.header.headline">Technology should create value, not complexity.</h1></div><div><h2 class="oh-about-intro" data-i18n="mission_page.about.heading">Engineering with a business purpose.</h2><p class="oh-body" data-i18n="mission_page.about.body">VANTX is a Chilean technology company with an international outlook. We combine specialized engineering, software development, automation and applied AI to help organizations make better technology decisions. We start with the business problem, design the appropriate solution and verify its impact.</p><p class="oh-body" data-i18n="mission_page.about.products">We deliver scoped engineering projects and are developing our own technology products, starting with VANTX Optimize. We aim to turn reusable knowledge into lasting value.</p></div></div></section>

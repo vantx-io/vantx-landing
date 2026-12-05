@@ -24,68 +24,7 @@
 <script defer src="/js/partials.js"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Ir al contenido</a>
-<!-- Shared navigation partial — injected by js/partials.js into [data-partial="nav"] -->
-<nav class="nav" aria-label="Main navigation">
-  <div class="container nav__inner">
-
-    <!-- Logo -->
-    <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
-      <picture>
-        <source srcset="/img/vantx-logo-horizontal-white.webp" type="image/webp">
-        <img src="/img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
-             onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
-      </picture>
-    </a>
-
-    <!-- Desktop links -->
-    <ul class="nav__links" role="list">
-      <li><a href="/#products" class="nav__link" data-i18n="nav.products">Productos</a></li>
-<li>
-        <a href="/#services" class="nav__link" data-i18n="nav.solutions">Soluciones</a>
-      </li>
-      <li><a href="/#method" class="nav__link" data-i18n="nav.method">Metodología</a></li>
-<li>
-        <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">Quiénes somos</a>
-      </li>
-    </ul>
-
-    <!-- Desktop actions -->
-    <div class="nav__actions">
-      <a class="nav__lang" href="/services/software-engineering" hreflang="en" lang="en" aria-label="English">EN</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contáctanos</a>
-    </div>
-
-    <!-- Mobile hamburger -->
-    <button
-      class="nav__mobile-toggle"
-      type="button"
-      aria-label="Open menu"
-      aria-expanded="false"
-      aria-controls="nav-drawer"
-    >
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
-
-  </div><!-- /.nav__inner -->
-
-  <!-- Mobile drawer -->
-  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-    <a href="/#products" class="nav__link" data-i18n="nav.products">Productos</a>
-<a href="/#services" class="nav__link" data-i18n="nav.solutions">Soluciones</a>
-    <a href="/#method" class="nav__link" data-i18n="nav.method">Metodología</a>
-<a href="/about/mission.html" class="nav__link" data-i18n="nav.about">Quiénes somos</a>
-
-    <div class="nav__drawer-actions">
-      <a class="nav__lang" href="/services/software-engineering" hreflang="en" lang="en" aria-label="English">EN</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contáctanos</a>
-    </div>
-  </div><!-- /#nav-drawer -->
-
-</nav>
+<div data-partial="nav"></div>
 
 <main id="main-content" class="outcome-home" tabindex="-1">
 <section class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker">Soluciones / Ingeniería de software e integración</p><h1 class="oh-about-headline">Entrega mejoras concretas a tu plataforma.</h1><p class="oh-lead">Evaluamos desarrollo de software, APIs, interoperabilidad y modernización con alcance definido. Confirmamos experiencia y disponibilidad antes de comprometernos.</p><div class="oh-actions"><a class="btn btn--primary" href="mailto:hello@vantx.io?subject=VANTX%20%E2%80%94%20Ingenier%C3%ADa%20de%20software%20e%20integraci%C3%B3n">Conversar sobre el proyecto</a></div></div><aside class="oh-artifact"><h2>Ingeniería de software e integración</h2><p class="oh-note">Proyectos con alcance definido</p><p>El alcance, disponibilidad, precio y criterios de aceptación se acuerdan antes de comenzar.</p></aside></div></section>

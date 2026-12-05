@@ -73,6 +73,7 @@ class LandingAudit(unittest.TestCase):
                 elif not target.is_file() and not target.suffix: target=target.with_suffix('.html')
                 self.assertTrue(target.is_file(),link)
                 if fragment and target.suffix=='.html': self.assertIn(fragment,Page(target.read_text()).ids,link)
-            self.assertIn('vantx-logo-horizontal-white.webp',html)
-            self.assertIn('vantx-logo-horizontal-white-sm.png',html)
+            nav_html=(ROOT/'partials/nav.html').read_text() if relative!='partials/nav.html' else html
+            self.assertIn('vantx-logo-horizontal-white.webp',html+nav_html)
+            self.assertIn('vantx-logo-horizontal-white-sm.png',html+nav_html)
 if __name__=='__main__': unittest.main()

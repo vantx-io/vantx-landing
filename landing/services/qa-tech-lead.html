@@ -24,68 +24,7 @@
 <script defer src="/js/partials.js"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to content</a>
-<!-- Shared navigation partial — injected by js/partials.js into [data-partial="nav"] -->
-<nav class="nav" aria-label="Main navigation">
-  <div class="container nav__inner">
-
-    <!-- Logo -->
-    <a href="/" class="nav__logo" data-i18n-aria="nav.logo_aria">
-      <picture>
-        <source srcset="/img/vantx-logo-horizontal-white.webp" type="image/webp">
-        <img src="/img/vantx-logo-horizontal-white-sm.png" alt="Vantx" class="nav__logo-img" width="140" height="32"
-             onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterend','<span class=nav__logo-mark>Vantx</span>')">
-      </picture>
-    </a>
-
-    <!-- Desktop links -->
-    <ul class="nav__links" role="list">
-      <li><a href="/#products" class="nav__link" data-i18n="nav.products">Products</a></li>
-<li>
-        <a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
-      </li>
-      <li><a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a></li>
-<li>
-        <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
-      </li>
-    </ul>
-
-    <!-- Desktop actions -->
-    <div class="nav__actions">
-      <a class="nav__lang" href="/es/services/qa-tech-lead" hreflang="es" lang="es" aria-label="Español">ES</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contact us</a>
-    </div>
-
-    <!-- Mobile hamburger -->
-    <button
-      class="nav__mobile-toggle"
-      type="button"
-      aria-label="Open menu"
-      aria-expanded="false"
-      aria-controls="nav-drawer"
-    >
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
-
-  </div><!-- /.nav__inner -->
-
-  <!-- Mobile drawer -->
-  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-    <a href="/#products" class="nav__link" data-i18n="nav.products">Products</a>
-<a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
-    <a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a>
-<a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
-
-    <div class="nav__drawer-actions">
-      <a class="nav__lang" href="/es/services/qa-tech-lead" hreflang="es" lang="es" aria-label="Español">ES</a>
-      <a href="mailto:hello@vantx.io" class="btn btn--primary btn--sm"
-        data-i18n="nav.cta">Contact us</a>
-    </div>
-  </div><!-- /#nav-drawer -->
-
-</nav>
+<div data-partial="nav"></div>
 
 <main id="main-content" class="outcome-home" tabindex="-1">
 <section class="oh-hero"><div class="container oh-grid"><div><p class="oh-kicker">Solutions / Quality engineering</p><h1 class="oh-about-headline">Build release confidence through evidence.</h1><p class="oh-lead">Test strategy, automation architecture, contract tests and CI/CD quality gates aligned to product risk.</p><div class="oh-actions"><a class="btn btn--primary" href="mailto:hello@vantx.io?subject=VANTX%20%E2%80%94%20Quality%20engineering">Discuss your project</a></div></div><aside class="oh-artifact"><h2>Quality engineering</h2><p class="oh-note">Scoped engineering projects</p><p>Scope, availability, price and acceptance criteria are agreed before work begins.</p></aside></div></section>
