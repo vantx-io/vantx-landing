@@ -64,6 +64,15 @@ class LandingAudit(unittest.TestCase):
                     self.assertEqual(html.count('data-impact-field='),9)
                     self.assertNotIn('<form',html)
 
+    def test_executive_discovery(self):
+        home=(ROOT/'index.html').read_text()
+        footer=(ROOT/'partials/footer.html').read_text()
+        for route in ('/executives','/portfolio'):
+            self.assertIn(f'data-localized-route="{route}"',home)
+            self.assertIn(f'data-localized-route="{route}"',footer)
+        for role in ('ceo','cfo','cto'):
+            self.assertIn(f'data-localized-route="/executives/{role}"',home)
+
     def test_executive_portfolio(self):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for route in ('executives','executives/ceo','executives/cfo','executives/cto','portfolio'):

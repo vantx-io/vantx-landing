@@ -57,7 +57,9 @@
     "partners": "Partner Network",
     "diagnosis": "Technology self-assessment",
     "labs": "VANTX Labs",
-    "business_impact": "Business impact calculator"
+    "business_impact": "Business impact calculator",
+    "executives": "Executive perspectives",
+    "portfolio": "Capability portfolio"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -896,6 +898,14 @@
     "labs": "VANTX Labs",
     "labsIntro": "Public engineering tools and evidence-led research. Begin with your own scenario, then validate it with measurements.",
     "labsCta": "Explore VANTX Labs",
-    "impactCta": "Calculate business impact"
+    "impactCta": "Calculate business impact",
+    "executiveK": "For business and technology leaders",
+    "executiveH": "Align technology with the decisions that matter.",
+    "executiveB": "Three perspectives, one evidence-led approach: growth, cost and engineering risk.",
+    "ceoB": "Growth, operational resilience and investment priorities.",
+    "cfoB": "Unit costs, return on investment and verified savings.",
+    "ctoB": "Architecture, capacity, reliability and release quality.",
+    "executiveCta": "Explore executive perspectives",
+    "portfolioCta": "Explore capabilities and deliverables"
   }
 }
