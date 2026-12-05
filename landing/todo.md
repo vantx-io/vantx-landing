@@ -111,3 +111,9 @@ From critique + copywriting review (2026-03-22).
 - [x] Shared Labs nav/footer discovery, static bilingual navigation via hreflang, Optimize roadmap and catalogue v6.4 source.
 - [ ] Validate PR #7 first; review stacked Labs PR, mobile layouts, language routing, print output and no input transmission. Do not publish or merge without approval.
 - [ ] Product Factory: implement Web Vitals/History and Soft Navigation data adapters with official-source coverage, quotas, provenance and fail-closed budget controls; no fake live data. Follow docs/LABS-INTEGRATION.md.
+
+### Executive acquisition and portfolio
+- [x] Five bilingual routes (executive hub, CEO, CFO, CTO, capability portfolio) with home/footer discovery, canonical/hreflang, sitemap and static tests.
+- [x] Describe illustrative scenarios and deliverables only; no actual case metrics, client names or logos without permission.
+- [ ] Review public pages in desktop/mobile, locale navigation, mailto, print and actual preview. Reconcile dependency PR #8 and obtain release approval.
+- [ ] Obtain documented authorization for real case evidence; follow docs/CASE-STUDY-PUBLICATION.md. Keep private evidence outside public repository.
