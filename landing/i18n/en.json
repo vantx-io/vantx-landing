@@ -16,7 +16,12 @@
     "products": "Products",
     "solutions": "Solutions",
     "method": "Approach",
-    "partners": "Partners"
+    "partners": "Partners",
+    "labs": "Labs",
+    "main_aria": "Main navigation",
+    "mobile_aria": "Mobile navigation",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
   },
   "credibility": {
     "summary": "10+ years in performance engineering and SRE. 100% open-source stack — k6, Grafana, OpenTelemetry. Everything we build is yours."
@@ -50,7 +55,9 @@
     "calculator": "Cloud savings calculator",
     "continuity": "Continuous engineering",
     "partners": "Partner Network",
-    "diagnosis": "Technology self-assessment"
+    "diagnosis": "Technology self-assessment",
+    "labs": "VANTX Labs",
+    "business_impact": "Business impact calculator"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -885,6 +892,10 @@
     "partnerB": "For consultancies, integrators and technology providers: combine your customer relationships with specialist engineering under an agreed commercial and delivery model.",
     "partnerC": "Explore the partner program",
     "diagnosisC": "Start the technology self-assessment",
-    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission."
+    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission.",
+    "labs": "VANTX Labs",
+    "labsIntro": "Public engineering tools and evidence-led research. Begin with your own scenario, then validate it with measurements.",
+    "labsCta": "Explore VANTX Labs",
+    "impactCta": "Calculate business impact"
   }
 }

@@ -16,7 +16,12 @@
     "products": "Productos",
     "solutions": "Soluciones",
     "method": "Metodología",
-    "partners": "Partners"
+    "partners": "Partners",
+    "labs": "Labs",
+    "main_aria": "Navegación principal",
+    "mobile_aria": "Navegación móvil",
+    "open_menu": "Abrir menú",
+    "close_menu": "Cerrar menú"
   },
   "credibility": {
     "summary": "10+ años en ingeniería de performance y SRE. Stack 100% open-source — k6, Grafana, OpenTelemetry. Todo lo que construimos es tuyo."
@@ -50,7 +55,9 @@
     "calculator": "Calculadora de ahorro cloud",
     "continuity": "Servicios de continuidad",
     "partners": "Programa de partners",
-    "diagnosis": "Autodiagnóstico tecnológico"
+    "diagnosis": "Autodiagnóstico tecnológico",
+    "labs": "VANTX Labs",
+    "business_impact": "Calculadora de impacto económico"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -885,6 +892,10 @@
     "partnerB": "Para consultoras, integradores y proveedores tecnológicos: combina tus relaciones comerciales con ingeniería especializada, bajo un modelo comercial y de ejecución acordado.",
     "partnerC": "Conoce el programa de partners",
     "diagnosisC": "Realizar autodiagnóstico tecnológico",
-    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas."
+    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas.",
+    "labs": "VANTX Labs",
+    "labsIntro": "Herramientas públicas de ingeniería e investigación basada en evidencia. Comienza con tu escenario y valídalo con mediciones.",
+    "labsCta": "Explorar VANTX Labs",
+    "impactCta": "Calcular impacto económico"
   }
 }

@@ -1,5 +1,5 @@
 <!-- Shared navigation partial — injected by js/partials.js into [data-partial="nav"] -->
-<nav class="nav" aria-label="Main navigation">
+<nav class="nav" aria-label="Main navigation" data-i18n-aria="nav.main_aria">
   <div class="container nav__inner">
 
     <!-- Logo -->
@@ -19,6 +19,7 @@
       </li>
       <li><a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a></li>
 <li><a href="/partners" data-localized-route="/partners" class="nav__link" data-i18n="nav.partners">Partners</a></li>
+<li><a href="/labs" data-localized-route="/labs" class="nav__link" data-i18n="nav.labs">Labs</a></li>
 <li>
         <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
       </li>
@@ -40,7 +41,7 @@
     <button
       class="nav__mobile-toggle"
       type="button"
-      aria-label="Open menu"
+      aria-label="Open menu" data-i18n-aria="nav.open_menu"
       aria-expanded="false"
       aria-controls="nav-drawer"
     >
@@ -52,11 +53,12 @@
   </div><!-- /.nav__inner -->
 
   <!-- Mobile drawer -->
-  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <div id="nav-drawer" class="nav__drawer" role="dialog" aria-label="Mobile navigation" data-i18n-aria="nav.mobile_aria" aria-modal="true">
     <a href="/#products" class="nav__link" data-i18n="nav.products">Products</a>
 <a href="/#services" class="nav__link" data-i18n="nav.solutions">Solutions</a>
     <a href="/#method" class="nav__link" data-i18n="nav.method">Approach</a>
 <a href="/partners" data-localized-route="/partners" class="nav__link" data-i18n="nav.partners">Partners</a>
+<a href="/labs" data-localized-route="/labs" class="nav__link" data-i18n="nav.labs">Labs</a>
 <a href="/about/mission.html" class="nav__link" data-i18n="nav.about">About us</a>
 
     <div class="nav__drawer-actions">

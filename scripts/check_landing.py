@@ -42,6 +42,15 @@ class LandingAudit(unittest.TestCase):
             self.assertEqual(html.count('<fieldset>'),6)
             self.assertNotIn('action=',html)
 
+    def test_labs_discovery(self):
+        for path in ('index.html','partials/nav.html','partials/footer.html'):
+            html=(ROOT/path).read_text()
+            self.assertIn('data-localized-route="/labs"',html,path)
+        for prefix in ('','es/'):
+            self.assertIn('href="/'+prefix+'resources/business-impact-calculator"',(ROOT/(prefix+'products/optimize.html')).read_text())
+        self.assertIn('hreflang="es"',(ROOT/'js/i18n.js').read_text())
+        self.assertIn('window.location.assign(u.pathname',(ROOT/'js/partials.js').read_text())
+
     def test_labs_pages(self):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for route in ('labs','resources/business-impact-calculator'):
