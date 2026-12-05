@@ -258,3 +258,7 @@ PR #7 was observed merged; PR #8 baseline `191139d8` remained draft with seven e
 ## Commercial intake — 2026-12-05
 
 Observed PR #9 landing-static failed on /executives directory collision. Corrected hub to directory index pages at /executives/ and /es/executives/ in PR #9 commit `00b3627`; recheck current CI. New `feat/vantx-commercial-intake` workstream stacked on that correction. Implements local bilingual request builder and discoverability from public tools, with no personal contact fields, no automatic submission/storage and fixed-recipient user-initiated email draft. CRM backend, delivery, anti-abuse and quote approvals remain planned; no external account or database changes. Review docs/COMMERCIAL-INTAKE.md. CI, browser/remote HTTP and owner release approval required. Integrate PR #8, then #9, then this workstream after reconciliation.
+
+## Cal.com readiness
+
+Prepared opt-in direct-link scheduling on EN/ES contact pages in PR #10. Links remain intentionally empty pending the owner's exact public event URL(s); no Cal.com account changes, automatic reservations, paid resources or production merge. Unit/static tests added; verify actual calendar availability and CI/browser behavior before enabling.

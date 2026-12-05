@@ -92,6 +92,15 @@ class LandingAudit(unittest.TestCase):
             for route,source in (('labs','labs'),('resources/business-impact-calculator','impact'),('resources/cloud-savings-calculator','cloud'),('resources/technology-assessment','assessment'),('partners','partner'),('portfolio','portfolio'),('executives/ceo','ceo'),('executives/cfo','cfo'),('executives/cto','cto'),('products/optimize','optimize')):
                 self.assertIn(f'href="/{prefix}contact?source={source}"',(ROOT/(prefix+route+'.html')).read_text(),route)
 
+    def test_cal_booking_is_opt_in(self):
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'contact.html')).read_text()
+            self.assertIn('id="booking-options" hidden',html)
+            self.assertEqual(html.count('data-cal-booking='),3)
+            self.assertIn('/js/cal-booking.js',html)
+            self.assertNotIn('https://cal.com/',html)
+        self.assertIn('section.hidden=!visible',(ROOT/'js/cal-booking.js').read_text())
+
     def test_commercial_intake(self):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for prefix in ('','es/'):

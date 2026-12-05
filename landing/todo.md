@@ -124,3 +124,7 @@ From critique + copywriting review (2026-03-22).
 - [x] Add discoverability from navigation, homepage, tools, executive pages and partner page; preserve allowlisted source labels.
 - [ ] Verify mail delivery, browser behavior, privacy and production/preview HTTP. Do not claim lead capture until received and registered.
 - [ ] Implement authorized server-side CRM intake in separate development environment after portal dependency/security review, consent, retention, rate limits, anti-abuse, opportunity attribution and approval workflow. See docs/COMMERCIAL-INTAKE.md.
+
+### Cal.com
+- [x] Central configuration and hidden-by-default booking options on EN/ES contact pages; email fallback retained, no inputs passed.
+- [ ] Owner confirms exact public discovery, assessment and partner event link(s), calendar connections, availability and timezone. Verify links and booking confirmation before activation; no invented URLs or paid resources.
