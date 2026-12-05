@@ -29,6 +29,9 @@
 /portfolio
   Cache-Control: public, max-age=0, must-revalidate
 
+/contact
+  Cache-Control: public, max-age=0, must-revalidate
+
 /labs
   Cache-Control: public, max-age=0, must-revalidate
 
