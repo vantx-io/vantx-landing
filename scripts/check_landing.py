@@ -64,6 +64,16 @@ class LandingAudit(unittest.TestCase):
                     self.assertEqual(html.count('data-impact-field='),9)
                     self.assertNotIn('<form',html)
 
+    def test_labs_worker_tools(self):
+        # Served by the vantx-labs Worker on vantx.io routes; linked absolutely because no landing file backs them.
+        sitemap=(ROOT/'sitemap.xml').read_text(); llms=(ROOT/'llms.txt').read_text()
+        for tool in ('web-vitals','perf-test-planner','slo-error-budget'):
+            for prefix in ('','es/'):
+                url=f'https://vantx.io/{prefix}labs/{tool}'
+                self.assertIn(f'href="{url}"',(ROOT/(prefix+'labs.html')).read_text(),url)
+                self.assertIn(f'<loc>{url}</loc>',sitemap,url)
+                self.assertIn(url,llms,url)
+
     def test_executive_discovery(self):
         home=(ROOT/'index.html').read_text()
         footer=(ROOT/'partials/footer.html').read_text()

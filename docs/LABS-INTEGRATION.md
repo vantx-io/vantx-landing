@@ -10,6 +10,9 @@ Implemented in this workstream:
 - /resources/business-impact-calculator and ES counterpart — local economic scenario model. No real RUM or business data.
 - /products/optimize and ES counterpart — in-development product positioning, including proposed Business Impact Intelligence.
 
+## Tools served by the vantx-labs Worker
+Repository `vantx-io/vantx-labs` deploys Worker `vantx-labs-web` on these vantx.io routes (owner approval 2026-12-05): `/labs/{web-vitals,cloud-economics,perf-test-planner,slo-error-budget}*`, the same under `/es/labs/`, `/labs/assets/*` and `/labs/api/*`. `/labs` and `/es/labs` stay this landing's hub. The hub links the tools with absolute `https://vantx.io/labs/<tool>` URLs because no landing file backs them; `scripts/check_landing.py` (`test_labs_worker_tools`) pins those links, the sitemap and llms.txt entries. Do not add landing files under `landing/labs/` or `landing/es/labs/` for these tools: the Worker route takes precedence. `/labs/cloud-economics` extends `/resources/cloud-savings-calculator`; the hub still links the existing calculator until the owner decides which one to keep.
+
 ## Product Factory integration
 Use the existing design tokens, shared nav/footer, bilingual static page routes and original logo. Avoid framework rewrites or duplicate calculators. For new tools, use /labs/<tool> and /es/labs/<tool> or existing /resources/ paths; decide once and maintain reciprocal hreflang, canonical, sitemap, llms.txt, and route tests. Any redirects must preserve localization and preview host. Each tool has explicit state: roadmap, synthetic demo, preview, or validated release. Do not mark a tool as available merely because a static shell exists.
 

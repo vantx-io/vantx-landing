@@ -53,7 +53,10 @@ VANTX Advisory: independent technology audits and improvement roadmaps. VANTX So
 ## VANTX Labs
 - Research and public engineering tools: https://vantx.io/labs · https://vantx.io/es/labs
 - Business impact calculator (local scenario model; assumptions are not causal predictions): https://vantx.io/resources/business-impact-calculator · https://vantx.io/es/resources/business-impact-calculator
-- Web Vitals, Soft Navigation research, benchmarks and additional engineering economics tools are roadmap items, not live data services.
+- Web Vitals Explorer (live field data from the Chrome UX Report API; no data for sites without enough Chrome traffic): https://vantx.io/labs/web-vitals · https://vantx.io/es/labs/web-vitals
+- Performance test planner (local calculation, k6 script draft): https://vantx.io/labs/perf-test-planner · https://vantx.io/es/labs/perf-test-planner
+- SLO and error budget calculator (local calculation): https://vantx.io/labs/slo-error-budget · https://vantx.io/es/labs/slo-error-budget
+- Web Vitals history, Soft Navigation research, benchmarks and additional engineering economics tools are roadmap items, not live data services.
 
 ## Executive decision perspectives and capabilities
 - https://vantx.io/executives/ · https://vantx.io/es/executives/
