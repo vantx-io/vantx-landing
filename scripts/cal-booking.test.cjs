@@ -1,0 +1,3 @@
+const test=require("node:test");const assert=require("node:assert/strict");const {validateBookingLink}=require("../landing/js/cal-booking.js");
+test("accepts a direct synthetic event URL only",()=>assert.equal(validateBookingLink("https://cal.com/example-account/example-event"),"https://cal.com/example-account/example-event"));
+test("rejects missing links and invalid or unintended destinations",()=>{for(const value of ["",null,"https://cal.com/example-account","https://cal.com.evil.example/a/b","http://cal.com/a/b","https://user@cal.com/a/b","https://cal.com/a/b?email=x","https://cal.com/a/b#fragment","https://cal.com:444/a/b","https://cal.com/a/b/c","javascript:alert(1)"])assert.equal(validateBookingLink(value),null);});

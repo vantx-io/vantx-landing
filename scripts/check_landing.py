@@ -85,9 +85,36 @@ class LandingAudit(unittest.TestCase):
         self.assertIn('not attributed client success stories',(ROOT/'portfolio.html').read_text())
         self.assertIn('no casos de éxito atribuidos',(ROOT/'es/portfolio.html').read_text())
 
+    def test_intake_discovery(self):
+        for path in ('index.html','partials/nav.html','partials/footer.html'):
+            self.assertIn('data-localized-route="/contact"',(ROOT/path).read_text(),path)
+        for prefix in ('','es/'):
+            for route,source in (('labs','labs'),('resources/business-impact-calculator','impact'),('resources/cloud-savings-calculator','cloud'),('resources/technology-assessment','assessment'),('partners','partner'),('portfolio','portfolio'),('executives/ceo','ceo'),('executives/cfo','cfo'),('executives/cto','cto'),('products/optimize','optimize')):
+                self.assertIn(f'href="/{prefix}contact?source={source}"',(ROOT/(prefix+route+'.html')).read_text(),route)
+
+    def test_cal_booking_is_opt_in(self):
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'contact.html')).read_text()
+            self.assertIn('id="booking-options" hidden',html)
+            self.assertEqual(html.count('data-cal-booking='),3)
+            self.assertIn('/js/cal-booking.js',html)
+            self.assertNotIn('https://cal.com/',html)
+        self.assertIn('section.hidden=!visible',(ROOT/'js/cal-booking.js').read_text())
+
+    def test_commercial_intake(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'contact.html')).read_text()
+            self.assertIn(f'rel="canonical" href="https://vantx.io/{prefix}contact"',html)
+            self.assertIn('hreflang="en" href="https://vantx.io/contact"',html)
+            self.assertIn('hreflang="es" href="https://vantx.io/es/contact"',html)
+            self.assertIn(f'<loc>https://vantx.io/{prefix}contact</loc>',sitemap)
+            self.assertEqual(html.count('data-intake-field='),5)
+            self.assertNotIn('<form',html)
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        pages=['index.html','partners.html','labs.html','portfolio.html','about/mission.html','partials/nav.html','partials/footer.html']
+        pages=['index.html','partners.html','labs.html','portfolio.html','contact.html','about/mission.html','partials/nav.html','partials/footer.html']
         for folder in ('services','products','resources','executives','es'):
             pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
         for relative in pages:

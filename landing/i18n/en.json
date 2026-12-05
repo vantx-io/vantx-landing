@@ -59,7 +59,8 @@
     "labs": "VANTX Labs",
     "business_impact": "Business impact calculator",
     "executives": "Executive perspectives",
-    "portfolio": "Capability portfolio"
+    "portfolio": "Capability portfolio",
+    "request": "Prepare an assessment request"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -865,7 +866,7 @@
     "q3": "How much will we save?",
     "q3b": "Savings depend on the workload, billing and implementation. We agree how to estimate and validate them rather than promise a fixed percentage.",
     "end": "Tell us what isn't working.",
-    "endB": "Tell us about the initial challenge by email so we can evaluate an assessment or a defined project.",
+    "endB": "Describe your initial challenge and prepare a structured request for an assessment or a defined project.",
     "mail": "Email us",
     "training": "Technology training",
     "trainingB": "Practical workshops and knowledge transfer.",

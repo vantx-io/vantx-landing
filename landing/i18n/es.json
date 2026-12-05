@@ -59,7 +59,8 @@
     "labs": "VANTX Labs",
     "business_impact": "Calculadora de impacto económico",
     "executives": "Perspectivas ejecutivas",
-    "portfolio": "Portafolio de capacidades"
+    "portfolio": "Portafolio de capacidades",
+    "request": "Preparar solicitud de diagnóstico"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -865,7 +866,7 @@
     "q3": "¿Cuánto vamos a ahorrar?",
     "q3b": "El ahorro depende de la carga, la facturación y la implementación. Acordamos cómo estimarlo y validarlo en lugar de prometer un porcentaje fijo.",
     "end": "Cuéntanos qué no está funcionando.",
-    "endB": "Cuéntanos el desafío inicial por correo para evaluar un diagnóstico o proyecto de alcance definido.",
+    "endB": "Describe tu desafío inicial y prepara una solicitud estructurada de diagnóstico o proyecto definido.",
     "mail": "Escríbenos",
     "training": "Formación tecnológica",
     "trainingB": "Talleres prácticos y transferencia de conocimiento.",
