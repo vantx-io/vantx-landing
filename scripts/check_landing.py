@@ -20,9 +20,31 @@ class LandingAudit(unittest.TestCase):
         self.assertEqual(config['assets']['directory'],'landing')
         self.assertEqual(config.get('previews'),{})
 
+    def test_partner_pages(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'partners.html')).read_text()
+            url='https://vantx.io/'+prefix+'partners'
+            self.assertIn(f'rel="canonical" href="{url}"',html)
+            self.assertIn('hreflang="en" href="https://vantx.io/partners"',html)
+            self.assertIn('hreflang="es" href="https://vantx.io/es/partners"',html)
+            self.assertIn(f'<loc>{url}</loc>',sitemap)
+
+    def test_assessment_pages(self):
+        sitemap=(ROOT/'sitemap.xml').read_text()
+        for prefix in ('','es/'):
+            html=(ROOT/(prefix+'resources/technology-assessment.html')).read_text()
+            url='https://vantx.io/'+prefix+'resources/technology-assessment'
+            self.assertIn(f'rel="canonical" href="{url}"',html)
+            self.assertIn(f'<loc>{url}</loc>',sitemap)
+            self.assertIn('hreflang="es" href="https://vantx.io/es/resources/technology-assessment"',html)
+            self.assertIn('hreflang="en" href="https://vantx.io/resources/technology-assessment"',html)
+            self.assertEqual(html.count('<fieldset>'),6)
+            self.assertNotIn('action=',html)
+
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        pages=['index.html','about/mission.html','partials/nav.html','partials/footer.html']
+        pages=['index.html','partners.html','about/mission.html','partials/nav.html','partials/footer.html']
         for folder in ('services','products','resources','es'):
             pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
         for relative in pages:
@@ -51,6 +73,7 @@ class LandingAudit(unittest.TestCase):
                 elif not target.is_file() and not target.suffix: target=target.with_suffix('.html')
                 self.assertTrue(target.is_file(),link)
                 if fragment and target.suffix=='.html': self.assertIn(fragment,Page(target.read_text()).ids,link)
-            self.assertIn('vantx-logo-horizontal-white.webp',html)
-            self.assertIn('vantx-logo-horizontal-white-sm.png',html)
+            nav_html=(ROOT/'partials/nav.html').read_text() if relative!='partials/nav.html' else html
+            self.assertIn('vantx-logo-horizontal-white.webp',html+nav_html)
+            self.assertIn('vantx-logo-horizontal-white-sm.png',html+nav_html)
 if __name__=='__main__': unittest.main()

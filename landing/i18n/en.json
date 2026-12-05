@@ -15,7 +15,8 @@
     "skip_link": "Skip to content",
     "products": "Products",
     "solutions": "Solutions",
-    "method": "Approach"
+    "method": "Approach",
+    "partners": "Partners"
   },
   "credibility": {
     "summary": "10+ years in performance engineering and SRE. 100% open-source stack — k6, Grafana, OpenTelemetry. Everything we build is yours."
@@ -47,7 +48,9 @@
     "navigation": "Footer navigation",
     "training": "Technology training",
     "calculator": "Cloud savings calculator",
-    "continuity": "Continuous engineering"
+    "continuity": "Continuous engineering",
+    "partners": "Partner Network",
+    "diagnosis": "Technology self-assessment"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -876,6 +879,12 @@
     "unit3": "VANTX Continuous",
     "unit3b": "Recurring QA, performance and AI-assisted reliability, with agreed capacity and coverage.",
     "unit4": "VANTX Products",
-    "unit4b": "Technology of our own: VANTX Optimize is in development; ask about early access."
+    "unit4b": "Technology of our own: VANTX Optimize is in development; ask about early access.",
+    "partnerK": "Partner Network",
+    "partnerH": "Extend your capabilities, not your overhead.",
+    "partnerB": "For consultancies, integrators and technology providers: combine your customer relationships with specialist engineering under an agreed commercial and delivery model.",
+    "partnerC": "Explore the partner program",
+    "diagnosisC": "Start the technology self-assessment",
+    "diagnosisB": "Identify where to investigate first across six dimensions. No registration or submission."
   }
 }

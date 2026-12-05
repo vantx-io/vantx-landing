@@ -15,7 +15,8 @@
     "skip_link": "Ir al contenido",
     "products": "Productos",
     "solutions": "Soluciones",
-    "method": "Metodología"
+    "method": "Metodología",
+    "partners": "Partners"
   },
   "credibility": {
     "summary": "10+ años en ingeniería de performance y SRE. Stack 100% open-source — k6, Grafana, OpenTelemetry. Todo lo que construimos es tuyo."
@@ -47,7 +48,9 @@
     "navigation": "Navegación del pie de página",
     "training": "Formación tecnológica",
     "calculator": "Calculadora de ahorro cloud",
-    "continuity": "Servicios de continuidad"
+    "continuity": "Servicios de continuidad",
+    "partners": "Programa de partners",
+    "diagnosis": "Autodiagnóstico tecnológico"
   },
   "hero": {
     "pill": "Performance & SRE, on demand",
@@ -876,6 +879,12 @@
     "unit3": "VANTX Continuous",
     "unit3b": "QA, performance y confiabilidad asistida por IA con capacidad y cobertura acordadas.",
     "unit4": "VANTX Products",
-    "unit4b": "Tecnología propia: VANTX Optimize está en desarrollo; consulta por acceso anticipado."
+    "unit4b": "Tecnología propia: VANTX Optimize está en desarrollo; consulta por acceso anticipado.",
+    "partnerK": "Partner Network",
+    "partnerH": "Amplía tus capacidades, no tus costos fijos.",
+    "partnerB": "Para consultoras, integradores y proveedores tecnológicos: combina tus relaciones comerciales con ingeniería especializada, bajo un modelo comercial y de ejecución acordado.",
+    "partnerC": "Conoce el programa de partners",
+    "diagnosisC": "Realizar autodiagnóstico tecnológico",
+    "diagnosisB": "Identifica dónde investigar primero en seis dimensiones. Sin registro ni envío de respuestas."
   }
 }

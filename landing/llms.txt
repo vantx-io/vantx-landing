@@ -43,3 +43,9 @@ Scope, availability, price and acceptance criteria are agreed before commitment.
 
 ## Commercial architecture
 VANTX Advisory: independent technology audits and improvement roadmaps. VANTX Solutions: scoped specialist engineering projects. VANTX Continuous: recurring engineering under agreed terms. VANTX Products: proprietary technology in development. Independent auditing excludes our own implementation; follow-on work depends on client procurement and independence rules.
+
+## Partner Network
+- [Partner Network](https://vantx.io/partners): resale, co-selling, white label and referral; terms agreed per opportunity. [Español](https://vantx.io/es/partners).
+
+## Initial assessment
+- [Technology self-assessment](https://vantx.io/resources/technology-assessment): six dimensions, local processing, no registration, indicative only. [Español](https://vantx.io/es/resources/technology-assessment).

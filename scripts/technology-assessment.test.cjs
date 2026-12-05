@@ -1,0 +1,5 @@
+const test=require("node:test");const assert=require("node:assert/strict");const {prioritize,buildReport}=require("../landing/js/technology-assessment.js");
+test("separates gaps, unknown evidence, partial and established",()=>assert.deepEqual(prioritize(["0","unknown","1","2","0","unknown"]),{gap:[0,4],partial:[2],unknown:[1,5],established:[3]}));
+test("all established remains self-report only",()=>assert.deepEqual(prioritize(Array(6).fill("2")),{gap:[],partial:[],unknown:[],established:[0,1,2,3,4,5]}));
+test("rejects invalid or incomplete answers",()=>{assert.throws(()=>prioritize(["0"]));assert.throws(()=>prioritize(["0","1","2","unknown","3","2"]));});
+test("builds a local guidance report without answer transport",()=>{const report=buildReport({gap:[0],partial:[],unknown:[1],established:[]},false);assert.match(report,/not stored or transmitted/);assert.match(report,/Architecture and technical debt/);assert.doesNotMatch(require("fs").readFileSync(require.resolve("../landing/js/technology-assessment.js"),"utf8"),/fetch\(|localStorage|sessionStorage/);});
