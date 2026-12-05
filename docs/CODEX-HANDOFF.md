@@ -240,3 +240,11 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - The three workflows are intentionally separated: `CI` covers portal lint/typecheck, unit tests and i18n; `Test` covers integration and opt-in isolated E2E/visual jobs; `Landing quality` covers static landing checks and Wrangler dry-run. E2E/visual jobs require the protected `ENABLE_ISOLATED_PORTAL_E2E` variable and staging secrets and therefore remain skipped unless explicitly enabled.
 - Cloudflare version URL verified with Playwright: `https://dd5b286a-vantx-landing.jwcastillo.workers.dev/` returned HTTP 200 and `X-Robots-Tag: noindex`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, and restrictive referrer/permissions policies. This is a version URL using production resources, not an isolated branch Preview; no production deployment was initiated here.
 - Chrome DevTools Lighthouse remains pending because its managed profile is locked by another session. The pipeline itself is green on the latest source-bearing commit inspected.
+
+## Dependency patch and Node 22 verification — 2026-12-05
+
+- Updated `platform/` `next` and `eslint-config-next` from `14.2.18` to `14.2.35` (latest compatible Next 14 patch line checked during this run). No major-version migration was attempted.
+- Installed with `ASDF_NODEJS_VERSION=22.18.0 npm ci --ignore-scripts --no-audit --no-fund`.
+- Verification: `npm run lint` passed with 0 errors (17 pre-existing warnings); `npm run type-check` passed; `npm run check-i18n` passed (313 keys); Vitest passed 109/109 outside the sandbox (`rtk npm run test:run`).
+- Post-upgrade production audit remains at 12 advisories (1 critical, 5 high, 5 moderate, 1 low). The remaining critical advisory is the Next.js Image Optimizer issue whose advisory range is `<15.5.10`; resolving it requires a separately planned Next 15 migration. No `npm audit fix --force` was used.
+- No production deployment was performed. Lighthouse remains pending because the managed Chrome DevTools profile is locked by another process.
