@@ -104,3 +104,10 @@ From critique + copywriting review (2026-03-22).
 - [x] Bilingual six-dimension self-assessment with local processing, explicit unknowns, service links and tests. CI and browser review pending.
 - [ ] Verify production HTTP, remote preview, email and Cal.com. Address legacy GitHub Pages root build separately; do not publish internal docs. Review Next.js security separately.
 - [ ] Authorized portfolio evidence and private partner portal: deal registration, tenant isolation, RBAC, approval workflow, confidential rate cards. No account writes or production changes until approval.
+
+### VANTX Labs workstream
+- [x] Bilingual Labs hub, linked to three public tools. Explicit roadmap statuses for research and enterprise modules.
+- [x] Local business impact calculator with revenue/contribution separation, rollout timing, recurring costs, currency labels, ROI/payback, sensitivity and browser print. Automated math and page tests added; CI/browser checks pending.
+- [x] Shared Labs nav/footer discovery, static bilingual navigation via hreflang, Optimize roadmap and catalogue v6.4 source.
+- [ ] Validate PR #7 first; review stacked Labs PR, mobile layouts, language routing, print output and no input transmission. Do not publish or merge without approval.
+- [ ] Product Factory: implement Web Vitals/History and Soft Navigation data adapters with official-source coverage, quotas, provenance and fail-closed budget controls; no fake live data. Follow docs/LABS-INTEGRATION.md.

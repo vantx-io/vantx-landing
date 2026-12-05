@@ -246,3 +246,7 @@ Separate branch `feat/partner-network-growth` from main f5e1c4d. Public EN/ES Pa
   loader across all 33 public EN/ES pages, including legal, About, Partners and
   the home/welcome pages. Static checks and Playwright confirmed the same five
   links and localized routes in desktop and mobile navigation.
+
+## Labs and economic intelligence — 2026-12-05
+
+Workstream `feat/vantx-labs-intelligence` is stacked on PR #7 baseline `0b14dc7`. Public EN/ES Labs hub and business impact calculator implemented; nav, footer, static locale routing, Optimize roadmap and catalogue source updated. No API keys, external accounts, paid resources, private partner terms or production deployments. Tests added; independently verify current CI, mobile/desktop, print and remote HTTP before release. Do not merge out of order. Claude Code should use docs/LABS-INTEGRATION.md for shared routes, statuses and data contracts; coordinate branches to avoid overlapping files.

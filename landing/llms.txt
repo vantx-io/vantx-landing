@@ -49,3 +49,8 @@ VANTX Advisory: independent technology audits and improvement roadmaps. VANTX So
 
 ## Initial assessment
 - [Technology self-assessment](https://vantx.io/resources/technology-assessment): six dimensions, local processing, no registration, indicative only. [Español](https://vantx.io/es/resources/technology-assessment).
+
+## VANTX Labs
+- Research and public engineering tools: https://vantx.io/labs · https://vantx.io/es/labs
+- Business impact calculator (local scenario model; assumptions are not causal predictions): https://vantx.io/resources/business-impact-calculator · https://vantx.io/es/resources/business-impact-calculator
+- Web Vitals, Soft Navigation research, benchmarks and additional engineering economics tools are roadmap items, not live data services.
