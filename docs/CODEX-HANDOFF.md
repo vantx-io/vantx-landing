@@ -227,3 +227,9 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - Browser console reported connection-refused requests only for external analytics/beacon hosts; no page JavaScript exception was observed. No user data was entered or transmitted.
 - Chrome DevTools Lighthouse was not collected because its managed browser profile was already locked by another session. Performance, accessibility and SEO scores therefore remain pending independent Lighthouse capture.
 - Next: create or identify an isolated Preview for the merged commit, rerun Lighthouse in Chrome DevTools, and append the resulting scores and headers. No production deployment or account configuration change was made by this verification.
+
+## Cloudflare and dependency follow-up — 2026-12-05
+
+- Cloudflare API readback shows Worker `vantx-landing` version 48 with `has_preview: true`; the API did not expose a stable preview URL in the returned metadata. No deployment or account setting was changed by this session.
+- `npm audit --omit=dev --package-lock-only` under Node 22 completed against the npm advisory service: 12 production vulnerabilities were reported (1 critical, 5 high, 5 moderate, 1 low). The direct critical finding is the locked Next.js 14.2.18 line; remediation is available but requires a separately tested dependency upgrade and was not applied automatically.
+- Next: obtain an isolated Preview URL and run Lighthouse; then plan a scoped dependency upgrade with Node 22, regression tests and CI review. Do not use `npm audit fix --force` blindly.
