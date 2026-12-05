@@ -264,3 +264,9 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - Core metrics: FCP 1.7 s, LCP 2.1 s, CLS 0, TBT 380 ms, Speed Index 2.4 s.
 - Best-practices failures were limited to browser console errors and deprecations reported by Lighthouse; no production changes were made from this audit.
 - Reports captured outside the repository: `/tmp/lh.json` and `/tmp/lh-performance.json`.
+
+## Lighthouse follow-up — 2026-12-05
+
+- Reviewed the failing audits before changing code. The two console errors are external requests blocked by the audit environment (`static.cloudflareinsights.com` and Google Analytics), not application exceptions.
+- The two deprecation warnings originate in Cloudflare’s injected challenge script (`/cdn-cgi/challenge-platform/...`), which is provider-controlled and cannot be fixed in repository code.
+- Performance opportunities are primarily third-party/legacy JavaScript (TBT 380 ms); the landing already defers analytics loading. Removing analytics or altering Cloudflare challenge behavior would change privacy/operational behavior without authorization, so no speculative change was made.
