@@ -19,7 +19,7 @@ const RL_CONFIG = {
 
 export async function POST(req: Request) {
   // Rate limit (5/min for auth-adjacent routes)
-  const sbSession = createServerSupabase();
+  const sbSession = await createServerSupabase();
   const {
     data: { user },
   } = await sbSession.auth.getUser();

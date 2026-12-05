@@ -22,7 +22,7 @@ export async function PATCH(
   { params }: { params: { taskId: string } },
 ) {
   // Rate limit (20/min for task mutation routes)
-  const sbSession = createServerSupabase();
+  const sbSession = await createServerSupabase();
   const {
     data: { user },
   } = await sbSession.auth.getUser();

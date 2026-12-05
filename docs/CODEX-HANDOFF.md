@@ -248,3 +248,11 @@ affected delegated unit and report it rather than silently bypassing delegation.
 - Verification: `npm run lint` passed with 0 errors (17 pre-existing warnings); `npm run type-check` passed; `npm run check-i18n` passed (313 keys); Vitest passed 109/109 outside the sandbox (`rtk npm run test:run`).
 - Post-upgrade production audit remains at 12 advisories (1 critical, 5 high, 5 moderate, 1 low). The remaining critical advisory is the Next.js Image Optimizer issue whose advisory range is `<15.5.10`; resolving it requires a separately planned Next 15 migration. No `npm audit fix --force` was used.
 - No production deployment was performed. Lighthouse remains pending because the managed Chrome DevTools profile is locked by another process.
+
+## Next.js security migration — 2026-12-05
+
+- Advanced `platform/` from Next.js `15.5.10` to `15.5.29` (latest published 15.5 patch checked) and matched `eslint-config-next`.
+- Adapted Supabase server-client cookie access to Next 15 async `cookies()` and replaced the 404 page anchor with `next/link`.
+- Node 22 verification: type-check passed; lint passed with 0 errors and 17 existing warnings; i18n parity passed (313 keys); Vitest passed 109/109.
+- `npm audit --omit=dev`: **0 critical**, 6 high, 6 moderate, 1 low remaining in transitive/direct packages. No forced audit fix was used.
+- No production deployment. Lighthouse remains pending while the managed Chrome DevTools profile is locked.

@@ -15,7 +15,7 @@ const RL_CONFIG = { requests: 20, window: "1 m" as const, prefix: "rl:tasks" };
 
 export async function POST(req: Request) {
   // Rate limit (20/min for task mutation routes)
-  const sbSession = createServerSupabase();
+  const sbSession = await createServerSupabase();
   const {
     data: { user },
   } = await sbSession.auth.getUser();

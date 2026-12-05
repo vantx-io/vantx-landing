@@ -21,7 +21,7 @@ export async function PATCH(
   req: Request,
   { params }: { params: { id: string } },
 ) {
-  const sbSession = createServerSupabase();
+  const sbSession = await createServerSupabase();
   const {
     data: { user },
   } = await sbSession.auth.getUser();
