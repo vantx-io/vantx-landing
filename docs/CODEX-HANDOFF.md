@@ -242,3 +242,7 @@ Separate branch `feat/partner-network-growth` from main f5e1c4d. Public EN/ES Pa
   defines tenant-scoped RLS, least-privilege roles, opportunity and quote
   workflows, private catalog isolation and cross-tenant tests. No private rates
   or partner data are included.
+- Replaced page-specific inline navigation with the shared `partials/nav.html`
+  loader across all 33 public EN/ES pages, including legal, About, Partners and
+  the home/welcome pages. Static checks and Playwright confirmed the same five
+  links and localized routes in desktop and mobile navigation.
