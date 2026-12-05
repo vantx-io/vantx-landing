@@ -54,3 +54,11 @@ VANTX Advisory: independent technology audits and improvement roadmaps. VANTX So
 - Research and public engineering tools: https://vantx.io/labs · https://vantx.io/es/labs
 - Business impact calculator (local scenario model; assumptions are not causal predictions): https://vantx.io/resources/business-impact-calculator · https://vantx.io/es/resources/business-impact-calculator
 - Web Vitals, Soft Navigation research, benchmarks and additional engineering economics tools are roadmap items, not live data services.
+
+## Executive decision perspectives and capabilities
+- https://vantx.io/executives · https://vantx.io/es/executives
+- https://vantx.io/executives/ceo · https://vantx.io/es/executives/ceo
+- https://vantx.io/executives/cfo · https://vantx.io/es/executives/cfo
+- https://vantx.io/executives/cto · https://vantx.io/es/executives/cto
+- https://vantx.io/portfolio · https://vantx.io/es/portfolio
+The portfolio describes illustrative scenarios and reference deliverables, not attributed customer outcomes.
