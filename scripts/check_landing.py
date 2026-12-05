@@ -55,7 +55,7 @@ class LandingAudit(unittest.TestCase):
         sitemap=(ROOT/'sitemap.xml').read_text()
         for route in ('labs','resources/business-impact-calculator'):
             for prefix in ('','es/'):
-                html=(ROOT/(prefix+route+'.html')).read_text()
+                html=(ROOT/(prefix+route+('index.html' if route.endswith('/') else '.html'))).read_text()
                 self.assertIn(f'rel="canonical" href="https://vantx.io/{prefix}{route}"',html)
                 self.assertIn(f'hreflang="en" href="https://vantx.io/{route}"',html)
                 self.assertIn(f'hreflang="es" href="https://vantx.io/es/{route}"',html)
@@ -67,7 +67,7 @@ class LandingAudit(unittest.TestCase):
     def test_executive_discovery(self):
         home=(ROOT/'index.html').read_text()
         footer=(ROOT/'partials/footer.html').read_text()
-        for route in ('/executives','/portfolio'):
+        for route in ('/executives/','/portfolio'):
             self.assertIn(f'data-localized-route="{route}"',home)
             self.assertIn(f'data-localized-route="{route}"',footer)
         for role in ('ceo','cfo','cto'):
@@ -75,7 +75,7 @@ class LandingAudit(unittest.TestCase):
 
     def test_executive_portfolio(self):
         sitemap=(ROOT/'sitemap.xml').read_text()
-        for route in ('executives','executives/ceo','executives/cfo','executives/cto','portfolio'):
+        for route in ('executives/','executives/ceo','executives/cfo','executives/cto','portfolio'):
             for prefix in ('','es/'):
                 html=(ROOT/(prefix+route+'.html')).read_text()
                 self.assertIn(f'rel="canonical" href="https://vantx.io/{prefix}{route}"',html)
@@ -87,7 +87,7 @@ class LandingAudit(unittest.TestCase):
 
     def test_pages(self):
         langs=[json.loads((ROOT/'i18n'/f'{lang}.json').read_text()) for lang in ('en','es')]
-        pages=['index.html','partners.html','labs.html','executives.html','portfolio.html','about/mission.html','partials/nav.html','partials/footer.html']
+        pages=['index.html','partners.html','labs.html','portfolio.html','about/mission.html','partials/nav.html','partials/footer.html']
         for folder in ('services','products','resources','executives','es'):
             pages.extend(str(p.relative_to(ROOT)) for p in (ROOT/folder).rglob('*.html'))
         for relative in pages:

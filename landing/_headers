@@ -20,7 +20,7 @@
 /es/*
   Cache-Control: public, max-age=0, must-revalidate
 
-/executives
+/executives/
   Cache-Control: public, max-age=0, must-revalidate
 
 /executives/*

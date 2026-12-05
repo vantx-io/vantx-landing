@@ -56,7 +56,7 @@ VANTX Advisory: independent technology audits and improvement roadmaps. VANTX So
 - Web Vitals, Soft Navigation research, benchmarks and additional engineering economics tools are roadmap items, not live data services.
 
 ## Executive decision perspectives and capabilities
-- https://vantx.io/executives · https://vantx.io/es/executives
+- https://vantx.io/executives/ · https://vantx.io/es/executives/
 - https://vantx.io/executives/ceo · https://vantx.io/es/executives/ceo
 - https://vantx.io/executives/cfo · https://vantx.io/es/executives/cfo
 - https://vantx.io/executives/cto · https://vantx.io/es/executives/cto
